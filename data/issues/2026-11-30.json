@@ -20,7 +20,9 @@
       "source_url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
       "original_title": "agy acp --agent <custom-agent> consumes 4x Gemini quota per token in 1.5.17 vs 1.5.16",
       "original_lang": "en",
-      "published_at": "2026-11-29T10:46:31Z"
+      "published_at": "2026-11-29T10:46:31Z",
+      "image_url": "https://opengraph.githubassets.com/951a9f4296329e6ca61f66f35756075e30d32e3da07fb2bccee569728fdd6a61/google-antigravity/antigravity-cli/issues/1890",
+      "image_credit": "GitHub（Antigravity Issue #1890）"
     },
     {
       "section": "tools",
@@ -38,7 +40,9 @@
       "source_url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
       "original_title": "Claude Code CHANGELOG — 2.1.92",
       "original_lang": "en",
-      "published_at": "2026-11-29T14:10:00Z"
+      "published_at": "2026-11-29T14:10:00Z",
+      "image_url": "https://opengraph.githubassets.com/61205bb4494476ce0c2f2c1b65c7797b675dc9af056a7ad8306b4a067d9db314/anthropics/claude-code",
+      "image_credit": "Anthropic（Claude Code Changelog）"
     },
     {
       "section": "tools",
