@@ -1,0 +1,124 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T06:48:00+09:00",
+  "headline": "AIコーディング環境、軋みと地固め",
+  "lead": "開発者向けAIエージェント環境「Antigravity」で未告知の課金仕様が発覚し利用者の批判を招く一方、MCPは仕様改定を半年ごとの定例サイクルへ移行するなど、AI開発ツールのエコシステムは拡大の軋みと整備が同時に進んでいる。インドのAIコーディングスタートアップRocketの閉鎖は、過熱した資金調達の裏側も映し出した。",
+  "articles": [
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "Antigravityのカスタムエージェント利用で課金4倍に",
+      "summary": "Googleの開発者向けAIコーディング環境「Antigravity」で、独自のカスタムエージェント機能を使うと通常の4倍のAI利用枠を消費する仕様が判明し、利用者の批判を招いた。",
+      "detail": "開発者向けAIコーディング環境「Antigravity」のCLIで、11月26日公開のv1.5.17からツール未指定の独自エージェント（custom-agent）を使うと、同じトークン数でも旧バージョンの約4倍の利用枠を消費する事例がGitHub上で報告された。Googleの担当者は11月27日、意図した変更で不具合ではないと回答し、カスタムエージェントやサブエージェントは「カスタムエージェント向けリクエスト」として高いレートで課金される仕組みだと説明した。デフォルトエージェントの課金は変わっていないという。この変更はリリースノートに明示されておらず、気づかず利用枠を使い切った利用者から批判が相次ぎ、同社の回答には460件超の反対票がついた。",
+      "why_it_matters": "料金体系の変更が事前告知なく行われたことで、AIコーディング環境のコスト管理の難しさが改めて浮き彫りになった。",
+      "tags": [
+        "Google Antigravity",
+        "AIコーディング",
+        "料金"
+      ],
+      "source_name": "GitHub（Antigravity Issue #1890）",
+      "source_url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "original_title": "agy acp --agent <custom-agent> consumes 4x Gemini quota per token in 1.5.17 vs 1.5.16",
+      "original_lang": "en",
+      "published_at": "2026-11-29T10:46:31Z"
+    },
+    {
+      "section": "tools",
+      "importance": 3,
+      "title": "Claude Code v2.1.92、Bedrock設定やコスト内訳を強化",
+      "summary": "Claude Codeの新版v2.1.92で、AWS Bedrock連携の対話的セットアップや/costコマンドのモデル別・キャッシュ別コスト内訳表示などが追加された。",
+      "detail": "Anthropicは11月29日、Claude Codeのバージョン2.1.92を公開した。企業向け運用を意識し、リモートの管理設定取得に失敗した場合はCLIの起動自体を止める「forceRemoteSettingsRefresh」ポリシーや、ログイン画面からAWS Bedrock連携を対話形式で設定できるセットアップウィザードを追加した。サブスクリプション利用者向けには、/costコマンドでモデル別・キャッシュヒット別のコスト内訳が見られるようになった。大きなファイルのdiff計算は最大60%高速化され、使用頻度の低い/tagコマンドと/vimコマンドは廃止された（Vimモードは/config内の設定に移行）。他にサブエージェント起動失敗など11件のバグ修正も含まれる。",
+      "why_it_matters": "企業導入やコスト管理に関わる改善が続いており、Claude Codeが業務利用を前提にした製品へ進化していることを示す。",
+      "tags": [
+        "Claude Code",
+        "Anthropic",
+        "アップデート"
+      ],
+      "source_name": "Anthropic（Claude Code Changelog）",
+      "source_url": "https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md",
+      "original_title": "Claude Code CHANGELOG — 2.1.92",
+      "original_lang": "en",
+      "published_at": "2026-11-29T14:10:00Z"
+    },
+    {
+      "section": "tools",
+      "importance": 3,
+      "title": "MCP仕様改定、3月・9月の半年サイクルに",
+      "summary": "AIエージェント連携の標準規格MCPを策定するAAIFは、仕様改定を毎年3月と9月の半年ごとの定期サイクルへ移行すると発表した。次回は2027年3月30日。",
+      "detail": "Linux Foundation傘下でMCP（Model Context Protocol）の仕様を策定する非営利団体AAIF（Agentic AI Foundation）は、仕様改定を毎年3月と9月の最終火曜日に行う定期サイクルへ移行すると公式ブログで発表した。従来は更新時期が不定で、SDKやサーバーの開発者が対応計画を立てにくい課題があった。新方式では提案の締切やSDKベータ版提供日もあらかじめ共有され、準備が間に合わない提案は仕様全体を遅らせず次回に見送られる。次回の仕様改定は2027年3月30日を予定しており、今回の変更自体はMCPのメッセージ形式やバージョン交渉の仕組みには影響しないため、既存のクライアント・サーバーの変更は不要という。",
+      "why_it_matters": "MCPはAIエージェントとツール連携の業界標準になりつつあり、改定周期の明確化は対応するSDK・サーバー開発者の計画を立てやすくすると考えられる。",
+      "tags": [
+        "MCP",
+        "AIエージェント",
+        "標準化"
+      ],
+      "source_name": "Agentic AI Foundation（MCP Blog）",
+      "source_url": "https://blog.modelcontextprotocol.io/posts/mcp-release-cycle/",
+      "original_title": "A More Predictable Release Cycle for MCP",
+      "original_lang": "en",
+      "published_at": "2026-11-29T15:08:08Z",
+      "image_url": "https://blog.modelcontextprotocol.io/og/mcp-release-cycle.png",
+      "image_credit": "Agentic AI Foundation（MCP Blog）"
+    },
+    {
+      "section": "tools",
+      "importance": 2,
+      "title": "WCAG実機検証のMCPサーバー「kikori」公開",
+      "summary": "axe-coreでは判定できないリフローやフォーカス順序などのWCAG項目を、実ブラウザを操作して検証するローカルMCPサーバー「kikori」が公開された。",
+      "detail": "個人開発者が、Webアクセシビリティ規格WCAGのうちaxe-coreの静的なDOM検査では判定できない項目を、実際にブラウザを操作して検証するローカルMCPサーバー「kikori」を公開した。画面幅320pxでの横スクロール有無、Tabキーでのフォーカス順序や要素の隠れ、文字間隔を広げた際の文字欠けなど、操作や描画結果の確認が必要な項目をPlaywrightで実際に操作して検証する。955件のACTルールのベンチマークでは、再現率がaxe-core単体の53.5%に対し、kikoriの自動チェックは59.1%、AIモデルの判断を加えると74.3%に上がったとしている。npmコマンドやClaude Code向けMCP登録コマンドで導入でき、既定では公開前のlocalhost環境のみを対象にする。",
+      "why_it_matters": "AIコーディングエージェントにUI実装を任せる場面が増える中、人の目に代わってアクセシビリティを機械的に検証する手段が広がりつつあることを示す一例といえる。",
+      "tags": [
+        "アクセシビリティ",
+        "MCP",
+        "OSS"
+      ],
+      "source_name": "Zenn",
+      "source_url": "https://zenn.dev/vivil/articles/kikori-wcag-audit-mcp-server",
+      "original_title": "axe-core で拾えない WCAG 項目を実ブラウザで検証する、ローカル MCP サーバー kikori を作った",
+      "original_lang": "ja",
+      "published_at": "2026-11-29T10:21:22Z",
+      "image_url": "https://res.cloudinary.com/zenn/image/upload/s--ugaAb5z9--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:axe-core%2520%25E3%2581%25A7%25E6%258B%25BE%25E3%2581%2588%25E3%2581%25AA%25E3%2581%2584%2520WCAG%2520%25E9%25A0%2585%25E7%259B%25AE%25E3%2582%2592%25E5%25AE%259F%25E3%2583%2596%25E3%2583%25A9%25E3%2582%25A6%25E3%2582%25B6%25E3%2581%25A7%25E6%25A4%259C%25E8%25A8%25BC%25E3%2581%2599%25E3%2582%258B%25E3%2580%2581%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%25AB%2520MCP%2520%25E3%2582%25B5%25E3%2583%25BC%25E3%2583%2590%25E3%2583%25BC%2520kikori%2520%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2583%2593%25E3%2583%2593%25E3%2582%258B%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2I2YmZmZDIyZTUuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+      "image_credit": "Zenn"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "インドのAI開発ツール「Rocket」、年末で閉鎖",
+      "summary": "Accelなどが出資するインドのAIコーディングスタートアップRocketが、12月31日でサービスを終了する。計画していた資金調達が中止されたためとしている。",
+      "detail": "LovableやReplitと競合するインドのAIコーディングスタートアップRocketが、12月31日でサービスを終了すると発表した。同社はAccelやSalesforce Venturesなどから累計2520万ドルを調達しており、2025年9月にはSalesforce Ventures主導で1500万ドルのシード資金を調達していた。TechCrunchによると、共同創業者兼CEOが2025年9月に重い心臓疾患を患い経営から離れたことを受け、投資家が計画していた新規ラウンドを取りやめ、運営継続に必要な資金を確保できなくなったという。すでに新規購入は停止しており、利用者にはサービス終了前にコードとデータをダウンロードするよう通知している。清算手続きは外部機関が監督し、残余資金は従業員に分配される予定。",
+      "why_it_matters": "AIコーディングツール市場で資金調達環境が厳しくなっている事例であり、スタートアップの急成長を支えた資金循環が一様ではないことを示している。",
+      "tags": [
+        "AIコーディング",
+        "スタートアップ",
+        "インド"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down",
+      "original_title": "Rocket, an Indian rival to Lovable and Replit, is shutting down",
+      "original_lang": "en",
+      "published_at": "2026-11-29T15:36:00Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-startup.jpg?resize=1200,800",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "industry",
+      "importance": 2,
+      "title": "国内SaaS市場、2029年度6.4兆円に　「終焉論」に反論",
+      "summary": "調査会社ITRは、AIエージェントの台頭でSaaSが不要になるという「終焉論」に対し、国内SaaS市場は2029年度に6兆4170億円規模へ拡大すると予測を示した。",
+      "detail": "調査会社ITRは11月26日、国内のソフトウェア・クラウドサービス147市場を対象にした市場予測を発表した。AIエージェントの普及でSaaSが不要になるという「SaaS終焉論」が語られる中、2024年度の市場規模は3兆6868億円（前年度比15.1%増）で、成長率は今後毎年鈍化しつつも2024〜2029年度の年平均成長率11.7%を維持し、2029年度には6兆4170億円に達すると予測した。背景には基幹システムのクラウド移行やAI活用に向けたデータ基盤整備の需要がある。ITRは、AIエージェントの台頭でSaaSが淘汰されるのではなく、業務データを蓄積し深く組み込まれた製品ほど競争力を持つ方向へ市場の価値基準が移ると分析している。",
+      "why_it_matters": "AIエージェントの普及がSaaS企業にとって脅威か追い風かという議論に、具体的な市場予測データを示した点で参考になる。",
+      "tags": [
+        "SaaS",
+        "AIエージェント",
+        "市場調査"
+      ],
+      "source_name": "ITmedia エンタープライズ",
+      "source_url": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
+      "original_title": "SaaS終焉論についに結論？　ITRアナリストが指摘する「SaaSとAIの関係」",
+      "original_lang": "ja",
+      "published_at": "2026-11-28T23:00:00Z",
+      "image_url": "https://image.itmedia.co.jp/enterprise/articles/2611/29/cover_news005.jpg",
+      "image_credit": "ITmedia エンタープライズ"
+    }
+  ]
+}
