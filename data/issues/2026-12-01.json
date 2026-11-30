@@ -1,0 +1,228 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T07:30:00+09:00",
+  "headline": "AI大手、開発ペース論争が加速",
+  "lead": "AnthropicとOpenAIがそれぞれ超知能開発の速度や能力上限を巡る提言を発表し、業界の自主規制論が本格化した。Amazonは文書・表計算・スライドのAIネイティブ製品を発表し、オフィスソフト市場でのAIエージェント競争も激しくなっている。国内では、さくらインターネットの固定料金AIサービスやSakana AIの防衛子会社設立など、AI活用の裾野拡大を示す動きも相次いだ。",
+  "articles": [
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "Anthropic、モデル延期とAI法規制を提案",
+      "summary": "Anthropicは次期フロンティアモデルの事前学習を6週間延期し、Amodei氏はAI開発速度を法で制限する規制案を提示した。",
+      "detail": "Anthropicは次期モデルの事前学習を11月から1月へ、少なくとも6週間延期すると発表した。目的はモデル重みのセキュリティとアラインメントの品質向上で、強化学習や事前学習を担当していた100人超の技術者を安全対策チームへ異動させる。Amodei氏は、安全対策が伴わないまま一定の能力閾値を超えるモデルの学習・展開を禁じる法律を提案し、政府機関による監督や、AIが自らの後継モデルを改良する「再帰的自己改善」に60〜90日の待機期間を設ける案も示した。Anthropic自身は新モデル学習後14日間は次世代モデルの能力向上に使わない運用を試験的に始めるが、提案する期間より短く、第三者機関からは対応が遅いとの指摘も出ている。",
+      "why_it_matters": "AI開発競争の速度と安全性のバランスを巡る議論が、業界トップ自身の自主規制から法制化の提案へと進んだことを示す動き",
+      "tags": [
+        "Anthropic",
+        "AI安全性",
+        "規制"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier",
+      "original_title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+      "original_lang": "en",
+      "published_at": "2026-11-30T15:59:45Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/12/amodei-at-dealbook-2025.png?resize=1200,675",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "Amazon、AIネイティブ文書・表計算・スライド発表",
+      "summary": "AmazonはAIエージェントと協働する文書・表計算・プレゼン作成の新サービス「Quick Docs/Sheets/Slides」を発表した。",
+      "detail": "AWSは企業向けAIエージェント「AWS Quick」の新機能として、AIネイティブなオフィス製品「Quick Docs」「Quick Sheets」「Quick Slides」を発表した。AIエージェントが文書内で直接編集し、人間と並行して作業できる専用カーソルを持ち、メールやチャットなど業務上の新情報を検知してドラフトの更新を提案する。価格はAWS Quick全体で月額20ドルからで、Quick Docsは12月にプレビュー提供を開始し、Quick SheetsとQuick Slidesは2027年1月に続く予定。長年Microsoft・Googleが優位な文書・表計算・プレゼン市場に、OpenAIやAnthropicに続いてAmazonも参入する動きで、同社は過去にWorkDocsで同分野に挑み撤退した経緯がある。",
+      "why_it_matters": "OpenAIやAnthropicも同様の機能を投入しており、オフィスソフト市場でのAIエージェント競争が本格化していることを示す",
+      "tags": [
+        "Amazon",
+        "AWS",
+        "生産性"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google",
+      "original_title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+      "original_lang": "en",
+      "published_at": "2026-11-30T13:47:50Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/AWS-QuickDocs.png?resize=1200,600",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "industry",
+      "importance": 4,
+      "title": "OpenAI、超知能に能力上限の提案",
+      "summary": "OpenAIはAltman氏らの声明で、超知能が人間をどこまで上回るかに段階的な上限を設け、各社が共通の安全基準を持つべきだと提案した。",
+      "detail": "OpenAIはAltman氏とBrockman氏らの名で公式声明を発表し、AI開発は続けつつ超知能が人間と比べてどこまで知的になりうるかに進化する上限を設けるべきだと主張した。能力の節目を越えて開発を進める前には十分な安全対策を示す必要があるとし、慎重な企業が競争で不利にならないよう業界共通の基準づくりを呼びかけている。指標として、同社が定義した「perplexity」という能力指標を他の評価と組み合わせる案を挙げ、能力が高まるほどモデルの監視可能性を重視すべきだとした。声明は2026年9月に自社が安全性作業のため最先端モデルの学習・評価を一時停止したことを例に挙げている。",
+      "why_it_matters": "Anthropicが法規制を提案した直後の発表で、フロンティアAI各社が開発速度や安全基準の共通化を競って主張し始めていることを示す、と考えられる",
+      "tags": [
+        "OpenAI",
+        "超知能",
+        "AI安全性"
+      ],
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "original_title": "People must remain in control of the future",
+      "original_lang": "en",
+      "published_at": "2026-11-30T00:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5n2KVQ4CyOWOTzT21PYhHW/dc7a8045acfed908f9ba8079288a3494/people-must-remain-in-control-of-the-future-seo.png?w=1600&h=900&fit=fill",
+      "image_credit": "OpenAI"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "Nvidia、輸出管理を強化　議会証言控え",
+      "summary": "Nvidiaは最高コンプライアンス責任者などの新設と、海外クラウド事業者への監視ソフト利用義務化を発表した。",
+      "detail": "Nvidiaはセキュリティ・ガバナンス担当の経営幹部職を新設し、米国外の新興クラウドGPU事業者に対し、GPUの稼働を監視する自社の監視ソフト「Fleet Intelligence」の利用を義務付けると発表した。データは同社に直接送られず単独で密輸を特定できないが、米商務省など規制当局が検証に使えるようにする狙いとされる。発表は、Jensen Huang氏のCEO復帰や、同氏の私的な関係を巡る報道、対中輸出が禁じられた最新GPU「Blackwell」が中国のデータセンターで見つかったとされる報道が重なる中で行われた。Huang氏は今週、下院・上院の委員会で輸出管理違反の可能性について証言する予定とされる。",
+      "why_it_matters": "AIチップの対中輸出管理の実効性が米議会で問われる中、Nvidia自身が監視強化で先手を打とうとしている動きと言える",
+      "tags": [
+        "Nvidia",
+        "輸出管理",
+        "半導体"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements",
+      "original_title": "Nvidia tightens chip controls with new hires and tracking requirements",
+      "original_lang": "en",
+      "published_at": "2026-11-30T16:15:45Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2303769281.jpg?resize=1200,800",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "Google、検索履歴のAI学習利用を撤回",
+      "summary": "Googleは検索履歴をAIモデル学習に使う際、履歴機能自体を止めなくても学習利用だけを拒否できるよう設定を分離した。",
+      "detail": "Googleは2026年7月、検索履歴を完全にオフにしない限りAIモデルの学習に使われる方針を導入していたが、11月30日にこれを撤回し、検索履歴の記録・閲覧とAI学習への利用を別々に設定できるようにした。対象はSearch、Maps、Shopping、Flightsなど複数サービスの履歴で、新しい設定は今後数か月かけて世界的に展開される。変更の背景には、一括でのオプトアウトしかできない点への消費者団体の批判や、プライバシー関連の請求を検討する法律事務所による調査があったとされる。Googleは撤回の理由を明らかにしていない。",
+      "why_it_matters": "データのAI学習利用に関する「分かりやすい選択肢」を求める声が、大手プラットフォームの方針を動かした例と言える",
+      "tags": [
+        "Google",
+        "プライバシー",
+        "AI学習データ"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy",
+      "original_title": "Google backtracks on controversial AI training policy",
+      "original_lang": "en",
+      "published_at": "2026-11-30T16:44:41Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "models",
+      "importance": 3,
+      "title": "Ai2、完全オープンな小型モデル群Olmicro公開",
+      "summary": "Ai2は2.75億〜27億パラメータの完全オープンなハイブリッド型LLM「Olmicro」を、学習データやコードとともに公開した。",
+      "detail": "Ai2(Allen Institute for AI)は、2億7500万〜27億パラメータの5モデルからなる完全オープンなベースLLM「Olmicro」を公開した。再帰型のGated DeltaNet層とフルアテンション層を約4:1で組み合わせたハイブリッド構造で、位置エンコーディングを使わずに最大6万4000トークンの長文脈に対応する。2.7Bモデルは学習トークン数が約半分のSmolLM3 3Bと同等の総合性能を示し、強化学習の適用でMATH-500の正答率が37.4%から77.3%に向上した。モデル本体に加え1700個超の中間チェックポイント、学習データ、学習コードも公開し、研究者が学習過程を再現・分析できるようにしている。",
+      "why_it_matters": "少ない計算資源で動く完全オープンなモデルと学習過程の全面公開は、研究コミュニティでの再現性ある実験を後押しする",
+      "tags": [
+        "Ai2",
+        "オープンモデル",
+        "軽量LLM"
+      ],
+      "source_name": "Ai2 (Allen Institute for AI)",
+      "source_url": "https://huggingface.co/blog/allenai/olmicro",
+      "original_title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+      "original_lang": "en",
+      "published_at": "2026-11-30T16:17:39Z",
+      "image_url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mj89xo31ZYOSi_sZPnyRM.png",
+      "image_credit": "Ai2 (Allen Institute for AI)"
+    },
+    {
+      "section": "models",
+      "importance": 2,
+      "title": "IBM、文書変換特化の小型VLM第2版公開",
+      "summary": "IBMは文書をレイアウトを保ったまま変換する小型ビジョン言語モデル「Granite Docling V2」をApache 2.0で公開した。",
+      "detail": "IBMのDoclingチームは、ページ全体を読み取り見出しや表、数式、図などの構造を保ったまま文書に変換する小型ビジョン言語モデル「Granite Docling V2」を公開した。高精度重視の2Bモデルと、単一GPUで毎秒18.49ページを処理できる高速な500Mモデルの2種類があり、いずれも前世代のSmolDoclingやGranite Docling 258Mから精度を大きく向上させている。出力はオープンな文書形式「DocLang」で、MarkdownやHTML、JSONに変換しやすく、検索やRAG、AIエージェント向けの用途に適している。ライセンスはApache 2.0で、Hugging Face TransformersやvLLM、Apple silicon向けMLX-VLMなど複数の環境で利用できる。",
+      "why_it_matters": "複雑な文書をAIが扱いやすい形式に変換する基盤技術が、軽量かつオープンな形で整ってきていることを示す",
+      "tags": [
+        "IBM",
+        "Granite",
+        "文書処理"
+      ],
+      "source_name": "IBM Granite",
+      "source_url": "https://huggingface.co/blog/ibm-granite/granite-docling-v2-compact-vision-language-models",
+      "original_title": "Granite Docling V2: Compact Vision-Language Models for End-to-End Document Conversion",
+      "original_lang": "en",
+      "published_at": "2026-11-30T15:10:01Z",
+      "image_url": "https://cdn-uploads.huggingface.co/production/uploads/63c64fdd77caf00391006211/w26nJ_bJx4XwNsIpoSSLJ.png",
+      "image_credit": "IBM Granite"
+    },
+    {
+      "section": "tools",
+      "importance": 3,
+      "title": "MCP仕様の更新、年2回に定期化",
+      "summary": "AIエージェント連携の標準規格MCPを管理するAAIFは、仕様更新を毎年3月・9月の定期リリースにすると発表した。",
+      "detail": "Linux Foundation傘下のAgentic AI Foundation(AAIF)は、AIエージェントと外部ツールをつなぐプロトコル「MCP」の仕様更新を、3月と9月の最終火曜日に定期的に行うと発表した。次回は2027年3月30日の予定。これまで不定期だった更新に、計画立案から2.5カ月前のソフトフリーズ、1カ月前のハードフリーズまでを定めたスケジュールを導入し、リリース1.5カ月前には全機能を含む「Tier1 SDK」を出す。MCPは2024年11月の登場以来、2026年7月にステートレス接続、11月にはスキル提供機能が加わるなど拡張が続いており、定期化によりサードパーティ開発者が対応計画を立てやすくなるとされる。",
+      "why_it_matters": "普及が進むMCPの仕様策定プロセスが整備されることで、エージェント開発ツールの互換性・計画性が高まると考えられる",
+      "tags": [
+        "MCP",
+        "AIエージェント",
+        "標準規格"
+      ],
+      "source_name": "Publickey",
+      "source_url": "https://www.publickey1.jp/blog/26/mcp39.html",
+      "original_title": "MCP仕様、今後のアップデートは3月と9月の半年ごとに定期的に行うと発表",
+      "original_lang": "ja",
+      "published_at": "2026-11-29T15:08:08Z",
+      "image_url": "https://www.publickey1.jp/2026/mcp-release-cycle39-01.png",
+      "image_credit": "Publickey"
+    },
+    {
+      "section": "cloud",
+      "importance": 3,
+      "title": "さくらインターネット、固定料金AI発表",
+      "summary": "さくらインターネットは、AIを月額固定料金で提供する新サービス「シンプルAI」を発表し、12月10日に提供を始める。",
+      "detail": "さくらインターネットは、SAKURA DEKIRU Conference 2026の基調講演で、AIを月額固定料金で提供する新サービス「シンプルAI」を発表した。既存の「さくらのAI Engine」が従量課金のAPI型であるのに対し、シンプルAIは固定料金とすることで、システムに組み込んだ際にモデルの応答が変わるリスクを抑え、長期的に安定したAIモデル提供を目指すとしている。政府情報システム向けセキュリティ評価制度ISMAPへの登録を申請中で、国産の大規模言語モデルの提供も想定しているという。提供開始は2026年12月10日の予定で、料金の具体額は発表されていない。",
+      "why_it_matters": "システムへのAI組み込みでは応答の一貫性が課題になりやすく、固定料金・長期安定提供という訴求は企業導入のハードルを下げる狙いと考えられる",
+      "tags": [
+        "さくらインターネット",
+        "国産LLM",
+        "クラウド"
+      ],
+      "source_name": "ITmedia",
+      "source_url": "https://www.itmedia.co.jp/news/article/2611/30/2000003548",
+      "original_title": "さくらインターネット、AIを月額固定料金で提供する「シンプルAI」発表　システムへの組み込み用途を想定",
+      "original_lang": "ja",
+      "published_at": "2026-11-30T02:00:49Z",
+      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2611/30/2000003548/10013220/2048",
+      "image_credit": "ITmedia"
+    },
+    {
+      "section": "japan",
+      "importance": 3,
+      "title": "Sakana AI、防衛子会社を設立",
+      "summary": "Sakana AIは防衛・インテリジェンス領域に特化した子会社「Sakana Defense」を設立し、代表に共同創業者の伊藤錬氏が就いた。",
+      "detail": "Sakana AIは2026年11月27日、防衛・インテリジェンス(情報収集・分析)領域に特化した子会社「Sakana Defense」を設立した。代表取締役社長はSakana AI共同創業者の伊藤錬氏、取締役COOには同社で防衛事業本部長を務める佐藤元紀氏が就いた。同社は3月に防衛装備庁の研究機関から陸海空のデータを統合分析するシステムの委託研究を受注し、7月には防衛省と「総合分析業務」へのAI適用に関する調査・実証契約を結ぶなど、すでに防衛分野での実績を積んでおり、今回の子会社設立で開発力と情報保全体制を強化し、防衛・インテリジェンス事業を主軸の一つに育てる狙いとしている。",
+      "why_it_matters": "国内AIスタートアップが防衛分野への事業展開を専門子会社という形で本格化させる動きで、日本のAI産業と安全保障の接点が広がっていることを示す",
+      "tags": [
+        "Sakana AI",
+        "防衛",
+        "スタートアップ"
+      ],
+      "source_name": "ITmedia AI+",
+      "source_url": "https://www.itmedia.co.jp/aiplus/article/2611/30/2000003555",
+      "original_title": "Sakana AIが防衛子会社「Sakana Defense」設立　代表は伊藤錬氏",
+      "original_lang": "ja",
+      "published_at": "2026-11-30T04:02:32Z",
+      "image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2611/30/2000003555/10013233/2048",
+      "image_credit": "ITmedia AI+"
+    },
+    {
+      "section": "japan",
+      "importance": 2,
+      "title": "キオクシア、NVIDIAとSSDでAIメモリ拡張検証",
+      "summary": "キオクシアはNVIDIAと共同で、SSDをAIシステムのメモリとして活用できるかを検証するPoCを進めている。",
+      "detail": "キオクシアはNVIDIAと共同で、AIシステムのメモリ拡張にSSDを使えるかを検証するPoC(概念実証)を進めている。GPUがCPUを介さずSSD上のデータを直接読み取れるNVIDIAのソフトウェア技術を使い、キオクシアの144層SSDを搭載したシステムで大規模なベクトルデータを扱えるかを確かめる。AIシステムではモデル情報やKVキャッシュ、RAG用データなど大量のデータを一時保持する必要があるが、主流のHBMは容量に限界があり価格も高く、DRAMも容量拡大が難しいという課題がある。SSDの大容量・低コストという特性と高速アクセスを組み合わせ、DRAMやHBMに依存しないメモリ拡張を目指す構想とされる。",
+      "why_it_matters": "AI基盤の大容量メモリ不足という共通課題に対し、ストレージメーカーとGPUメーカーが連携して解決策を探る動きの一例となる",
+      "tags": [
+        "キオクシア",
+        "NVIDIA",
+        "SSD"
+      ],
+      "source_name": "ITmedia ビジネスオンライン",
+      "source_url": "https://www.itmedia.co.jp/business/articles/2611/30/news053.html",
+      "original_title": "キオクシアはなぜ、NVIDIAと手を組んだ？　そこまでして解決したい「AIシステムの課題」とは",
+      "original_lang": "ja",
+      "published_at": "2026-11-30T03:00:00Z",
+      "image_url": "https://image.itmedia.co.jp/business/articles/2611/30/cover_news053.jpg",
+      "image_credit": "ITmedia ビジネスオンライン"
+    }
+  ]
+}
