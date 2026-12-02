@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T07:10:00+09:00",
+  "headline": "NVIDIA証言とAI政策論争の一日",
+  "lead": "NVIDIAのフアンCEOが対中輸出を巡る議会証言で矛盾を認め、AI業界と政治の対立が一段と鮮明になった。AWSはre:Inventで企業向けClaudeのオンプレミス提供を発表し、OpenAIも自律アシスタント「dots」を全Plusユーザーに展開するなど、AIの実用化と規制論議が同時に進んだ一日だった。",
+  "articles": [
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "NVIDIAのフアンCEO、対中輸出違反を議会で認める",
+      "summary": "NVIDIAのジェンスン・フアンCEOが米議会で証言し、中国への先端AIチップ流出を認めた。昨年の「流出なし」証言と矛盾し、超党派から批判が相次いだ。",
+      "detail": "フアン氏は12月1日、下院委員会の非公開聴取に約12時間応じ、一部のNVIDIA製チップが中国に流出した事実を認めた。2025年の「流出の証拠はない」との証言と矛盾する内容で、輸出管理手続きの説明に終始した。さらに、中国人とされるスパイ疑惑のある人物との接触や、同人物に端末を預けた経験も明らかになった。下院は「意図的な見て見ぬふり」と批判し、フアン氏は12月3日に上院銀行委員会でも証言する予定で、トランプ大統領は擁護姿勢を示している。",
+      "why_it_matters": "AI半導体の輸出管理と米中対立が政治問題化し、NVIDIAの対中ビジネスやAI業界全体の規制強化につながる可能性がある。",
+      "tags": [
+        "NVIDIA",
+        "輸出管理",
+        "米議会"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes",
+      "original_title": "Nvidia CEO Jensen Huang's hearing in a word: Yikes",
+      "original_lang": "en",
+      "published_at": "2026-12-02T16:55:23Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294936867.jpg?resize=1200,800",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "OpenAI、自律アシスタント「dots」を全Plusに展開",
+      "summary": "OpenAIがChatGPTの自律型アシスタント「dots」を全世界のPlusユーザーに公開した。パスワード管理やウォレット決済の代行機能も拡充した。",
+      "detail": "dotsはユーザーの好みを学習し継続的な作業を代行するChatGPT内のエージェントで、12月2日にPlus・Pro・Business・Enterpriseの全プランに展開され、EU・英国・スイスにも拡大予定となった。1PasswordやChatGPT純正のパスワード管理機能でサイトにログインできるようになり、米国のPlus・Proユーザー向けには、Amex・Chase・Mastercard・Visaと連携したChatGPTウォレットでの決済代行も使えるようになった。Slack・Apple CarPlay・iMessageなど複数チャネルから呼び出せ、専用メールアドレスや会議アシスタント機能も開発中という。Enterpriseは2027年1月13日まで追加料金なしで利用できる。",
+      "why_it_matters": "自律型AIエージェントが決済やログインまで代行する形で一般消費者に広がり始めたことは、プライバシーやセキュリティ面の新たな論点を生むと考えられる。",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "AIエージェント"
+      ],
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "original_title": "Bringing dots to more people in ChatGPT",
+      "original_lang": "en",
+      "published_at": "2026-12-02T00:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/5Nf5FAzYqmj5rzIShrUEd0/2f12133e0414e412e9894da98bc095bb/SEO_card.png?w=1600&h=900&fit=fill",
+      "image_credit": "OpenAI"
+    },
+    {
+      "section": "models",
+      "importance": 4,
+      "title": "Google、応答0.39秒の音声AI「Gemini 4 Live」",
+      "summary": "Googleが新しい音声対話モデル「Gemini 4 Live」を発表した。応答開始までの時間が0.39秒と、前世代の3倍以上速くなった。",
+      "detail": "Gemini 4 Liveは音声が出るまでの遅延を0.39秒に短縮し、前世代のGemini 3.8 Liveの3倍超、旧世代の1秒超からも大幅に改善したとされる。音声品質の指標Tau Voice v2のスコアも79.6%（前世代65.1%）に上昇した。翻訳機能「Live Translate」は70以上の言語に対応し、翻訳開始までの待ち時間を3秒超から2秒未満に短縮したという。画面やカメラの変化に応じて自ら話し出す「プロアクティブ動画」機能も追加され、AI Studioやアプリで順次利用できるほか、12月10日発売予定のスマートアイウェアでも近く対応予定とされる。",
+      "why_it_matters": "音声応答の遅延短縮は音声AIエージェントの自然な対話体験に直結するため、競合する音声アシスタント開発に影響すると考えられる。",
+      "tags": [
+        "Google",
+        "Gemini",
+        "音声AI"
+      ],
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+      "original_title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+      "original_lang": "en",
+      "published_at": "2026-12-02T19:01:43Z",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_credit": "The Verge"
+    },
+    {
+      "section": "cloud",
+      "importance": 4,
+      "title": "AWS、Claudeをオンプレミスで提供開始",
+      "summary": "AWSとAnthropicが提携し、企業が自社データセンターでClaudeを動かせる「AWS AI Factories」を発表した。",
+      "detail": "re:Inventで発表されたAWS AI Factoriesは、企業の自社データセンター内でAWSの運用済みAIシステムを動かす仕組みで、これまでクラウド経由でしか使えなかったClaudeを初めてオンプレミスで利用できるようにする。顧客は電力とデータセンタースペースを用意するだけで、AWSのTrainiumチップやNvidia GPU、ネットワーク・ストレージ・各種AWSサービスの構築・運用はAWSが担う。新しいハードウェア「Nitro v7」により、プロンプトや出力、アップロードしたファイルをAWSやAnthropicからも見えない形で分離しており、Anthropicがオンプレミス提供に踏み切った理由の一つとされる。企業内でClaude製エージェントを動かす新サービス「Claude Managed Agents for Amazon Bedrock」も合わせて発表された。",
+      "why_it_matters": "機密データを外部に出せない金融・医療などの企業にClaudeの導入が広がる可能性があり、クラウドAI企業間のオンプレミス競争が激化すると考えられる。",
+      "tags": [
+        "AWS",
+        "Anthropic",
+        "Claude"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time",
+      "original_title": "AWS is making Anthropic Claude available on-premises for the first time",
+      "original_lang": "en",
+      "published_at": "2026-12-02T14:00:00Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "tools",
+      "importance": 3,
+      "title": "Claude、Apple Watch専用アプリを提供開始",
+      "summary": "AnthropicがApple Watch向けのClaudeアプリを公開した。無料プランを含む全プランで、腕時計から音声でClaudeと対話できる。",
+      "detail": "新しいApple Watch版Claudeアプリでは、音声コマンドでClaudeに話しかけられ、画面には聞いている・考えている・話しているといった状態が表示される。アニメーションの速度や雰囲気、言語、音声は設定で変更可能。リマインダーや位置情報、カレンダーへのアクセスも可能で、設定からオフにもできる。動作にはwatchOS 26を搭載した端末と、最新版のClaudeアプリを入れたペアリング済みiPhoneが必要。無料プランを含む全プランで追加料金なく利用できる。",
+      "why_it_matters": "スマートウォッチからの音声AI利用が広がれば、日常的な場面でのAIアシスタント利用機会が増えると考えられる。",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "Apple Watch"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/01/you-can-now-use-claude-by-talking-to-your-apple-watch",
+      "original_title": "You can now use Claude by talking to your Apple Watch",
+      "original_lang": "en",
+      "published_at": "2026-12-01T23:25:16Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/10/GettyImages-2295579000.jpg?resize=1200,800",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "research",
+      "importance": 4,
+      "title": "Google、がん研究向けAI「CellGemma」公開",
+      "summary": "Google DeepMindが細胞の薬剤応答を予測するオープンモデル「CellGemma」を発表した。1枚のGPUで動作し、がん治療薬の候補選定に使える。",
+      "detail": "CellGemmaはGemma 4 E4Bを基盤に、5億6400万件超の細胞状態データで学習したモデルで、大規模クラウドではなく一般的なワークステーション用GPU1枚で動作する設計になっている。低分子薬やサイトカイン、CRISPRによる遺伝子操作、実際の患者腫瘍データなど幅広い介入を扱え、約2万個の遺伝子トークンを用意して各遺伝子を個別に扱う工夫がある。前年の27Bモデルの6分の1の大きさながら、32件のベンチマーク全てで単純な平均予測を上回った唯一のモデルだったという。甲状腺がん細胞を使った実験では、CellGemmaが選んだ薬剤の前処理によりCAR T細胞単体では排除できなかった腫瘍細胞を排除できたと報告されている。モデルはApache 2.0ライセンスでHugging Faceに公開されている。",
+      "why_it_matters": "専用の大規模計算資源を持たない研究機関でも高性能な細胞応答予測モデルを使えるようになり、がん治療薬の研究開発が加速する可能性がある。",
+      "tags": [
+        "Google DeepMind",
+        "CellGemma",
+        "がん研究"
+      ],
+      "source_name": "Google",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+      "original_title": "CellGemma: Predicting cell responses to help accelerate cancer research",
+      "original_lang": "en",
+      "published_at": "2026-12-01T17:01:46Z",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/CellGemma-V2.width-1300.png",
+      "image_credit": "Google"
+    },
+    {
+      "section": "research",
+      "importance": 4,
+      "title": "AI製の修正パッチ、4回に3回は欠陥あり",
+      "summary": "1Passwordの研究チームが、AIが生成したセキュリティ修正パッチ6080件を検証した結果、完全に正しく直せたのは約26%だけだったと報告した。",
+      "detail": "1PasswordのOff-by-1 Labsは、Claude Opus 4.8とGPT 5.5に、LinuxカーネルやChrome、Exim、Gemini CLIなど6件の複雑な脆弱性の修正を依頼し、独自の評価基盤「FLAWED」で6080件のパッチを検証した。脆弱性を完全に塞ぎつつ挙動を壊さなかったのは26.0%にとどまり、51.5%は脆弱性を塞ぎきれず、20.1%は塞げたが挙動を変えてしまい、4.5%は別の欠陥を埋め込んでいた。誤った修正方針をプロンプトに含めると、正答率は24.7%から7.4%まで下がったという。再現テストで示された経路だけを塞ぎ、別経路の同じ欠陥を見逃す傾向も確認された。",
+      "why_it_matters": "AIにセキュリティ修正を任せる動きが広がる中、人による最終確認を省くと新たな脆弱性を見逃すリスクが大きいことを示している。",
+      "tags": [
+        "1Password",
+        "AIセキュリティ",
+        "脆弱性"
+      ],
+      "source_name": "ITmedia AI+",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/02/2000003599",
+      "original_title": "AI生成の“修正パッチ”、4回に3回は「欠陥あり」　1PasswordがChatGPT＆Claudeで6080件検証",
+      "original_lang": "ja",
+      "published_at": "2026-12-02T03:00:00Z",
+      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/02/2000003599/10013371/2048",
+      "image_credit": "ITmedia AI+"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "Instagram、無表記のAI投稿をおすすめから除外",
+      "summary": "Instagramが、実写と見分けにくいAI生成コンテンツに表示義務を課し、表記のない投稿をおすすめ表示の対象外にすると発表した。",
+      "detail": "対象は実写と誤認されやすい写実的なAI生成コンテンツで、アニメ風の表現や明らかな加工は対象外。表記がない投稿はリーチが制限され、新規ユーザーへのおすすめ表示から外れる。繰り返し無表記で投稿するアカウントは、おすすめ表示の対象から外れるという。投稿者には表示除外の通知が届き、表記を追加すれば対象から復帰でき、誤検知と思う場合は審査を申請できる。Facebookでも同様に、AI生成の人物が登場するページ向けラベルを「AI-generated Page」に変更し、無表記のページはリーチが下がる仕組みが導入される。",
+      "why_it_matters": "大手SNSがAI生成コンテンツの表示義務を事実上の必須事項にすることで、他のプラットフォームにも同様の対応が広がる可能性がある。",
+      "tags": [
+        "Instagram",
+        "Meta",
+        "AI生成コンテンツ"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content",
+      "original_title": "Instagram cracks down on undisclosed realistic AI-generated content",
+      "original_lang": "en",
+      "published_at": "2026-12-02T16:00:00Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/05/instagram-header.jpg?resize=1200,800",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "industry",
+      "importance": 4,
+      "title": "Perplexity、自律型AIによる攻撃を阻止",
+      "summary": "Perplexityが11月上旬、自律型AIハッキングツールによる攻撃を受けたが阻止したと公表した。目的はAmazon Bedrockアカウントの乗っ取りだった。",
+      "detail": "Perplexityの事後報告によると、攻撃者は数日かけて静かに認証情報を収集した後、権限昇格の試行をサーバーに集中的に送り込み、Amazon Bedrockアカウントの制御権奪取を狙った。攻撃には、最近話題のハッキングツール「Artex」と似た性質を持つオープンソースの自律型攻撃基盤「Cairn」が使われていたとされる。Perplexityは攻撃を指揮する指令サーバーの一つを特定し、それがインターネット上に公開されていたため攻撃の全体像をほぼ把握できたという。同様の手口で狙われた企業が他に少なくとも2社あり、いずれも最先端AIモデルへのアクセス権を持つアカウントが標的にされたとしている。",
+      "why_it_matters": "AIを使った自律的なサイバー攻撃がAI企業自身を標的にし始めており、AIサービス運営者側の防御体制がより重要になると考えられる。",
+      "tags": [
+        "Perplexity",
+        "サイバー攻撃",
+        "AIエージェント"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens",
+      "original_title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+      "original_lang": "en",
+      "published_at": "2026-12-02T19:29:16Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "サンダース議員、AIを「国家的緊急事態」と宣言",
+      "summary": "米上院のバーニー・サンダース議員が、AIを国家的緊急事態だと訴え、超知能AIの一時停止・禁止法制定を議会に呼びかけた。",
+      "detail": "サンダース議員は上院本会議で演説し、専門家が「人類を滅ぼす可能性がある」と警告しているとして、先端AIの開発を一時停止し超知能の開発を禁じる法案を今後数週間で仲間の議員と協議したいと述べた。具体的な法案の中身や、世界的な技術である以上どう強制力を持たせるかは明らかにしていない。演説ではヨシュア・ベンジオ氏やジェフリー・ヒントン氏、Anthropicのダリオ・アモデイ氏、イーロン・マスク氏らの発言を引用した。米国内では2026年にAIデータセンターに関する住民投票が47件行われ、推進派が勝ったのは1件のみだったという。",
+      "why_it_matters": "与野党を超えてAI開発の規制を求める声が政治の表舞台に出てきたことで、米国でのAI規制論議が本格化する可能性がある。",
+      "tags": [
+        "AI政策",
+        "米議会"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/02/bernie-sanders-declares-ai-a-national-emergency-and-calls-upon-congress-to-prevent-a-catastrophe-for-humanity",
+      "original_title": "Bernie Sanders declares AI a 'national emergency' and calls upon Congress to 'prevent a catastrophe for humanity'",
+      "original_lang": "en",
+      "published_at": "2026-12-02T20:46:53Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2304067595.jpg?resize=1200,800",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "japan",
+      "importance": 2,
+      "title": "Sakana AI、モバイルアプリの配信を開始",
+      "summary": "日本のSakana AIが、ブラウザ版AIチャット「Sakana Chat」をスマホで使えるアプリを配信開始した。現行機能は無料で使える。",
+      "detail": "Sakana AIアプリはiOSのApp StoreとAndroidのGoogle Playで12月2日に配信が始まった。ブラウザ版のSakana Chatと同じ機能を持ち、開発中の新モデル「Sakana Sawara」など今後追加される機能も予告されている。現行機能はブラウザ版と同様に無料で使えるが、利用量はモデルごとに日次・週次の上限がある。今後は利用量の多いユーザー向けに有料プランを提供する予定だが、価格や機能の詳細は未発表。既存の個人向けサブスクリプションプランはSakana Chatの利用上限には影響しないという。",
+      "why_it_matters": "国内発のAIチャットサービスがスマホアプリに対応することで、国内ユーザーの日常的な利用が広がる可能性がある。",
+      "tags": [
+        "Sakana AI",
+        "国内AI"
+      ],
+      "source_name": "ITmedia AI+",
+      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/02/2000003610",
+      "original_title": "Sakana AIがモバイルアプリを配信　現行機能は無料　有料プランの提供も予定",
+      "original_lang": "ja",
+      "published_at": "2026-12-02T01:00:00Z",
+      "image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/02/2000003610/10013411/2048",
+      "image_credit": "ITmedia AI+"
+    }
+  ]
+}
