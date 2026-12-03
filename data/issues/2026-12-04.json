@@ -1,0 +1,224 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T06:47:00+09:00",
+  "headline": "Nvidia揺れる、AIは加速続く",
+  "lead": "NvidiaのフアンCEOが上院で中国への先端チップ流出問題に証言し、11月に一時辞任していたことも明らかになった。Anthropicは量子コンピューターによる格子暗号攻撃の新理論を発表し、専門家は実害はないとしつつ耐量子暗号への移行継続を促した。GoogleやOpenAIのAPI更新、AWSの新サービスなど現場寄りの動きも相次いだ。",
+  "articles": [
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "フアンCEO、上院で中国チップ密輸問題に証言",
+      "summary": "NvidiaのフアンCEOが上院公聴会で証言し、中国への先端チップ流出を否定しつつサプライチェーンの「漏れ」を認めた。11月に一時辞任していたことも明らかになった。",
+      "detail": "上院銀行委員会の公聴会で、フアン氏は規制対象のBlackwellチップが販売先から先の流通過程で中国に渡った疑いについて追及された。同氏は意図的な流出への関与を否定し、サプライチェーンの途中段階に「漏れ」があると説明、全社的な取り組みなしに密輸は防げないと述べた。Nvidiaはセキュリティ・ガバナンス担当幹部の新設や、海外のネオクラウド顧客へのGPU稼働監視ツール義務化などの対策を発表した。また同氏は、社内規定に違反する不適切な関係を理由に11月12日に辞任していたが、従業員や取引先の支持を受け11日後に取締役会が復帰を認めたことも証言で明らかにした。ウォーレン上院議員はこの問題を国家安全保障と政治的な利益相反に関わる疑惑だと批判している。",
+      "why_it_matters": "AIチップの輸出管理とガバナンスへの政治的圧力が強まれば、Nvidiaの対中国ビジネスや供給体制に影響する可能性がある。",
+      "tags": [
+        "Nvidia",
+        "輸出管理",
+        "半導体"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling",
+      "original_title": "Nvidia CEO Jensen Huang blamed supply chain 'leakages' for chip smuggling",
+      "original_lang": "en",
+      "published_at": "2026-12-03T19:52:11Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "Anthropic、格子暗号への量子攻撃理論を発表",
+      "summary": "Anthropicが量子コンピューターで格子暗号を攻める新理論を発表。専門家は現行規格に実害はないとしつつ、耐量子暗号への移行継続を促した。",
+      "detail": "耐量子暗号の国際標準ML-KEM・ML-DSAは、格子と呼ばれる数学的構造の難問を安全性の根拠にしている。Anthropicは11月30日、未発表のClaudeモデルの支援も受けたとされる論文群を公開し、従来より高速な量子アルゴリズムによる攻撃理論を示した。独立の専門家集団は、最小のパラメータ(ML-KEM-512など)を突破するには天文学的、いわば非現実的な計算量が必要だと評価し、現時点で現行システムに実害はないとした。一方で手法が将来改良される可能性は否定できないとして、各組織が耐量子暗号への移行を続けるよう推奨している。",
+      "why_it_matters": "耐量子暗号の長期的な安全性の前提が、AIが支援する暗号解読研究によって揺らぎ始めていることを示す。",
+      "tags": [
+        "Anthropic",
+        "暗号",
+        "量子コンピュータ"
+      ],
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement",
+      "original_title": "Anthropic, OpenAI, and others push for urgent upgrade to advanced encryption",
+      "original_lang": "en",
+      "published_at": "2026-12-03T10:28:30Z",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS505_QUANTUM_COMPUTING_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_credit": "The Verge"
+    },
+    {
+      "section": "models",
+      "importance": 4,
+      "title": "Gemini API、会話途中の指示変更に対応",
+      "summary": "Googleがプレビュー機能を追加。プロンプトキャッシュを保ったまま、会話の途中でシステム指示やツールを更新できるようになった。",
+      "detail": "従来、Gemini APIでシステム指示やツールの構成を変えるとプロンプトキャッシュが無効になり、会話履歴全体を再処理する必要があった。新設のInteractions APIに追加された`system_input`ステップを使うと、ユーザー発言より優先度の高い指示を会話の途中で追加・削除でき、それ以前のターンのキャッシュはそのまま有効になる。対象はGemini 4系列モデル全て、パブリックプレビューとして公開され追加料金はない。権限の動的な切り替えや、セッション中に判明した制約の反映など、長時間動くエージェント向けの用途が想定されている。",
+      "why_it_matters": "長時間稼働するAIエージェントが、処理コストを増やさずに状況変化へ柔軟に対応できるようになる。",
+      "tags": [
+        "Gemini",
+        "API",
+        "Google"
+      ],
+      "source_name": "Google",
+      "source_url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
+      "original_title": "Introducing mid-conversation instructions in the Gemini API",
+      "original_lang": "en",
+      "published_at": "2026-12-03T18:00:00Z",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/hero_light_1a_horizon_2784x1566.max-600x600.format-webp.webp",
+      "image_credit": "Google"
+    },
+    {
+      "section": "models",
+      "importance": 3,
+      "title": "OpenAI、gpt-5・o3系列を12月11日に終了",
+      "summary": "OpenAIがAPIのgpt-5・o3・o3-pro系列を12月11日に提供終了する。推奨移行先は最近のGPT-6.2系モデルに変更された。",
+      "detail": "2026年6月11日の非推奨アナウンスから半年を経て実施される終了で、gpt-5・gpt-5-mini・gpt-5-nano・gpt-5-pro・o3・o3-proの各スナップショットが対象になる。11月17日のGPT-6.2リリースに伴い、公式が示す推奨移行先はgpt-6.1-sol系からgpt-6.2-sol系などへ変更された。対象モデルを基にしたファインチューニングモデルは同日に推論が停止し、一部の旧ベースモデルでは新規ファインチューニングジョブの受付も12月15日に終了する。パラメータ名の互換性や長文入力時の課金単価の違いにも注意が必要とされている。",
+      "why_it_matters": "移行先の指定が直前で変わったため、対応を後回しにしている開発者は想定外の挙動停止に遭う可能性がある。",
+      "tags": [
+        "OpenAI",
+        "API",
+        "モデル終了"
+      ],
+      "source_name": "OpenAI",
+      "source_url": "https://developers.openai.com/api/docs/deprecations",
+      "original_title": "API Deprecations",
+      "original_lang": "en",
+      "published_at": "2026-12-03T21:37:19Z"
+    },
+    {
+      "section": "tools",
+      "importance": 4,
+      "title": "OpenAI、常時稼働エージェント「dots」を拡大",
+      "summary": "OpenAIが自律的に動くエージェント機能「dots」をChatGPT Plus・Business・Enterprise向けに拡大。欧州でも利用可能になった。",
+      "detail": "dotsは2026年9月に先行公開された、独自の仮想コンピュータ上でタスクを継続的に実行するエージェント機能。12月2日、Plus・Business・Premiumプランの利用者、および欧州経済領域・英国・スイスのユーザーへ提供範囲を拡大した。Slack・Gmail・Figmaなど1万以上のサービス連携や、1Passwordなどを通じたサイトへのログインに対応し、米国の一部Proユーザー向けにはSMSでのやり取りも試験提供されている。レストラン予約や価格監視、顧客フィードバック収集などのタスクを人手を介さず任せられるとしている。",
+      "why_it_matters": "常時稼働エージェントの対象が広がることで、日常業務の自動委任が一般ユーザー層にも急速に普及する可能性がある。",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "AIエージェント"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/02/openai-rolls-out-dots-agent-to-chatgpt-plus",
+      "original_title": "OpenAI rolls out Dots agent to ChatGPT Plus",
+      "original_lang": "en",
+      "published_at": "2026-12-02T14:35:00Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Family-scheduling.jpeg?resize=1200,675",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "tools",
+      "importance": 3,
+      "title": "AWS、野良AIエージェントを検出する新機能",
+      "summary": "AWSがre:Invent 2026で、AWS・Azure・Google Cloud上のAIエージェントを自動検出する「AWS Continuum for agents」をプレビュー公開した。",
+      "detail": "社内で把握されずに稼働する「野良AIエージェント」の増加が、権限過多などのセキュリティリスクとして課題になっている。11月30日から開催のAWS re:Invent 2026で発表されたこの新機能は、マルチクラウドに対応し、稼働中のエージェントが使うAIモデル・フレームワーク・ツール・アイデンティティを自動的に把握する。さらに各エージェントの設計目的を分析し、割り当てられた権限が目的に対して過大でないかを判断して報告する。AWS上のエージェントには、Agent Registryへの自動登録やプロンプト保護なども提供される。",
+      "why_it_matters": "AIエージェントの急増に監視が追いついていない企業にとって、権限の棚卸しを自動化できる点は意義が大きい。",
+      "tags": [
+        "AWS",
+        "AIエージェント",
+        "セキュリティ"
+      ],
+      "source_name": "AWS",
+      "source_url": "https://www.publickey1.jp/blog/26/aiawsazuregoogle_cloudaiaws_continuum_for_agents.html",
+      "original_title": "野良AIエージェントを許さずAWS、Azure、Google Cloudで稼働するすべてのAIエージェントを自動的に検出、把握する「AWS Continuum for agents」プレビュー公開",
+      "original_lang": "ja",
+      "published_at": "2026-12-02T15:53:35Z",
+      "image_url": "https://www.publickey1.jp/2026/awscontinuum4agents-lpv.png",
+      "image_credit": "AWS"
+    },
+    {
+      "section": "cloud",
+      "importance": 4,
+      "title": "AWS、顧客データセンターにClaude提供へ",
+      "summary": "AWSが顧客のデータセンター内にAI基盤を構築する「AWS AI Factories」で、OpenAIとAnthropicのモデルをBedrock経由で提供開始すると発表した。",
+      "detail": "AWS AI FactoriesはAWSが顧客施設内にTrainiumプロセッサやNVIDIA GPU搭載機器を持ち込み、運用まで担う、オンプレミス版AWSリージョンのようなサービス。今回新たに、このAI Factories基盤上でAmazon Bedrock経由のマネージドサービスとして、OpenAIとAnthropicのモデルを提供すると発表された。現在はプレビュー段階で、正式提供の時期は示されていない。データを自社データセンター外に出さずにChatGPTやClaudeを利用できるようになるため、機密データを扱う企業や規制業種での採用が進みやすくなるとみられる。",
+      "why_it_matters": "大手クラウドが主要LLMをオンプレミスでも提供し始めることで、データ主権を重視する企業のAI導入の障壁が下がる。",
+      "tags": [
+        "AWS",
+        "Claude",
+        "データセンター"
+      ],
+      "source_name": "AWS",
+      "source_url": "https://www.publickey1.jp/blog/26/aws_ai_factoriesclaudeopenai_chatgpt.html",
+      "original_title": "「AWS AI Factories」、顧客のデータセンターでClaudeやOpenAI ChatGPTを提供へ",
+      "original_lang": "ja",
+      "published_at": "2026-12-03T15:29:28Z",
+      "image_url": "https://www.publickey1.jp/2026/awsaifactories-openai-anthropic-ann02.png",
+      "image_credit": "AWS"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "OpenAI、SpaceX傘下Cursorへの提供を継続",
+      "summary": "OpenAIがSpaceX傘下の開発ツール「Grok Build」(旧Cursor)へのモデル提供終了方針を撤回。新契約で最上位モデルの提供も決めた。",
+      "detail": "SpaceXは約600億ドルでCursorを買収したと報じられ、OpenAIは8月に11月12日でのモデル提供終了を発表していたが、期限が近づくと一度延長していた。12月2日、OpenAIとSpaceXが新契約に合意したと発表し、Cursorは「Grok Build」に改称された上でOpenAIのモデル提供が継続されることになった。最上位モデル「Astra」へのアクセスも拡大され、モデルや出力の利用に関する保護策を強化するとしている。上場を控えるOpenAIが、収益性の高いコーディング製品のシェアを手放したくなかった可能性があると報じられている。",
+      "why_it_matters": "競合マスク氏傘下への提供継続は、AIコーディング市場でのシェア維持を収益より優先した可能性を示していると考えられる。",
+      "tags": [
+        "OpenAI",
+        "SpaceX",
+        "Cursor"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex",
+      "original_title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+      "original_lang": "en",
+      "published_at": "2026-12-03T02:10:36Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2024/12/GettyImages-2188228027_e26224.jpg?resize=1200,917",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "本番AIのKPI達成率、APACで37%に留まる",
+      "summary": "IDC調査で、2025年にアジア太平洋(日本除く)で本番稼働したAIのうちKPI目標を達成できたのは37%のみだったと判明した。",
+      "detail": "IDCが2025年12月実施の調査などをもとに分析したところ、アジア太平洋地域(日本を除く)で2025年に本番稼働していたAIシステムのうち、KPI目標を達成できたのは37%にとどまった。一方で、組織の78%が2027年に向けたコスト増加要因の上位3つにAI関連支出を挙げているとされ、投資と成果の乖離が示されている。今後の見通しとしては、中小企業の約4割が2028年までにパッケージ型AIエージェントを完全導入し、大企業の約2割は同時期までにAIエージェントを完全自律で運用すると予測されている。",
+      "why_it_matters": "投資が先行する一方で成果が伴っていない実態が示され、AI導入の効果検証の甘さが浮き彫りになっている。",
+      "tags": [
+        "AI導入",
+        "IDC",
+        "KPI"
+      ],
+      "source_name": "IDC",
+      "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/03/news027.html",
+      "original_title": "6割超の本番AI、KPIを達成できていなかった　IDC調査",
+      "original_lang": "ja",
+      "published_at": "2026-12-02T23:00:00Z",
+      "image_url": "https://image.itmedia.co.jp/enterprise/articles/2612/03/cover_news027.jpg",
+      "image_credit": "IDC"
+    },
+    {
+      "section": "research",
+      "importance": 3,
+      "title": "Ai2、3D理解に対応したVLM「Molmo 3」公開",
+      "summary": "Ai2がオープンウェイトの視覚言語モデル「Molmo 3」を公開。画像内の物体の距離や向きなど3D理解に対応した。",
+      "detail": "Ai2(Allen Institute for AI)はこれまでMolmo 2で画像・動画理解モデルを公開してきた。12月3日公開のMolmo 3は、自然言語で指定した対象物を点・セグメンテーションマスク・3Dバウンディングボックスで特定でき、距離の推定や表面の向きの判定、異なるカメラ視点をまたいだ対応づけにも対応する。4Bと8Bの2サイズで、ウェイト・データ・コードをすべて公開した。独自の空間推論ベンチマークではQwen3.8-27Bなどより大きなモデルを上回る結果を示したが、セグメンテーションなど一部の項目では専用モデルのSAM 3に劣るとされている。",
+      "why_it_matters": "オープンウェイトモデルが3D空間理解でも実用域に近づけば、ロボティクスや拡張現実への応用が広がると考えられる。",
+      "tags": [
+        "Ai2",
+        "VLM",
+        "オープンウェイト"
+      ],
+      "source_name": "Ai2",
+      "source_url": "https://huggingface.co/blog/allenai/molmo3",
+      "original_title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "original_lang": "en",
+      "published_at": "2026-12-03T15:55:32Z",
+      "image_url": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/mpLewATi6p_otMCAqA1eR.png",
+      "image_credit": "Ai2"
+    },
+    {
+      "section": "japan",
+      "importance": 3,
+      "title": "安川電機、両腕AIロボットの販売を開始",
+      "summary": "安川電機が内蔵カメラとトルクセンサーを備えた双腕AIロボット「MOTOMAN NEXT-NHC10DE」の販売を開始した。",
+      "detail": "製造現場では、両手を使う複雑な作業の多くが人手に依存しており、自動化が課題となっていた。安川電機が発売した人協働型双腕ロボット「MOTOMAN NEXT-NHC10DE」は、計15軸の自由度を持ち、内蔵カメラと新たに開発したトルクセンサーを搭載する。これにより、両手の協調動作が必要な複雑な作業の自動化を支援するとしている。これまで自動化が難しかった工程への適用が見込まれている。",
+      "why_it_matters": "人手に依存していた複雑な協調作業の自動化が進めば、製造現場の人手不足対策として広がる可能性がある。",
+      "tags": [
+        "安川電機",
+        "ロボット",
+        "製造"
+      ],
+      "source_name": "ITmedia MONOist",
+      "source_url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news051.html",
+      "original_title": "安川電機がカメラ内蔵の双腕AIロボット、両手を使う複雑作業を自動化へ",
+      "original_lang": "ja",
+      "published_at": "2026-12-03T05:00:00Z"
+    }
+  ]
+}
