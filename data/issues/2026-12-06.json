@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T06:46:37+09:00",
+  "headline": "OpenAIとAnthropic、暗号の弱点発表",
+  "lead": "OpenAIとAnthropicは、インターネットの暗号を支える数学的な弱点を共同で公表し、耐量子暗号への早期移行を呼びかけた。NvidiaのJensen Huang氏の議会証言公開やTSMCの大型投資など、AIを支える半導体・インフラ分野でも大きな動きがあった。AI動画生成が実写との境界を揺るがす一方、ローソンは調理ロボでラーメン販売を始めるなど、AIの実用化も進んでいる。",
+  "articles": [
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "OpenAIとAnthropic、暗号の弱点を共同発表",
+      "summary": "OpenAIとAnthropicは、未公開モデルの検証中にインターネットの暗号技術に数学的な弱点を発見したと共同声明を発表した。NISTの耐量子暗号標準には影響しないとしている。",
+      "detail": "両社の研究者は、ここ数か月、未公開モデルをテストする中でそれぞれ独立に、現在のインターネットの暗号を支える数学的基盤に弱点があることを発見した。両社は発見後ただちに米政府に報告し、開示の時期や内容を協議してきたという。弱点の技術的詳細は公表されていないが、NISTが策定した耐量子暗号(PQC)標準には影響せず、差し迫った脅威でもないとしている。両社は政府によるPQCへの早期移行を支持し、自社システムの移行計画を2027年前半に前倒しすると表明した。今回の発見を悪用する攻撃手法の開発を支援しないよう、モデルの安全対策も強化するとしている。",
+      "why_it_matters": "インターネットの安全性を支える暗号基盤に関わる発見であり、AI企業が国家の重要インフラのセキュリティに直接関与する事例として注目される。",
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "セキュリティ",
+        "暗号"
+      ],
+      "source_name": "Anthropic",
+      "source_url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "original_title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "original_lang": "en",
+      "published_at": "2026-12-05T09:00:00Z",
+      "image_url": "https://assets.claude.com/6d4a0d28992ade92d6fa63646fd9c9d318245c6c.jpg",
+      "image_credit": "Anthropic"
+    },
+    {
+      "section": "models",
+      "importance": 3,
+      "title": "Claude、Apple Watchで音声対話に対応",
+      "summary": "Anthropicは「Claude」のApple Watch版を公開し、無料プランを含む全プランで音声での会話が可能になった。watchOS 26以降が必要。",
+      "detail": "Apple Watch版のClaudeアプリでは、新規会話の開始や過去の会話の選択を声で行い、Claudeも音声で応答する。応答中は「聞いている」「考えている」「話している」の状態が画面に表示される。設定からモデルや声色、言語、応答速度を変更できるほか、位置情報・カレンダー・リマインダーの読み取りにも対応する。外部ツールを使う際は承認カードが表示され、ユーザーの許可なく実行されない仕組みになっている。利用にはペアリング済みのiPhoneとwatchOS 26以降が必要。",
+      "why_it_matters": "スマホを取り出さずに声だけでAIアシスタントを使える場面が広がり、ウェアラブル端末でのAI利用競争が一段と進む可能性がある。",
+      "tags": [
+        "Claude",
+        "Anthropic",
+        "Apple Watch"
+      ],
+      "source_name": "Anthropic",
+      "source_url": "https://support.claude.com/en/articles/18637277-use-claude-for-apple-watch",
+      "original_title": "Use Claude for Apple Watch",
+      "original_lang": "en",
+      "published_at": "2026-12-04T22:00:00Z",
+      "image_url": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
+      "image_credit": "Anthropic"
+    },
+    {
+      "section": "cloud",
+      "importance": 2,
+      "title": "AWS、Quick/Kiro利用状況の可視化機能を公開",
+      "summary": "AWSは、社内AIアシスタント「AWS Quick」とコーディングエージェント「Kiro」の利用状況を可視化するセットアップ手順を公開した。チャット数や稼働時間を記録する。",
+      "detail": "管理者向けに、チャット利用、エージェント稼働時間、フィードバック、インデックス利用の4種類のログをAmazon S3に集約し、Quickのデータセットとダッシュボードとして閲覧できるようにする、オープンソースのセットアップスクリプトが公開された。ログは1日1回自動更新され、手動更新も可能。アクセス権限はQuickの管理者が所有者となり、共有範囲を設定できる。Kiroの利用レポートや組織内のユーザー情報と結合して分析することも可能だが、個々のユーザーの行動が特定される点には注意が必要とされる。",
+      "why_it_matters": "企業がAI活用の社内浸透度を数値で把握し、投資判断や社内展開の優先順位付けに使える基盤が整ったことを示す。",
+      "tags": [
+        "AWS",
+        "AWS Quick",
+        "Kiro"
+      ],
+      "source_name": "AWS",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization",
+      "original_title": "Monitor AWS Quick and Kiro usage and adoption across your organization",
+      "original_lang": "en",
+      "published_at": "2026-12-04T15:47:36Z",
+      "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/25/ML-22467-1.png",
+      "image_credit": "AWS Machine Learning Blog"
+    },
+    {
+      "section": "industry",
+      "importance": 4,
+      "title": "フアン氏、議会証言で「覚えていない」138回",
+      "summary": "Nvidiaのジェンセン・フアンCEOの非公開議会証言が公開され、「覚えていない」と138回、「知らない」と122回答えていたことが分かった。",
+      "detail": "米下院が公開した証言録によると、フアン氏はシンガポール企業Megaspeedへのクラウドアクセス承認や、同社幹部で不倫関係にあったアリス・フアン氏との関係について問われ、多くを「覚えていない」と繰り返した。中国の情報機関との関係については「スパイだとは思わなかった」と否定した。証言後、上院銀行委員会でも超党派議員から信頼性を厳しく批判された。Nvidiaはフアン氏や他幹部の行動調査を理由に、規制当局への四半期報告の提出を遅らせている。下院委員長らは説明責任の追及を続け、年内の輸出規制法案成立を主張している。",
+      "why_it_matters": "AI向け先端半導体の輸出管理をめぐる企業統治への信頼が問われており、米国の対中規制強化の議論に直結する可能性がある。",
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "半導体",
+        "議会証言"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall",
+      "original_title": "Jensen Huang does not recall",
+      "original_lang": "en",
+      "published_at": "2026-12-05T16:45:11Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "OpenAIの年換算収益、500億ドル前後で伸び鈍化",
+      "summary": "WSJ報道によると、OpenAIの年換算収益は11月末時点で約500億ドルとなり、四半期の成長は社内目標を下回った。新モデルの課金ミスも影響したとされる。",
+      "detail": "11月17日に新フラッグシップモデル「GPT-6.2 Astra」「Sol」を公開したが、売上は期待通りには伸びなかったという。発売当初、利用料が誤って割引される課金ミスがあり、修正後は利用上限に達する速度がAstraで40%、Solで25%速くなったと説明されている。一方、CFOのサラ・フライアー氏は、サイバーマンデー当日の広告売上を年換算すると30億ドル規模になると述べ、広告事業は伸びているとされる。OpenAIは1,300億ドル超の資金を保有し、新規株式公開に向けた財務開示の準備も進んでいるという。",
+      "why_it_matters": "生成AIの商用化が最も進んでいるOpenAIでも成長鈍化の兆しがみられ、AI業界全体の収益化ペースを測る指標として注目される。",
+      "tags": [
+        "OpenAI",
+        "収益",
+        "ChatGPT"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b",
+      "original_title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "original_lang": "en",
+      "published_at": "2026-12-05T00:14:47Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "industry",
+      "importance": 4,
+      "title": "TSMC、アリゾナ工場に1000億ドル追加投資",
+      "summary": "TSMCは米アリゾナの半導体拠点に新たに1000億ドルを投資すると発表した。先端チップへの旺盛な需要が背景にある。",
+      "detail": "第5工場の起工式で発表された。アリゾナ拠点にはすでに5つの工場があり、2020年の最初の投資額120億ドルから、累計投資額は大幅に拡大してきた。CEOのC.C. Wei氏は、米国内で最先端の半導体エコシステムを構築する方針を示した。起工式にはApple、AMD、Broadcom、Qualcommの首脳が出席したが、NvidiaのJensen Huang氏は欠席した。AI向け先端チップの需要拡大が投資加速の背景にあるとみられる。",
+      "why_it_matters": "AIブームを支える先端チップの供給能力拡大が米国内で加速しており、AI産業の成長を左右する供給制約の緩和につながる可能性がある。",
+      "tags": [
+        "TSMC",
+        "半導体",
+        "アリゾナ"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips",
+      "original_title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "original_lang": "en",
+      "published_at": "2026-12-04T22:07:35Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "YouTube、「完全AI」楽曲をサブスク収益対象外に",
+      "summary": "YouTubeは音楽サブスクの収益分配から、全体がAI生成された「完全AI」楽曲を除外する方針を発表した。人間のアーティストへの収益還元を重視するという。",
+      "detail": "対象は楽曲全体がAIで生成されたものに限られ、AI要素を一部含む楽曲は除外されない。YouTubeは楽曲の削除や広告収益の停止は行わないとしている。合わせて、アーティストが自分の声をAIで模倣した楽曲を検索・削除申請できるツールの導入や、おすすめ機能で人間が制作した高品質な音楽を優先する方針も示した。Tidalが先月「完全AI」楽曲を禁止したのと同様の線引きだと指摘されている。",
+      "why_it_matters": "音楽配信プラットフォームがAI生成コンテンツと人間の創作物をどう区別し収益を配分するかの先例となり、他のプラットフォームの対応にも影響しうる。",
+      "tags": [
+        "YouTube",
+        "AI音楽",
+        "著作権"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts",
+      "original_title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "original_lang": "en",
+      "published_at": "2026-12-05T18:51:03Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2024/07/youtube-music-icon.jpg?resize=1200,800",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "research",
+      "importance": 3,
+      "title": "AI動画が「別アングル」生成、実写との境界が曖昧に",
+      "summary": "AI動画生成ツールが実写映像から新たなカメラアングルを作り出せるようになり、実写とAI生成の境界が一層わかりにくくなっている。",
+      "detail": "Higgsfieldが内包する「Seedance」というモデルは、1本の正面動画から別アングルの映像を生成できるが、見えない部分はAIが推測して補うため、画角ごとに矛盾が生じることもあるという。AMDが8.2億ドルで買収したWorld Labsの「Atlas」は、複数のスマートフォンで撮った静止画から3Dシーンを構築し、実際にはなかったカメラワークでの映像を作る。The Vergeの記者が自分の映像で試したところ、背景や細部の多くは本物に近く再現されたが、文字情報などに不自然な点が残った。実写を土台にする分、真偽の判別が一段と難しくなっている。",
+      "why_it_matters": "実写を起点にした映像生成が普及すると、動画の「どこまでが本当か」を見分けることが一段と困難になり、誤情報対策の難度が上がる可能性がある。",
+      "tags": [
+        "AI動画",
+        "World Labs",
+        "Higgsfield"
+      ],
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "original_title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "original_lang": "en",
+      "published_at": "2026-12-04T12:00:00Z",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_credit": "The Verge"
+    },
+    {
+      "section": "japan",
+      "importance": 2,
+      "title": "ローソン、調理ロボ「鍋さばき」のラーメン発売",
+      "summary": "ローソンは調理ロボット「I-Robo 2」を使ったラーメンを、3店舗限定で12月3日から順次発売する。スマホや店内端末で注文できる。",
+      "detail": "TechMagic製の調理ロボット「I-Robo 2」が、かき混ぜから加熱、鍋の洗浄までを自動で行い、出来立てのラーメンを提供する。江東潮見一丁目店、横浜樽町三丁目店、海老名中央店の3店舗限定で、「鍋さばき！醤油ラーメン」など計5種類を販売する。ローソンは2025年7月から鍋さばきロボの実証を進めており、現在はチャーハンや焼きそばなど16品を扱っている。今回はラーメンへの展開が新しい点となる。",
+      "why_it_matters": "コンビニの店内調理にロボットとAIを組み合わせる動きが、品目を広げながら実用段階に進んでいることを示す。",
+      "tags": [
+        "ローソン",
+        "調理ロボット",
+        "コンビニ"
+      ],
+      "source_name": "ITmedia AI+",
+      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/05/2000003746",
+      "original_title": "ローソン「鍋さばきロボ」が調理したラーメン発売　スマホで注文、店内調理　3店舗限定",
+      "original_lang": "ja",
+      "published_at": "2026-12-04T23:00:00Z",
+      "image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/05/2000003746/10013846/2048",
+      "image_credit": "ITmedia AI+"
+    }
+  ]
+}
