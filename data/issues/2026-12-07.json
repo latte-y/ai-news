@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T07:10:00+09:00",
+  "headline": "暗号の弱点発見、AI安全性に警鐘",
+  "lead": "OpenAIとAnthropicが未公開モデルのテスト中に暗号理論の弱点を発見したと共同声明を発表し、英MI6長官はAIの「再帰的自己改善」が目前に迫っていると警告した。Claude Codeの設定ファイルからの認証情報流出や、富士通の新AIアーキテクチャへの賛否など、AIの安全性・信頼性を問う話題が相次いだ一日だった。",
+  "articles": [
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "OpenAIとAnthropic、暗号の弱点発見と共同声明",
+      "summary": "OpenAIとAnthropicは未公開モデルのテスト中に見つけた暗号理論上の弱点について共同声明を発表。差し迫った脅威ではないとしつつ、自社の耐量子暗号移行を2027年上半期に前倒しする。",
+      "detail": "OpenAIとAnthropicの研究者は、未公開のAIモデルを安全性テストする過程で、それぞれ独立にインターネットの暗号を支える数学理論の弱点を発見した。弱点は暗号の基礎数学そのものに内在し以前から存在していたもので、NISTの耐量子暗号(PQC)標準には影響しないとされる。両社は発見後速やかに米政府へ報告し、開示内容やタイミングを調整してきた。これを受け両社は、従来「数年先」としていた自社システムのPQC移行目標を2027年上半期に前倒しし、重要なシステムはさらに早く移行するとしている。発見の具体的な手法は公表されていない。",
+      "why_it_matters": "AI自身が既存暗号の弱点を見つけられることを示す公開事例であり、他の研究機関による同様の発見を促し、PQC移行論議を加速させる可能性がある。",
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "セキュリティ",
+        "暗号"
+      ],
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "original_title": "Joint statement from OpenAI and Anthropic",
+      "original_lang": "en",
+      "published_at": "2026-12-05T18:13:53Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&h=900&fit=fill",
+      "image_credit": "OpenAI"
+    },
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "英MI6長官、AIの自己改善を警告",
+      "summary": "英秘密情報部(MI6)のメトレウェリ長官はドーハ・フォーラムでAIの「再帰的自己改善」が目前に迫っていると警告し、AI開発企業に3項目を要請した。",
+      "detail": "英秘密情報部(MI6)のメトレウェリ長官は12月5日、ドーハ・フォーラムでの演説で、AIが自らの能力を高めその成果がさらなる改善を生む「再帰的自己改善」(RSI)が目前に迫っていると警告した。防御側が脆弱性の修正に追われる競争になっているとし、重要インフラや経済を支える暗号への攻撃など広範なサイバー混乱の恐れを指摘した。シリコンバレーから上海まで各国のAI開発企業に対し、公開前の第三者による安全性評価、サイバー防御側への高性能モデル優先提供、人間監督下での自律性の段階的拡大という3点を要請した。英国は2027年のG20議長国としてAIの安全な活用に関する国際合意形成を目指すという。",
+      "why_it_matters": "各国の情報機関トップが公の場でAIの自己改善リスクに言及するのは異例で、安全性評価を巡る国際的な規制論議が今後加速する可能性がある。",
+      "tags": [
+        "AI安全性",
+        "MI6",
+        "規制"
+      ],
+      "source_name": "ITmedia NEWS",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/06/2000003754",
+      "original_title": "英MI6長官、AIの「再帰的自己改善」が目前に迫っていると警告　開発企業に3つの要請",
+      "original_lang": "ja",
+      "published_at": "2026-12-06T06:38:32Z",
+      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/06/2000003754/10013873/2048",
+      "image_credit": "ITmedia NEWS"
+    },
+    {
+      "section": "tools",
+      "importance": 4,
+      "title": "Claude Codeの設定ファイルから認証情報流出",
+      "summary": "セキュリティ企業Apiiroなどの調査で、Claude Codeの承認コマンドを記録する設定ファイルから、公開GitHubリポジトリ上で多数の認証情報が見つかったと分かった。",
+      "detail": "セキュリティ企業Apiiroは11月、公開GitHub上の.claude/settings.local.jsonファイル約10万件超を調査し、1,122件(1.1%)に実際の認証情報が含まれ、合計1,379件の秘密情報を確認したと報告した。原因は、Claude Codeでコマンド実行を「今後確認しない」と承認すると、入力したパスワードを含むコマンド文字列がそのまま許可ルールとしてこのファイルに保存される仕様にある。後続のGitGuardianの調査では同種のファイルから31,088件の秘密情報が見つかり、5,343件は検出時点でも有効だったという。Apiiroはファイルをgitの管理対象から外し、.gitignoreに追加した上で、漏えいした認証情報を再発行するよう推奨している。",
+      "why_it_matters": "AIコーディングエージェントの便利な自動承認機能が、意図せず機密情報を公開リポジトリに残す新たな漏えい経路になり得ることを示す事例。",
+      "tags": [
+        "Claude Code",
+        "セキュリティ",
+        "認証情報漏えい"
+      ],
+      "source_name": "@IT",
+      "source_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html",
+      "original_title": "Claude Code「今後確認しない」の意外なワナ　公開リポジトリ1122件で認証情報の漏えいが発覚した理由",
+      "original_lang": "ja",
+      "published_at": "2026-12-06T20:00:00Z"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "Apple、AIエージェント専用ストアを検討か",
+      "summary": "Bloombergの報道によると、AppleはSiriのエージェント化を進める中、サードパーティ製AIエージェントを束ねる専用のApp Store区分を構築する可能性がある。",
+      "detail": "Bloombergのマーク・ガーマン氏の報道によれば、AppleはSiriを完全なエージェント型AIアシスタントへ転換し、サードパーティのサービスと連携させる計画を進めている。これまでそうした連携機能がApp Store内に専用セクションとして設けられるとの見方があったが、新たな報道では、AppleがAIエージェント向けのApp Storeそのものを構築する可能性があるとされる。具体的な提供時期や対象範囲は明らかになっていない。あくまで計画段階の報道であり、Appleは公式に確認していない。",
+      "why_it_matters": "実現すればApp Storeの審査・収益分配の仕組みがAIエージェントにも適用され、エージェント経済圏の主導権争いに影響する可能性がある。",
+      "tags": [
+        "Apple",
+        "AIエージェント",
+        "App Store"
+      ],
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "original_title": "Apple could build an App Store for AI agents",
+      "original_lang": "en",
+      "published_at": "2026-12-06T19:11:59Z",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_credit": "The Verge"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "YouTube、AI生成音楽への対応を強化",
+      "summary": "YouTubeは歌声を検知する新ツールの展開を始め、AI生成楽曲をおすすめ表示で抑制するなど、AI音楽への対応を強化すると発表した。",
+      "detail": "YouTubeは、既存の顔検知ツールに続き、歌声を検知してAIによる模倣を特定する新ツールの展開を始めたと公式ブログで発表した。アーティストや権利者はこの仕組みを使って、無断で声を模倣した楽曲の削除を求めたり、そのまま公開を許可したりできる。あわせて、品質の低いAI生成楽曲がおすすめに表示されにくくなるよう調整し、YouTube MusicではAIが制作に大きく関与した楽曲にラベルを表示するという。報道によれば、完全にAIで生成された楽曲は音楽サブスクリプションの収益分配対象から外されるともされるが、この点はYouTube自身の発表では明示されていない。",
+      "why_it_matters": "TidalやDeezerに続き主要プラットフォームがAI生成音楽への収益配分を見直す動きが広がれば、AI音楽制作の収益モデルに影響する可能性がある。",
+      "tags": [
+        "YouTube",
+        "AI音楽",
+        "著作権"
+      ],
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+      "original_title": "YouTube is demonetizing AI music",
+      "original_lang": "en",
+      "published_at": "2026-12-06T16:21:15Z",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&strip=all&crop=0,0,100,100",
+      "image_credit": "The Verge"
+    },
+    {
+      "section": "japan",
+      "importance": 3,
+      "title": "富士通、独自AIアーキテクチャ「PHOTON」発表",
+      "summary": "富士通は既存の大規模言語モデルを高速化できる新アーキテクチャ「Kozuchi PHOTON」と、独自学習した「PHOTON 35B A3B」を発表した。",
+      "detail": "富士通は12月4日、Transformer系オープンウェイトモデルを変換して高速化する新アーキテクチャ「Fujitsu Kozuchi PHOTON」と、同アーキテクチャで学習した日本語LLM「PHOTON 35B A3B」を発表した。自社計測では他社モデルの変換で最大11.4倍の高速化、PHOTON 35B A3Bは26種のベンチマークでGemma 4 26B A4Bを上回り(56.5%対37.6%)、推論速度は最大8.3倍になったという。これらの数値はいずれも富士通独自計測によるもので、重みや詳細な測定条件は非公開。SNS上では「世界初」といった打ち出し方や比較条件の不透明さを指摘する声もあり、基礎技術自体は学会発表済みで妥当という評価と、発表の訴求の強さへの懐疑が併存している。",
+      "why_it_matters": "国産AI基盤技術への期待が高まる中、性能訴求の根拠をどこまで検証可能な形で示せるかが今後の技術発表の信頼性を左右する可能性がある。",
+      "tags": [
+        "富士通",
+        "国産LLM",
+        "ベンチマーク"
+      ],
+      "source_name": "Qiita",
+      "source_url": "https://qiita.com/outcast_zari/items/facfb02923006322c643",
+      "original_title": "🤖富士通PHOTONはなぜ叩かれてしまったのか ── 技術の中身より先に「看板」が独り歩きした話🖥️",
+      "original_lang": "ja",
+      "published_at": "2026-12-06T20:16:33Z",
+      "image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnBicy50d2ltZy5jb20lMkZwcm9maWxlX2ltYWdlcyUyRjIwNjU4NDg2Mjc5NTcwMjY4MTYlMkY0empBU2pEYV9iaWdnZXIuanBnP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz04NjZmODE2MDI2YjAxMjI0ZTc3M2Q4MjY2Mzc4ZThhYQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D0a61f835053aa2772fc92c012ee35d48?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUYwJTlGJUE0JTk2JUU1JUFGJThDJUU1JUEzJUFCJUU5JTgwJTlBUEhPVE9OJUUzJTgxJUFGJUUzJTgxJUFBJUUzJTgxJTlDJUU1JThGJUE5JUUzJTgxJThCJUUzJTgyJThDJUUzJTgxJUE2JUUzJTgxJTk3JUUzJTgxJUJFJUUzJTgxJUEzJUUzJTgxJTlGJUUzJTgxJUFFJUUzJTgxJThCJTIwJUUyJTk0JTgwJUUyJTk0JTgwJTIwJUU2JThBJTgwJUU4JUExJTkzJUUzJTgxJUFFJUU0JUI4JUFEJUU4JUJBJUFCJUUzJTgyJTg4JUUzJTgyJThBJUU1JTg1JTg4JUUzJTgxJUFCJUUzJTgwJThDJUU3JTlDJThCJUU2JTlEJUJGJUUzJTgwJThEJUUzJTgxJThDJUU3JThCJUFDJUUzJTgyJThBJUU2JUFEJUE5JUUzJTgxJThEJUUzJTgxJTk3JUUzJTgxJTlGJUU4JUE5JUIxJUYwJTlGJTk2JUE1JUVGJUI4JThGJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9N2YyMzc3MjE1OTk5NmZmMzczZTg5Y2ZjNmU3ZmMyYWY&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBvdXRjYXN0X3phcmkmdHh0LWNvbG9yPSUyMzNBM0MzQyZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz1lODY2ZDY2MDE1ZDYxMDBmNTFmMDcwY2RlOGY1ZmI4NQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=29dd35928acecb5fd901e61d0f616e08",
+      "image_credit": "Qiita"
+    },
+    {
+      "section": "models",
+      "importance": 3,
+      "title": "動画生成モデル「MAGI-2」が正式公開",
+      "summary": "Sand AIは480BパラメータのMoE動画生成モデル「MAGI-2」を公開し、最大30秒の1080p動画を音声同期つきで生成できるとしている。",
+      "detail": "AIスタートアップSand AIは11月24日、480Bパラメータ(アクティブ28B)のMixture of Experts動画生成モデル「MAGI-2」を公開した。最大30秒・1080pの動画を音声・リップシンク同期つきで一度に生成でき、最大20件の参照画像による制御(Omni-Reference)や開始・終了フレーム指定にも対応するという。同社はArtificial AnalysisのI2V(画像から動画)部門で1位、コストは主要な非公開モデルの約7分の1と主張しているが、これは自社発表によるもので第三者による検証は確認できていない。前身の114Bモデル「MAGI-2 Preview」はApache 2.0で重み公開済みだが、今回の480Bモデルの重み公開時期は明らかではない。",
+      "why_it_matters": "動画生成モデルの大規模化と低コスト化が急速に進んでいることを示すが、ベンチマーク評価が自社発表に留まる点には注意が必要。",
+      "tags": [
+        "動画生成AI",
+        "MoE",
+        "Sand AI"
+      ],
+      "source_name": "Qiita",
+      "source_url": "https://qiita.com/yoxi957/items/e8cbb76993b0e0321f99",
+      "original_title": "Artificial Analysis I2V世界1位を約1/7の相対コストで達成：480B MoE動画モデル「MAGI-2」正式公開",
+      "original_lang": "ja",
+      "published_at": "2026-12-06T19:38:52Z",
+      "image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRmxoMy5nb29nbGV1c2VyY29udGVudC5jb20lMkZhJTJGQUNnOG9jSUdpYlBBMkNsQnJvM3RPQnFlTUI0ZTBoSk00dWNSRzIwVzlRMzhWWkdRTmd4VVRZayUzRHM5Ni1jP2l4bGliPXJiLTQuMS4xJmFyPTElM0ExJmZpdD1jcm9wJm1hc2s9ZWxsaXBzZSZiZz1GRkZGRkYmZm09cG5nMzImcz04NzM0MDc4YzhkNDA5YzE3MDMwMjYxNGU5MWQ2OTA5ZQ%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D7e866a2250cd576a997aaa065928b932?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9QXJ0aWZpY2lhbCUyMEFuYWx5c2lzJTIwSTJWJUU0JUI4JTk2JUU3JTk1JThDMSVFNCVCRCU4RCVFMyU4MiU5MiVFNyVCNCU4NDElMkY3JUUzJTgxJUFFJUU3JTlCJUI4JUU1JUFGJUJFJUUzJTgyJUIzJUUzJTgyJUI5JUUzJTgzJTg4JUUzJTgxJUE3JUU5JTgxJTk0JUU2JTg4JTkwJUVGJUJDJTlBNDgwQiUyME1vRSVFNSU4QiU5NSVFNyU5NCVCQiVFMyU4MyVBMiVFMyU4MyU4NyVFMyU4MyVBQiVFMyU4MCU4Q01BR0ktMiVFMyU4MCU4RCVFNiVBRCVBMyVFNSVCQyU4RiVFMiU4MCVBNiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTIwODJlMTE0NWYwNzBkYTM4NTg1YzRiMzE2ZThhNmMx&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDB5b3hpOTU3JnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9NTU2OGJmNzgxYWMwNjU3MzZkOWI3ZWNmNWY4YmRmNjU&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=09da5f221c51e6c86dacf42f288b32e0",
+      "image_credit": "Qiita"
+    },
+    {
+      "section": "tools",
+      "importance": 3,
+      "title": "Next.js 16.5、実験的にGo言語に対応",
+      "summary": "Vercelはウェブ開発フレームワーク最新版「Next.js 16.5」を公開し、ルートハンドラをGo言語で書く実験的機能などを追加した。",
+      "detail": "Vercelは12月2日、オープンソースのWebアプリケーションフレームワーク「Next.js 16.5」を公開した。App Routerにおいて、TypeScriptの`route.ts`と並べて`route.go`ファイルを置くことで、特定のAPIエンドポイントをGo言語で処理できる実験的機能を追加した。高速なコンパイルや単一の静的バイナリ、省メモリ、成熟した標準ライブラリを理由に挙げ、同社の計測では200リクエストの処理でGo版がTypeScript版の約5分の1のCPU時間で済んだという。将来的には本番サーバー自体もGoで実装し、Node.jsを経由せずリクエストを処理できるようにする計画もあるとしている。あわせてTurbopackのコールドコンパイルが76%高速化、メモリ使用量は38%削減されたという。",
+      "why_it_matters": "JS/TSの開発生産性とコンパイル言語の実行効率を組み合わせる動きは、AIがコード生成を担う時代に言語選択の基準を変える可能性がある。",
+      "tags": [
+        "Next.js",
+        "Vercel",
+        "Go"
+      ],
+      "source_name": "Publickey",
+      "source_url": "https://www.publickey1.jp/blog/26/nextjs_165gowebaijsts.html",
+      "original_title": "Next.js 16.5でGo言語によるWebアプリケーション開発が可能に。AI時代にはJS/TSの開発生産性だけでなく、コンパイル言語の効率性も重要に",
+      "original_lang": "ja",
+      "published_at": "2026-12-06T15:58:21Z",
+      "image_url": "https://www.publickey1.jp/2026/aksQKa3A.png",
+      "image_credit": "Publickey"
+    },
+    {
+      "section": "tools",
+      "importance": 2,
+      "title": "Datasette、SQLite分析AIエージェントを公開",
+      "summary": "Simon Willison氏らのDatasetteプロジェクトは、SQLiteデータの分析を助けるAIエージェント「Datasette Agent」を発表した。",
+      "detail": "Datasetteプロジェクトは、アドベントカレンダーの一環としてSQLiteデータベースの分析・探索を助けるAIエージェント「Datasette Agent」を紹介する動画を公開した。デモでは、可視化ツール「Datasette Charts」と連携し、データの欠落部分を説明する注釈をエージェントに追加させる様子を示している。agent.datasette.ioで公開されているプレビュー環境にGitHubアカウントでログインすれば、誰でも試すことができる(認証は不正利用防止が目的という)。",
+      "why_it_matters": "データ分析ツールにAIエージェントを統合する動きがオープンソースのデータ基盤にも広がっていることを示す。",
+      "tags": [
+        "Datasette",
+        "AIエージェント",
+        "SQLite"
+      ],
+      "source_name": "Simon Willison's Weblog",
+      "source_url": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "original_title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 5)",
+      "original_lang": "en",
+      "published_at": "2026-12-05T23:57:34Z",
+      "image_url": "https://static.simonwillison.net/static/2026/datasette-advent.webp",
+      "image_credit": "Simon Willison"
+    }
+  ]
+}
