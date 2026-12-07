@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T06:48:00+09:00",
+  "headline": "AIエージェント連携へ新提唱",
+  "lead": "NVIDIAやMicrosoft、OpenAI、Notionが企業間でAIエージェントを連携させる新構想を発表した一方、NVIDIAが中国当局と結んだ非公開の合意がAI覇権競争に影響した可能性も報じられた。国内では富士通がフルスクラッチの国産AIモデルを披露し、歌手Adoさんは生成AIファンアートへの懸念を改めて表明した。",
+  "articles": [
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "NVIDIA・MS・OpenAI・Notionが連携標準を提唱",
+      "summary": "NVIDIAとMicrosoft、OpenAI、Notionは12月7日、AIエージェント同士がスキルやメモリを共有できる「Interoperable Context」構想を共同で発表した。",
+      "detail": "4社はBloombergに公開した書簡で、企業向けAIエージェントが通知やタスクを別のエージェントに引き継げない「サイロ化」を課題に挙げた。既存の規格があれば採用・拡張し、無ければ共同で策定する方針で、他社にも参加を呼びかけている。想定例として、複数のエージェントが使える共通知識ベースや、一度作ったスキル・プラグインを異なるAIツールで再利用する仕組みを挙げた。詳細な仕様や提供時期はまだ示されていない。",
+      "why_it_matters": "主要AI企業が初めてエージェント間の相互運用を公式に標準化しようとする動きで、今後の業界標準づくりに影響する可能性がある。",
+      "tags": [
+        "NVIDIA",
+        "OpenAI",
+        "Microsoft",
+        "AIエージェント"
+      ],
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+      "original_title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+      "original_lang": "en",
+      "published_at": "2026-12-07T18:26:12Z",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_credit": "The Verge"
+    },
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "NVIDIAの非公開合意、中国AI台頭に関与か",
+      "summary": "2019年のMellanox買収でNVIDIAが中国当局と結んだ非公開条項が、DeepSeekなど中国AI企業の技術的な追い上げを助けた可能性があるとTechCrunchが報じた。",
+      "detail": "NVIDIAは2019年、ネットワーク機器大手Mellanoxを69億ドルで買収する際、中国の独占禁止当局から承認を得るため、中国企業が同社の技術に継続してアクセスできるとする非公開条項を受け入れたと報じられている。Reutersによれば、条項の一つはMellanoxの中核技術を米国に移転しないことを定めたものだという。DeepSeekは2024年、輸出規制対応版GPU「H800」でモデルを学習する際、帯域不足を補うためMellanox系のInfiniBand技術を活用したとされる。NVIDIAはTechCrunchの取材に応じていない。",
+      "why_it_matters": "米国の対中輸出規制が意図した効果を上げていない可能性を示す事例として、AI覇権競争における規制の実効性が問われている。",
+      "tags": [
+        "NVIDIA",
+        "DeepSeek",
+        "輸出規制",
+        "米中"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up",
+      "original_title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "original_lang": "en",
+      "published_at": "2026-12-07T21:23:35Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "models",
+      "importance": 3,
+      "title": "Cohereが文字起こしAI新版とnano版公開",
+      "summary": "Cohereは12月7日、音声認識モデル「Transcribe」の新版と、デバイス上でも動く小型のnano版を発表した。新版は単語誤り率を改善し自動言語検出にも対応した。",
+      "detail": "新版はパラメータ数20億で、単語単位のタイムスタンプと言語自動検出に対応し、発話をそのまま書き起こす「verbatim」と整えて出力する「clean」の2モードを備える。Cohereによれば、Hugging FaceのOpenASRリーダーボードでオープンモデル中トップの精度を示したという。新設のnano版はパラメータ数4億5000万で、消費者向けデバイス上での動作を想定している。これまでのTranscribeシリーズはApache 2.0ライセンスで公開されており、今回の新版・nano版も同様の位置付けとみられる。",
+      "why_it_matters": "軽量で高精度な音声認識モデルが無料で使えるようになれば、音声入力アプリや議事録ツールの開発コストを下げる可能性がある。",
+      "tags": [
+        "Cohere",
+        "音声認識",
+        "オープンモデル"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version",
+      "original_title": "Cohere updates its open source transcription model, launches a nano version",
+      "original_lang": "en",
+      "published_at": "2026-12-07T14:00:00Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2305437480.jpg?resize=1200,800",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "tools",
+      "importance": 4,
+      "title": "OpenAIとSalesforce「ChatGPTforce」発表",
+      "summary": "OpenAIとSalesforceは12月上旬、ChatGPTに社内のSalesforce情報を直接組み込む「ChatGPTforce」を発表した。画面を開かずに顧客対応や見積もり作成ができる。",
+      "detail": "新機能では、OpenAIのパーソナルエージェント「dots」がSalesforceの画面を開かなくても顧客の最新動向を把握し、見積もり作成などの営業ワークフローを進められる。デモでは、dotsが顧客の関心や次回打ち合わせの予定を基に、別の担当者へ見積もり承認を依頼する様子が示された。作業はSalesforce既存の権限・承認プロセスの範囲内で行われる。Salesforceは自社の開発者・ナレッジワーカー全員にChatGPT EnterpriseとCodexを提供する計画も示している。",
+      "why_it_matters": "大手SaaSとAIアシスタントの統合が進むことで、企業の営業・業務ツールへのAIエージェント組み込みが一段と標準的になる可能性がある。",
+      "tags": [
+        "OpenAI",
+        "Salesforce",
+        "AIエージェント"
+      ],
+      "source_name": "Publickey",
+      "source_url": "https://www.publickey1.jp/blog/26/openai_dotssalesforcechatgptforce.html",
+      "original_title": "OpenAI dotsと話すとSalesforceでの状況把握や見積もり作成など営業対応を実現、「ChatGPTforce」発表",
+      "original_lang": "ja",
+      "published_at": "2026-12-07T15:16:33Z",
+      "image_url": "https://www.publickey1.jp/2026/chatgptforce-ann01.png",
+      "image_credit": "Publickey"
+    },
+    {
+      "section": "cloud",
+      "importance": 3,
+      "title": "AWS、AIエージェントの認証統合機能を発表",
+      "summary": "AWSはAmazon Bedrock AgentCore Gatewayに、複数サービスへの認証をひとつにまとめる機能を追加したと発表した。エージェント側で個別の認証情報を持つ必要がなくなる。",
+      "detail": "複数の社内外サービスを呼び出すAIエージェントは、サービスごとに異なる認証情報を管理する必要があった。AgentCore Gatewayは、3LO（ユーザー委任のOAuth）、2LO（マシン間OAuth）、IAMという3種類のアウトバウンド認証方式を単一のMCPエンドポイントの背後に統合し、エージェントのコード側では認証情報を扱わずに済むようにする。認証トークンのキャッシュなども基盤側で処理される。",
+      "why_it_matters": "企業が複数サービスと連携するAIエージェントを構築する際の、認証実装の負担を減らす可能性がある。",
+      "tags": [
+        "AWS",
+        "Bedrock",
+        "AIエージェント",
+        "認証"
+      ],
+      "source_name": "AWS Machine Learning Blog",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway",
+      "original_title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+      "original_lang": "en",
+      "published_at": "2026-12-07T16:54:18Z",
+      "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/11/20/ML-21080-1.png",
+      "image_credit": "AWS Machine Learning Blog"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "OpenAI、学校銃撃事件の訴訟で却下を要求",
+      "summary": "OpenAIは、ChatGPTとの会話記録の非公開を求めた申請を連邦裁判所が退けた数日後、学校での銃撃事件に関する複数の訴訟について却下を申し立てた。",
+      "detail": "訴訟は、米国で起きた学校での銃撃事件に関連して、遺族らがOpenAIを相手に起こしたもの。裁判所は先に、ChatGPTとの会話記録の一部を非公開にしたいとするOpenAIの申請を退けていた。OpenAIは今回、自社に法的責任はないとして訴えの却下を求めている。訴訟の詳しい主張内容や、会話記録がどう事件に関わるとされているかは、記事時点では明らかにされていない。",
+      "why_it_matters": "AIチャットボットの利用と現実の事件との関連を問う訴訟が増えており、AI企業の法的責任の範囲が今後の裁判で問われることになる。",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "訴訟",
+        "AI安全性"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations",
+      "original_title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "original_lang": "en",
+      "published_at": "2026-12-07T15:47:33Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "Suno、AI生成音楽に人間関与を示すラベル導入",
+      "summary": "音楽生成AI企業Sunoは12月7日、複数回のプロンプト操作を伴う楽曲に人間の関与を示すラベルを導入すると発表した。単発生成の楽曲には簡単な開示を求める。",
+      "detail": "音楽配信サービスが完全AI生成の楽曲に厳しい姿勢を取る中、SunoはCEOのブログ投稿で、人間の関与度に応じて楽曲を区別する考えを示した。複数のプロンプトを重ねて作られた楽曲は人間の関与があったとみなし、単発のプロンプトだけで作った楽曲には労力の少なさを示す簡単な開示を求める。あわせて、制作過程をプラットフォームや共同制作者と共有できる閲覧専用リンク「Linear Notes」も用意する。ただし、このラベルやリンクを各プラットフォームが完全AI生成でない証拠として受け入れる保証はないとしている。",
+      "why_it_matters": "AI生成コンテンツの開示ルールづくりが音楽業界でも進みつつあり、他の生成AIサービスの情報開示のあり方にも影響しうる。",
+      "tags": [
+        "Suno",
+        "音楽生成AI",
+        "コンテンツ開示"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label",
+      "original_title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "original_lang": "en",
+      "published_at": "2026-12-07T20:00:00Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?resize=1200,600",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "industry",
+      "importance": 2,
+      "title": "AIアプリ開発のAnything、サービス終了",
+      "summary": "AI生成アプリ開発サービス「Anything」が、約1年前に企業価値1億ドルを達成した後にサービスを終了した。利用者には競合Replitへの移行を勧めている。",
+      "detail": "Anythingは自然言語の指示でアプリを作れる「バイブコーディング」サービスを提供していた。昨年、投資家から1億ドルの企業価値評価を受けていたが、今回サービス終了を決めた。会社は利用者に対し、競合のバイブコーディングサービスReplitへの移行を勧めている。終了の具体的な理由や、利用者データの扱いについては記事では詳しく説明されていない。",
+      "why_it_matters": "急成長したAIコーディングスタートアップの退場は、同分野の競争が激しく事業として続けるのが容易でないことを示す一例となる。",
+      "tags": [
+        "バイブコーディング",
+        "スタートアップ",
+        "AI開発ツール"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation",
+      "original_title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+      "original_lang": "en",
+      "published_at": "2026-12-06T21:42:49Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "research",
+      "importance": 3,
+      "title": "HFがエージェント実行環境向け追加学習公開",
+      "summary": "Hugging Faceは、オープンウェイトの言語モデルを特定の開発ツール上でうまく動かすための軽量な追加学習データ「Harness Adapters」を公開した。",
+      "detail": "Harness Adaptersは、ベースモデルの重みを固定したまま追加するLoRA形式の小さな重みで、モデルがPiやCodex CLIなどの実行環境（ハーネス）の操作に慣れていないために起きる試行錯誤の時間を減らす狙いがある。今回、小型モデル「Inkling 2 Mini」向けに、Pi・Hermes Agent・Codex CLIなど6種類のハーネス用アダプタを学習・公開した。評価では、Piハーネス用アダプタを使うと、ベンチマーク「Terminal-Bench 2.1」のタスク成功率が56.2%から70.8%に上がったという。学習用のタスク集や学習手順も合わせて公開されている。",
+      "why_it_matters": "オープンウェイトモデルでも低コストで特定ツールへの適応力を高められるようになれば、商用モデルへの依存を減らせる可能性がある。",
+      "tags": [
+        "Hugging Face",
+        "オープンウェイト",
+        "AIエージェント"
+      ],
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "original_title": "Harness Adapters for All, Now!",
+      "original_lang": "en",
+      "published_at": "2026-12-07T00:00:00Z",
+      "image_url": "https://huggingface.co/blog/assets/harness-adapters-for-all/thumbnail.png",
+      "image_credit": "Hugging Face"
+    },
+    {
+      "section": "japan",
+      "importance": 4,
+      "title": "富士通、フルスクラッチ国産AIモデル発表",
+      "summary": "富士通は独自アーキテクチャで学習したフルスクラッチの国産AIモデル「PHOTON 35B A3B」を発表した。ベンチマークで海外の同規模モデルを上回ったとしている。",
+      "detail": "モデルは2026年10月から約2か月で開発され、独自アーキテクチャ「Fujitsu Kozuchi PHOTON」を採用した。26種のベンチマークのうち21種で、GoogleのGemma 4 26B A4Bを上回り、平均スコアは56.5%対37.6%だったという。開発を担った富士通人工知能研究所の研究者は、短期間・高性能のため「蒸留をしているのでは」との声が上がったことを受け、3B規模のモデルで学習データを徹底的に選別したことで実現したと説明した。データ混合比の最適化やAIエージェントの活用で、学習速度も3倍以上に高めたとしている。",
+      "why_it_matters": "国産のフルスクラッチモデルが海外の主要モデルに匹敵する性能を示したことは、国内のAI基盤技術の自立に向けた前進と言える。",
+      "tags": [
+        "富士通",
+        "国産LLM",
+        "PHOTON"
+      ],
+      "source_name": "ITmedia AI+",
+      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003769",
+      "original_title": "富士通のフルスクラッチ国産モデルは「蒸留を一切行っていない」　開発者が説明",
+      "original_lang": "ja",
+      "published_at": "2026-12-07T04:15:08Z",
+      "image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/07/2000003769/10013917/2048",
+      "image_credit": "ITmedia AI+"
+    },
+    {
+      "section": "japan",
+      "importance": 3,
+      "title": "歌手Adoさん、AIファンアート投稿を再度自制要請",
+      "summary": "歌手のAdoさんは12月7日、生成AIで作ったファンアートの投稿を控えるよう改めてファンに呼びかけた。「クリエイターを傷つける」と理由を説明した。",
+      "detail": "Adoさんは自身のXで、生成AIを使ったファンアートや、他のクリエイターのイラスト・アニメをAIに学習させて作った作品の投稿を控えるよう求めた。AI自体は便利な技術だと認めつつ、自分の作品をAIに取り込まれて動揺するクリエイターを見てきたとし、創作活動がAIに置き換わればクリエイターが悲しむと説明した。ファンアートには「#Adoart」のタグが広く使われており、2025年にも同様の呼びかけを行っていたが、今回は改めて世界のファンに向けて発言した。",
+      "why_it_matters": "人気アーティスト自身がAI生成コンテンツへの懸念を発信したことで、ファンコミュニティにおけるAI利用のあり方を考える動きが広がる可能性がある。",
+      "tags": [
+        "Ado",
+        "生成AI",
+        "クリエイター"
+      ],
+      "source_name": "ITmedia AI+",
+      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/07/2000003758",
+      "original_title": "歌手のAdoさん「AI使ったファンアート投稿しないで」「クリエイターを傷つける」",
+      "original_lang": "ja",
+      "published_at": "2026-12-07T00:47:19Z",
+      "image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/07/2000003758/10013887/2048",
+      "image_credit": "ITmedia AI+"
+    }
+  ]
+}
