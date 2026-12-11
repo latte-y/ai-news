@@ -1,0 +1,285 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T07:30:00+09:00",
+  "headline": "OpenAIとAnthropic、主力AI刷新",
+  "lead": "OpenAIが音声・動画を直接理解する新フラッグシップ「GPT-6.3 Astra」を公開し、Anthropicは常時稼働型エージェント「Claude Duet」を日本含む150カ国超で正式提供した。Nvidiaの株価はCEO復帰後の上昇分を失い、議会ではAI業界への規制強化論が強まるなど、急成長の裏側で摩擦も目立った。",
+  "articles": [
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "OpenAI、新フラッグシップ「GPT-6.3 Astra」公開",
+      "summary": "OpenAIは音声・動画をネイティブに理解する新フラッグシップモデル「GPT-6.3 Astra」を発表し、ChatGPTとAPIで同日提供を始めた。",
+      "detail": "OpenAIは12月11日、新フラッグシップモデル「GPT-6.3 Astra」を公開した。従来は音声の文字起こしや動画の静止画抜き出しを介していたが、今回は音声・動画を直接トークンとして処理できるようになり、声のトーンや背景音、細かい動きも一度に捉えられるという。ChatGPTのPlus・Pro・Business・Enterprise向けと、API(gpt-6.3-astra)で同日提供を始め、API価格はGPT-6.2 Astraと同額に保たれた。Codexなどで数時間以上かけて作業を続けられる「永続モード」も加わり、数学研究のベンチマークでは正答率が67.3%から78.5%に上がったとOpenAIは説明している。",
+      "why_it_matters": "ChatGPTとAPIの双方で最上位モデルが刷新されることで、音声・動画理解を軸にした開発競争がさらに激しくなると考えられる。",
+      "tags": [
+        "OpenAI",
+        "GPT-6.3 Astra",
+        "ChatGPT"
+      ],
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "original_title": "Introducing GPT‑6.3 Astra",
+      "original_lang": "en",
+      "published_at": "2026-12-11T19:00:00Z",
+      "image_url": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/2766c59a-c71a-435d-959a-b8255c4e31a1.6ec9b1fa.jpg",
+      "image_credit": "OpenAI"
+    },
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "Claude Duet、日本含め150カ国超で提供開始",
+      "summary": "Anthropicは常時稼働型AIエージェント「Claude Duet」の研究プレビューを終え、日本含む150以上の国・地域でPro・Max・Ultra向けに提供を始めた。",
+      "detail": "Claude Duetは、メールやカレンダーなど連携済みのツールを確認し、依頼を待たずにタスクに取りかかる常時稼働型のAIエージェントで、2025年10月に米国で招待制の研究プレビューとして始まった。Anthropicは12月10日、研究プレビューを終了して待機リストを撤廃し、日本を含む150以上の国と地域でPro・Max・Ultraの有料プラン向けに提供を始めたと発表した。Teamプランでは12月17日に有効になる。研究プレビュー時と比べ、メールや文書作業で承認を求める頻度を約3分の1減らし、Claude Marketplaceの1万5000以上のコネクタに対応するなど機能も強化された。追加料金はなく、既存プランの利用上限から消費される仕組みで、2027年1月8日までの期間限定提供となる。",
+      "why_it_matters": "常時稼働のAIエージェントが主要有料プランの標準機能として広がり始めたことは、日常業務でのAI活用が一段進む節目になると考えられる。",
+      "tags": [
+        "Anthropic",
+        "Claude Duet",
+        "AIエージェント"
+      ],
+      "source_name": "Anthropic",
+      "source_url": "https://claude.com/changelog",
+      "original_title": "Claude Duet is out of research preview",
+      "original_lang": "en",
+      "published_at": "2026-12-10T23:27:01Z",
+      "image_url": "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=2400&h=1260&fit=crop",
+      "image_credit": "Anthropic"
+    },
+    {
+      "section": "models",
+      "importance": 4,
+      "title": "MS新LLM「MAI Code 2.1」コード性能で評価",
+      "summary": "Artificial AnalysisはMicrosoftの新LLM「MAI Code 2.1」のコーディング性能がGPT-6.2 Astra相当で、コストは約10分の1と報告した。",
+      "detail": "モデル評価機関Artificial Analysisは12月10日、Microsoftの新モデル「MAI Code 2.1」のコーディング性能を、ベンチマーク「Coding Agent Index」で評価した結果を報告した。MAI Code 2.1とGitHub Copilotの組み合わせは53ポイントで、OpenAIのGPT-6.2 AstraとCodexの組み合わせと同点だった。Gemini 4 NeonやClaude Fable 5.2・Opus 5.5には及ばないが、タスク当たりのコストはGPT-6.2 Astraの約10分の1という。価格は100万トークンあたり入力0.5ドル・出力2.5ドルだが販促価格で、通常価格は未発表。11月17日発表の「MAI Code 2」の更新版とみられ、近くGitHub CopilotとMicrosoft Foundryで提供されるという。",
+      "why_it_matters": "フロンティア級の性能を大幅な低コストで実現するモデルが増えることは、企業のAI導入コストを下げる可能性があると考えられる。",
+      "tags": [
+        "Microsoft",
+        "MAI Code 2.1",
+        "Artificial Analysis"
+      ],
+      "source_name": "ITmedia AI+",
+      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003940",
+      "original_title": "MicrosoftのLLMがコーディング性能でフロンティアレベルに　「GPT-6.2 Astra並み」でコストは約10分の1",
+      "original_lang": "ja",
+      "published_at": "2026-12-11T00:38:05Z",
+      "image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/11/2000003940/10014421/2048",
+      "image_credit": "ITmedia AI+"
+    },
+    {
+      "section": "tools",
+      "importance": 3,
+      "title": "Google、SynthID検出ツールをC2PA対応に拡張",
+      "summary": "GoogleはSynthID Detectorを更新し、C2PAのコンテンツ認証情報も確認できるようにした。画像向けVerify AI APIも一般提供を始めた。",
+      "detail": "Googleは12月10日、不可視の透かし技術SynthIDを検出する「SynthID Detector」を更新し、画像・動画・音声についてSynthIDの透かしに加え、C2PAのコンテンツ認証情報(Content Credentials)も同じ画面で確認できるようにしたと発表した。対応する透かしの提供元には、Googleに加えOpenAI、NVIDIA、Kakao、Appleに加え新たにHeyGenが加わった。同時に、Google Cloudは画像を対象にC2PAの認証情報とAI生成検出を一つにまとめた「Verify AI API」を一般提供(GA)に移行したと明らかにした。コンテンツの来歴情報を一箇所でまとめて確認できるようにする狙いがある。",
+      "why_it_matters": "生成AIコンテンツの出どころを特定する手段が複数の規格で統合され始めたことは、偽情報対策の実務に役立つ可能性があると考えられる。",
+      "tags": [
+        "Google",
+        "SynthID",
+        "C2PA"
+      ],
+      "source_name": "Google",
+      "source_url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector",
+      "original_title": "New updates to SynthID Detector",
+      "original_lang": "en",
+      "published_at": "2026-12-10T17:00:00Z",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp",
+      "image_credit": "Google (AI)"
+    },
+    {
+      "section": "tools",
+      "importance": 3,
+      "title": "Python用orjsonに未修正の重大脆弱性",
+      "summary": "Trail of BitsがPythonのorjsonに重大な脆弱性を発見したが修正版はまだない。信頼できない入力を扱う場合は早急な対策が必要という。",
+      "detail": "セキュリティ企業Trail of Bitsは、Python/C言語で書かれたJSON解析ライブラリ「orjson」に重大な脆弱性を発見したが、メンテナーからの修正版リリースを得られていないと公開した。orjsonは信頼できない発信元からのJSONを処理する用途で広く使われており、PyPIで月間2億2700万回ダウンロードされる人気パッケージという。vLLMやAutoGPT、Streamlit、DSPyなどが依存しているとされる。Trail of Bitsは、orjsonを削除するか、同社が公開した代替フォーク「meteorjson」への切り替えを推奨しており、信頼できないJSONを扱っている場合は直ちに対応すべきだとしている。",
+      "why_it_matters": "orjsonはLLMアプリ開発でも外部からのJSONを扱う際によく使われるため、放置すれば多くのAIシステムに影響が及ぶ可能性があると考えられる。",
+      "tags": [
+        "セキュリティ",
+        "Python",
+        "orjson"
+      ],
+      "source_name": "Simon Willison",
+      "source_url": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson",
+      "original_title": "Unpatched critical vulnerabilities in orjson",
+      "original_lang": "en",
+      "published_at": "2026-12-11T08:30:19Z"
+    },
+    {
+      "section": "cloud",
+      "importance": 4,
+      "title": "AWS、Claudeの管理型エージェントをプレビュー公開",
+      "summary": "AWSはAnthropicのエージェントをAWSサービスとして動かす「Claude Managed Agents for Amazon Bedrock」をプレビュー公開した。",
+      "detail": "AWSは12月11日、Anthropicの管理型エージェントループをAWSのサービスとして動かす「Claude Managed Agents for Amazon Bedrock」をプレビュー公開した。モデル呼び出しは利用者のAWSアカウント内のIAMロールの下で実行され、ツールは利用者が管理する環境で動き、社内システムへは「AgentCore Gateway」を通じて接続する。組み込みツールは利用者のAWSアカウント内のAgentCore Runtimeコンテナ上で、セッションごとに動く。追加料金はなく、既存のBedrock上のClaudeの利用料金と、エージェントが使うAWSリソースの料金がかかるのみという。Anthropicが運用するClaude Platform on AWSとは異なり、本サービスではAWS自身がサービス運用とデータ処理を担う。",
+      "why_it_matters": "エージェントの実行環境をAWS側に預けつつ権限管理を自社のIAMで保てる選択肢が増えたことは、企業のエージェント導入を後押しすると考えられる。",
+      "tags": [
+        "AWS",
+        "Anthropic",
+        "Amazon Bedrock"
+      ],
+      "source_name": "AWS Machine Learning Blog",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview",
+      "original_title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "original_lang": "en",
+      "published_at": "2026-12-11T16:12:47Z",
+      "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/10/ML-22350-1.png",
+      "image_credit": "AWS Machine Learning Blog"
+    },
+    {
+      "section": "cloud",
+      "importance": 3,
+      "title": "Bedrock AgentCore、再発する失敗を自動分類",
+      "summary": "AWSはAmazon Bedrock AgentCoreに、エージェントの失敗を継続的に追跡する「continuous insights」機能を追加した。",
+      "detail": "AWSは12月10日、Amazon Bedrock AgentCoreに新機能「continuous insights」を追加したと発表した。評価したセッションから失敗を検出し、同じ種類の失敗をIDをつけたまとまりとして分類することで、どの問題が繰り返し起きているか、プロンプトやツール、モデルの変更で改善したかを追跡できるようにするという。AgentCoreにはこれまでも失敗の原因分析を行う評価機能があり、今回の機能はその発展形にあたるとみられる。提供対象のリージョンや料金など詳細は、AWS公式ドキュメントで確認する必要がある。",
+      "why_it_matters": "本番稼働するAIエージェントの不具合を継続的に可視化する仕組みが整うことで、エージェントの改善サイクルを回しやすくなると考えられる。",
+      "tags": [
+        "AWS",
+        "Amazon Bedrock AgentCore"
+      ],
+      "source_name": "AWS Machine Learning Blog",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/track-agent-failures-with-continuous-insights-in-amazon-bedrock-agentcore",
+      "original_title": "Track agent failures with continuous insights in Amazon Bedrock AgentCore",
+      "original_lang": "en",
+      "published_at": "2026-12-10T19:11:01Z",
+      "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/03/ML-22429-1-1.png",
+      "image_credit": "AWS Machine Learning Blog"
+    },
+    {
+      "section": "industry",
+      "importance": 4,
+      "title": "TIME誌「今年の人」にアモデイCEO選出",
+      "summary": "米TIME誌は2026年の「今年の人」にAnthropicのダリオ・アモデイCEOを選んだ。AIの可能性と危険性を象徴する人物として選ばれた。",
+      "detail": "米TIME誌は12月10日、2026年の「Person of the Year」にAnthropic共同創業者兼CEOのダリオ・アモデイ氏を選んだと発表した。同氏は2025年の「The Architects of AI」の1人にも選ばれており、2年連続で表紙を飾る。サム・ジェイコブズ編集長は、新しい知性を切り開きAIの可能性と危険性を広く訴え、時代を画する開発競争を主導した点を理由に挙げた。特集記事では、AIが人類に危険をもたらすと警告しながら最先端AIの開発を加速させる同氏の矛盾を、40人以上への取材をもとに論じている。12月6日には、中国を含む世界規模でのAI開発の一時停止に条件付きで賛成する考えも示したという。",
+      "why_it_matters": "AI業界のトップが警鐘と推進の両方を象徴する存在として選ばれたことは、AIの急速な発展に対する社会の評価の揺れを表すと考えられる。",
+      "tags": [
+        "Anthropic",
+        "Dario Amodei",
+        "TIME"
+      ],
+      "source_name": "ITmedia AI+",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/11/2000003936",
+      "original_title": "TIME誌の2026年の「今年の人」はAnthropicのアモデイCEO　AIの可能性と危険性を象徴",
+      "original_lang": "ja",
+      "published_at": "2026-12-10T22:11:07Z",
+      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/11/2000003936/10014395/2048",
+      "image_credit": "ITmedia AI+"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "Nvidia株、Huang復帰後の上昇分を失う",
+      "summary": "Nvidiaの株価が11月23日のJensen Huang氏CEO復帰後の上昇分をほぼすべて失った。輸出規制関連の新たなリスクなどが背景にあるとされる。",
+      "detail": "Nvidiaの株価は12月10日に5.5%下落して125.57ドルで終え、Jensen Huang氏がCEOに復帰した11月23日の前日水準をわずか4セント上回る程度まで戻った。復帰発表時には約1兆ドルの時価総額が積み上がったが、そのほとんどが消えたことになる。背景には、12月9日の提出書類で開示された輸出規制関連の罰金の可能性など新たなリスクや、AI計算力を貸し出す「ネオクラウド」企業の資金調達難があるとされる。Nscaleはウェストバージニア州の大規模データセンター計画を、資金調達の見通しが立つまで一時停止すると発表した。記事は、AI投資への不安がもともと高まっていたため、Huang氏の復帰がなくても株価調整は避けられなかった可能性が高いと指摘している。",
+      "why_it_matters": "AI関連株の過熱への警戒が強まっていることは、AI投資ブーム全体の持続性に関わる重要なシグナルだと考えられる。",
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "株式市場"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely",
+      "original_title": "Nvidia's stock gives back its Huang bump entirely",
+      "original_lang": "en",
+      "published_at": "2026-12-11T00:55:42Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-at-4.42.12-PM.png?resize=1200,448",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "ウォーレン議員、AI業界への規制強化を提唱",
+      "summary": "米上院のウォーレン議員は、AIで害が生じた場合に経営者が刑事責任を免れない仕組みなど、AI業界への規制強化を訴えた。",
+      "detail": "米民主党のエリザベス・ウォーレン上院議員は、上院銀行委員会の次期委員長としての立場を使い、AI業界への規制を強める方針を示した。外交問題評議会での演説では、AI関連の新たな連邦機関の設置やAI企業内への監視官の配置、AIが人に害を及ぼした場合に経営者が刑事責任を含む重い責任を負う仕組みを提案した。同議員はNvidiaのJensen Huang CEOについて、議会証言での輸出規制に関する発言が虚偽だったとの見方を示し、重大な犯罪に相当するとも述べている。共和党議員からも、Huang氏の判断が安全保障上のリスクになっているとの批判が出ているという。",
+      "why_it_matters": "AI業界の経営者個人の法的責任を問う議論が本格化し始めたことは、今後の規制の方向性を左右する可能性があると考えられる。",
+      "tags": [
+        "AI政策",
+        "Elizabeth Warren",
+        "Nvidia"
+      ],
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang",
+      "original_title": "Elizabeth Warren is sharpening her knives for the AI industry",
+      "original_lang": "en",
+      "published_at": "2026-12-11T13:00:00Z",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307446050.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_credit": "The Verge"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "SpaceX、データセンターに19.5m防音壁建設へ",
+      "summary": "SpaceXはミシシッピ州のデータセンター周辺に高さ64フィート(約19.5m)の壁を建設する計画で、近隣住民の騒音訴訟が背景にあるとされる。",
+      "detail": "SpaceX傘下のxAIが運営する「Colossus」データセンターの発電施設を囲む形で、高さ64フィート(約19.5m、6階建て相当)の壁が建設される計画だと分かった。ミシシッピ州サウスヘイブン市長によると、完成は2027年1月末を見込む。近隣住民は1年以上前から騒音を訴え、SpaceXを相手に「ほぼ絶え間ない騒音」を理由とする訴訟も起こしている。市長は壁の目的を騒音対策だと説明する一方、記事はMITの研究を引き、周辺の窒素酸化物排出量が標準的な排ガス規制を満たすガスタービンの想定値の19倍に達するとされ、壁が大気汚染対策にはほとんどならないと指摘している。",
+      "why_it_matters": "AI向けデータセンターの急増が周辺住民の生活環境と摩擦を起こしている実例であり、今後の建設計画にも影響しうると考えられる。",
+      "tags": [
+        "データセンター",
+        "SpaceX",
+        "xAI"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints",
+      "original_title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "original_lang": "en",
+      "published_at": "2026-12-11T20:57:05Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217198328.jpeg?resize=1200,800",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "research",
+      "importance": 4,
+      "title": "DeepMind、電力網の混雑をAIでミリ秒解消",
+      "summary": "DeepMindは送電網の混雑をミリ秒単位で緩和するAIモデル「CANOS-PST」「CANOS-Switch」を発表した。シミュレーションで過負荷を最大31%削減した。",
+      "detail": "Google DeepMindは、送電線の過負荷(混雑)を緩和する制御設定をミリ秒単位で導き出す機械学習モデル「CANOS-PST」と「CANOS-Switch」を発表した。前者は移相変圧器の設定、後者は変電所の開閉器の切り替えを、電力潮流の物理法則を満たす形で予測する。米国の送電網を模した合成データでの評価では、CANOS-PSTが送電線の過負荷合計を31%削減し、既存の最適化ツールと同等の結果を2〜3桁速く得られたという。CANOS-Switchも21%の過負荷削減を達成した。混雑対策には従来、発電量の調整というコストのかかる手法が主に使われており、米国では2025年に170億ドル超の混雑コストが生じたとされる。",
+      "why_it_matters": "既存設備の制御だけで混雑を素早く解消できれば、発電量調整に伴うコストを抑えつつ再生可能エネルギーの接続も進めやすくなると考えられる。",
+      "tags": [
+        "Google DeepMind",
+        "電力網",
+        "機械学習"
+      ],
+      "source_name": "Google DeepMind",
+      "source_url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion",
+      "original_title": "Easing power grid congestion",
+      "original_lang": "en",
+      "published_at": "2026-12-11T14:59:34Z",
+      "image_url": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo",
+      "image_credit": "Google DeepMind"
+    },
+    {
+      "section": "research",
+      "importance": 3,
+      "title": "NVIDIA、Nemotronモデルの学習データを公開",
+      "summary": "NVIDIAは自社モデル「Nemotron」シリーズの学習データの一部を公開した。16モデル中、学習データを公開しているのはNemotronのみという。",
+      "detail": "NVIDIAは、「Nemotron 3」シリーズなどの学習に使ったデータの一部をHugging Face上で公開したと明らかにした。Mozillaの2026年9月の調査によれば、調査対象の16モデルのうちデータを公開しているのはNemotronだけという。事前学習データは、Nano・Superで約25兆トークン、Ultraで約20兆トークン規模で、英語のWebテキストやコード、数学、科学分野のデータに加え、一部は合成データで構成される。事後学習向けには、指示追従や数学、コード、エージェント的なツール利用などに関するSFT用データと、自動検証できるタスクのプロンプト・環境を含むRL用データも公開した。公開対象は7モデル分で、72のデータセットに及ぶという。",
+      "why_it_matters": "大規模モデルの学習データを公開する動きが広がれば、再現性の検証や研究の透明性向上につながると考えられる。",
+      "tags": [
+        "NVIDIA",
+        "Nemotron",
+        "オープンデータ"
+      ],
+      "source_name": "Hugging Face",
+      "source_url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "original_title": "The Open Data Behind Nemotron Models",
+      "original_lang": "en",
+      "published_at": "2026-12-10T19:15:09Z",
+      "image_url": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png",
+      "image_credit": "Hugging Face"
+    },
+    {
+      "section": "japan",
+      "importance": 3,
+      "title": "日立とSakana AI、セキュリティ分野で協業",
+      "summary": "日立製作所とSakana AIは、サイバーセキュリティとソブリンAIの分野で戦略的アライアンスを結んだと発表した。",
+      "detail": "日立製作所とSakana AIは12月11日、サイバーセキュリティとソブリンAIの分野で戦略的アライアンスを結ぶと発表した。セキュリティ分野では、Sakana AIのセキュリティ特化LLM基盤「Sakana Fugu Cyber」と日立のOT(制御・運用技術)の知見を組み合わせ、AIがシステムの脆弱性を見つけて物理機器や業務への影響まで分析し、修復コードの生成・検証まで担う仕組みを目指す。修復を適用するかどうかは人間の専門家が判断する。ソブリンAI分野では、Sakana AIが事前学習から手がける国産モデル「Sakana Sawara」などを使い、オンプレミスやソブリンクラウドでのモデル提供を検討する。成果は日立のセキュリティサービス「HMAX Cyber」の強化に生かす方針という。",
+      "why_it_matters": "国内で事前学習された透明性の高いAIモデルへの企業の需要が、社会インフラ分野での協業という形で具体化してきたことを示すと考えられる。",
+      "tags": [
+        "日立",
+        "Sakana AI",
+        "ソブリンAI"
+      ],
+      "source_name": "ITmedia AI+",
+      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003959",
+      "original_title": "日立とSakana AIがタッグ、「国産AI」産業適用へ　セキュリティとソブリンAIで協業",
+      "original_lang": "ja",
+      "published_at": "2026-12-11T07:00:03Z",
+      "image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/11/2000003959/10014481/2048",
+      "image_credit": "ITmedia AI+"
+    }
+  ]
+}
