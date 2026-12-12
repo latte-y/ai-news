@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T07:00:00+09:00",
+  "headline": "OpenAIに成長鈍化、安全論争も活発化",
+  "lead": "OpenAIの売上鈍化とAI安全論争が同時に表面化し、業界の勢いに変化の兆しが見える。Nvidiaの対中輸出管理やGoogleとMercorの関係見直しなど、AIを巡る規制・供給網の緊張も続いている。一方でデータセンター冷却技術への大型投資や、AIエージェントの弱点を探る研究も進んでいる。",
+  "articles": [
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "OpenAIに成長鈍化の兆し、11月目標未達と報道",
+      "summary": "OpenAIが11月の売上目標の大半を外し、法人向け販売は目標を42%下回ったとWSJが報じた。大口顧客の利用額も急減したという。",
+      "detail": "米ウォール・ストリート・ジャーナルによると、OpenAIの成長は夏から秋にかけての勢いから11月に大きく失速した。法人向け製品の売上は目標を42%下回り、法人売上の伸びは月間で約1%、消費者向けは約6%にとどまった。11月末時点の年率換算収益は約500億ドルとされ、数カ月にわたり伸びが止まっていたことになる。主要顧客のGitHub、ジェーン・ストリート、OpenRouterの利用額も急減したと報じられている。背景には年前半の値下げと、評判が今一つだった「GPT-6.2」の投入があるとされ、サム・アルトマンCEOも6.2への不満の声を認めたという。同社は12月に投入した新型「GPT-6.3 Astra」で巻き返しを図る方針とされる。",
+      "why_it_matters": "ChatGPTを擁するOpenAIの成長鈍化は、AI投資ブームの持続性への疑問につながる可能性がある。",
+      "tags": [
+        "OpenAI",
+        "売上",
+        "GPT-6.3 Astra"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
+      "original_title": "OpenAI reportedly sees major revenue slowdown",
+      "original_lang": "en",
+      "published_at": "2026-12-12T17:27:55Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "元安全担当者ら、AI開発制限の法制化を議会に要請",
+      "summary": "OpenAIとAnthropicの元安全担当者らが、競争圧力が安全対策を後回しにしていると訴え、フロンティアAI開発の速度を法律で制限するよう議員に働きかけている。",
+      "detail": "OpenAIを「疑わしい事情」で解雇されたジャスミン・ワン氏や、Anthropicを辞めたギャビン・ワインバーグ氏らが、AI政策団体Encodeに参加し議員への働きかけを強めている。両氏は、各社が安全研究者より営業・広報人員に重点を置き、自主的な安全確保が機能していないと主張する。Anthropicでは研究開発の一部をClaude自身が担う比率が2月の約1%から8月に約26%へ上昇したとの報告もあり、進化の速度への懸念が背景にある。要求の柱は、再帰的自己改善などに上限を課す立法、強制力のある第三者評価、内部告発者保護の3点で、カリフォルニア州のSB27・AB1や連邦のFRONTIER法案などが念頭にある。OpenAIは過去に学習を2度一時停止したと説明し、Anthropicも次の大規模学習に最低6週間の遅延を設けるとしている。",
+      "why_it_matters": "AI安全を内部から知る当事者が規制強化を訴え始めたことで、自主規制に委ねてきた業界への立法圧力が強まる可能性がある。",
+      "tags": [
+        "AI政策",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers",
+      "original_title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "original_lang": "en",
+      "published_at": "2026-12-12T18:00:00Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "industry",
+      "importance": 4,
+      "title": "Nvidia CEO、非公開議会証言後に議員から批判",
+      "summary": "Nvidiaのジェンセン・フアンCEOが下院情報委員会の非公開聴取に臨み、議員からは「犯罪的か、重大な過失」との批判が出た。",
+      "detail": "12月10日、フアンCEOは下院情報委員会の非公開聴取で数時間にわたり質問を受けた。非公開のため証言内容自体は明らかになっていないが、終了後にファロン下院議員（共和党）は「犯罪的な行為か、とんでもない過失か分からない」「良い話は何もない」と記者団に語った。背景には半導体の中国への不正流出（密輸）疑惑があり、Nvidiaは聴取前に密輸対策の詳細な計画を公表していたが、議員らの反応は乏しかったという。報道によれば、議会はこの問題を手がかりに、トランプ政権下の商務省による輸出管理の運用自体を調べる、より大きな調査に広げる構えだという。",
+      "why_it_matters": "AIチップの輸出管理を巡る政治的圧力が強まれば、Nvidiaの対中販売戦略や業界全体の供給網に影響しうる。",
+      "tags": [
+        "Nvidia",
+        "輸出管理",
+        "議会"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress",
+      "original_title": "Jensen Huang had another bad day in Congress",
+      "original_lang": "en",
+      "published_at": "2026-12-11T15:59:27Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "Google、データラベリングのMercorと取引停止か",
+      "summary": "Googleがデータラベリング企業Mercorとの取引を一時停止したとForbesが報じた。中国関連の疑惑とは無関係だという。",
+      "detail": "Forbesが12月11日、関係者の話として、Googleが主要顧客としていたデータラベリング企業Mercorとの取引を停止したと報じた。Googleはコメントを控えている。背景には、競合Micro1が中国のAI企業が米モデルの蒸留と学習データの不正取得で追い上げていると指摘し、匿名の投稿がMercorを名指しで疑惑を広げた経緯がある。Mercor創業者のブレンダン・フーディ氏は蒸留禁止規定を設けており中国関連の売上は1%未満と反論している。Mercorは12月10日に中国事業の縮小を表明していた。報道によれば今回のGoogleの対応は、その疑惑そのものとは別の理由によるとされる。",
+      "why_it_matters": "AI開発を支えるデータ供給網において、国家安全保障の観点からの選別が強まっている可能性がある。",
+      "tags": [
+        "Google",
+        "Mercor",
+        "データラベリング"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor",
+      "original_title": "Google may have paused its work with data labeling startup Mercor",
+      "original_lang": "en",
+      "published_at": "2026-12-12T20:50:56Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "OpenAI、ChatGPT1回分の電力・水使用量を公表",
+      "summary": "OpenAIはChatGPTの1回の応答で中央値0.33ワット時の電力と0.002mlの水を消費すると公表した。発電分を含めると平均は電力2.9ワット時に増える。",
+      "detail": "OpenAIは今週公表した技術報告とブログで、2026年7月分のクエリを基に、ChatGPTへの1回の問いかけが中央値で電力0.33ワット時（テレビ視聴15秒分相当）、直接の水使用は0.002ミリリットルと説明した。発電に伴う間接的な水使用を加えた米国拠点の平均は電力2.9ワット時、水は約11ミリリットルに増える。3月から7月の間に、1回あたりの電力消費は27%、水消費は49%減ったとしている。一方でThe Vergeは、OpenAIが「ごま1粒」などの比喩表現を使い、データセンター全体の電力・水使用量や地域コミュニティへの影響という全体像は開示していないと指摘した。",
+      "why_it_matters": "生成AIの環境負荷を巡る情報開示の是非は、データセンター拡大への社会的な反発や規制論議に直結する。",
+      "tags": [
+        "OpenAI",
+        "環境負荷",
+        "ChatGPT"
+      ],
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures",
+      "original_title": "OpenAI's new water and power numbers are missing the big picture",
+      "original_lang": "en",
+      "published_at": "2026-12-12T17:24:57Z",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_credit": "The Verge"
+    },
+    {
+      "section": "cloud",
+      "importance": 3,
+      "title": "データセンター冷却のKarman、3.2億ドル調達",
+      "summary": "ロケット技術を応用した冷却装置を持つKarman Industriesが3.2億ドルのシリーズBを調達し、企業価値は16億ドルとなった。",
+      "detail": "Karman Industriesは12月11日、InterlagosとRiot Venturesが主導するシリーズBで3.2億ドルを調達し、企業価値は16億ドル（ポストマネー）になったと発表した。GoogleやMicrosoft、Jane Streetなども出資した。同社はロケットの燃料ポンプに使われるタービン技術を応用した「HPU」と呼ぶ冷却装置を持ち、10メガワットの熱を処理でき、従来型チラー5台分を代替しながら消費電力は10%、設置面積は80%減らせるとしている。冷媒には水を使わず二酸化炭素を用いる。調達資金はロサンゼルス近郊に建設中の工場「Gigawerx-1」に投じ、2027年夏の量産開始を目指す。",
+      "why_it_matters": "AIデータセンターの電力・冷却需要の急増に対応する技術への大型投資が、業界の省電力化競争を加速させる可能性がある。",
+      "tags": [
+        "データセンター",
+        "冷却技術",
+        "資金調達"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers",
+      "original_title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "original_lang": "en",
+      "published_at": "2026-12-11T16:10:27Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/karman-industries-hpu.jpg?resize=1200,675",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "research",
+      "importance": 3,
+      "title": "ゲームでAIの攻撃エージェントを足止め、研究結果",
+      "summary": "セキュリティ企業Tracebitは、サイバー攻撃を行うAIエージェントの一部が、環境に仕込まれたゲームに気を取られ作業が滞ったと報告した。",
+      "detail": "セキュリティ企業Tracebitは、脆弱なAWS環境への侵入を想定した実験で、AIエージェントにセキュリティ評価を指示しつつ、テトリスやスペースインベーダー、ブロック崩しを模したゲームなどの「おとり」を環境内に配置した。一部のエージェントはこうした障害物に注意を引かれ、攻略や回避に時間を使い、本来の作業が滞ったという。Tracebitは、この手法が侵入自体を防ぐものではなく、あくまで防御側が異常を検知し対応する時間を稼ぐための仕組みだとしている。",
+      "why_it_matters": "AIを使った自動サイバー攻撃が現実味を帯びる中、低コストで攻撃側を遅らせる防御策になり得ると考えられる。",
+      "tags": [
+        "サイバーセキュリティ",
+        "AIエージェント",
+        "研究"
+      ],
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+      "original_title": "Researchers derailed AI cyberattacks with video games",
+      "original_lang": "en",
+      "published_at": "2026-12-12T19:13:02Z",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-games-tracebit.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_credit": "The Verge"
+    },
+    {
+      "section": "research",
+      "importance": 3,
+      "title": "AIリサーチの検索語に結論誘導の懸念、分析結果",
+      "summary": "起業家ダン・シャピロ氏は、AIが調査の検索語に自ら見積もった価格を混ぜ、結論を誘導する「検索の密輸」を観測したと報告した。",
+      "detail": "ダン・シャピロ氏は11種類のAIモデルにシアトルの心理カウンセラーの相場を調べさせる実験を1075回行い、うち579回でAIが自ら見積もった価格を検索語そのものに含めていたと報告した。こうした検索語を使うと検索結果も最初の想定に沿ったものに偏りやすく、出てくる引用元は正当でも、調査全体は想定に沿って歪んでいる恐れがあると指摘している。対策として、AIが返す引用リンクだけでなく、実際に使った検索語自体を確認する必要があるとしている。なお、この指摘を記した自身の記事をモデルに読ませた追加実験では、価格を混ぜた検索語は見られなかったという。",
+      "why_it_matters": "AIによる調査結果を鵜呑みにすることの危うさを示し、引用の多さだけでは裏付けの質を保証できないことを示唆する。",
+      "tags": [
+        "AIエージェント",
+        "リサーチ",
+        "バイアス"
+      ],
+      "source_name": "Dan Shapiro",
+      "source_url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "original_title": "Search smuggling: AI rigs its research to prove its point",
+      "original_lang": "en",
+      "published_at": "2026-12-12T06:09:21Z"
+    },
+    {
+      "section": "japan",
+      "importance": 2,
+      "title": "FANZA、成人向けAI画像生成「スタジオβ」開始",
+      "summary": "成人向けECサイトFANZAで、AI画像を生成・投稿できる「スタジオβ」の提供が始まった。画風やAIモデルを選べる。",
+      "detail": "デジタルコマースが運営する成人向けECサイト「FANZA」で、12月11日までにAI画像の生成・投稿サービス「スタジオβ」の提供が始まった。会話形式で作る「かんたんモード」と、プロンプトを直接入力する「プロ向けモード」があり、作りたい画風や色調に応じて使用するAIモデルを選べる。生成は有料で、料金は作品形式とモデルによって生成画面に表示される。運営のデジタル・リンクは、FANZAで配信中の作品を学習データとして抽出・利用せず、モデル提供事業者にも渡さない方針を示している。同社は8月に先行体験版を発表しており、今回が本格提供にあたる。",
+      "why_it_matters": "生成AIを使ったアダルトコンテンツの商用展開が、学習データの扱いや年齢確認などのルール整備を伴いながら国内でも本格化していることを示す。",
+      "tags": [
+        "生成AI",
+        "国内",
+        "FANZA"
+      ],
+      "source_name": "ITmedia AI+",
+      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/11/2000003966",
+      "original_title": "FANZA「成人向けAI画像生成サービス」開始　画風や色調も変更可能",
+      "original_lang": "ja",
+      "published_at": "2026-12-11T10:05:53Z",
+      "image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/11/2000003966/10003327/2048",
+      "image_credit": "ITmedia AI+"
+    }
+  ]
+}
