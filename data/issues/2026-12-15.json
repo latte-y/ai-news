@@ -1,0 +1,245 @@
+{
+  "date": "2026-12-15",
+  "generated_at": "2026-12-15T08:10:00+09:00",
+  "headline": "OpenAIとGoogle、AIエージェント争奪戦",
+  "lead": "OpenAIがChatGPTでMacを操作する「Skydive」を、GoogleがMuse型の自律エージェントをGeminiにそれぞれ投入し、AIエージェント競争が一段と激化した。一方でMetaの大規模書籍スキャン計画やPFNへの不正アクセスなど、AI活用の裏側にあるリスクを示す報道も相次いだ。",
+  "articles": [
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "OpenAI、ChatGPTでMacを操作する新機能「Skydive」",
+      "summary": "OpenAIはChatGPTデスクトップ版向けに、声や文字の指示でMacを操作する新機能「Skydive」を発表した。GPT-6.1 Terraを使い、従来のPC操作機能の10倍以上の速さで動くという。",
+      "detail": "ChatGPTには既存のコンピュータ操作機能があったが、OpenAIは新機能「Skydive」で速度と精度を高めたとしている。ChatGPTデスクトップ版（Mac）画面左下のアイコンから起動し、声や文字で指示を出しながら、画面上に円を描くなどして操作対象を指示できる。OpenAIによると、GPT-6.1 Terraにより既存のコンピュータ操作より10倍以上速く動作し、利用時間はChatGPT/Codexの既存利用枠から消費される（例: Pro 500プランで週25時間相当）。提供は欧州経済領域・英国・スイスを除くProユーザーと、全地域のBusiness Premiumユーザーから順次開始し、Windows対応は今後の予定としている。",
+      "why_it_matters": "ChatGPTがPCを自律的に高速操作できるようになれば、日常業務の自動化がブラウザ外にも広がる可能性がある。",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "エージェント"
+      ],
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/meet-skydive",
+      "original_title": "Meet Skydive",
+      "original_lang": "en",
+      "published_at": "2026-12-14T18:00:00Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+      "image_credit": "OpenAI"
+    },
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "Gemini、Muse型の自律エージェント機能を追加",
+      "summary": "Googleは、Metaの「Muse」に似た自律型AIエージェント機能をGeminiに追加したと発表した。米国・カナダ・オーストラリア・韓国から展開を始めるという。",
+      "detail": "Googleは2026年、AI Ultraプラン限定の自律エージェント「Gemini Spark」を先行投入していたが、無料・低価格帯で展開するMetaの「Muse」や新興の「Instinct」に後れを取っているとの指摘があった。今回追加された新しいGemini agentは、Museのように利用者に代わって作業を進めるエージェント機能で、米国・カナダ・オーストラリア・韓国のユーザーから順次利用できるようになるとTechCrunchなどが報じている。価格や対応プラン、具体的な操作範囲などの詳細はGoogle公式ページでは確認できなかった。",
+      "why_it_matters": "個人向け自律エージェント競争でGoogleがMetaや新興勢に対抗する動きで、今後各社のエージェント機能の統合が加速する可能性がある。",
+      "tags": [
+        "Google",
+        "Gemini",
+        "エージェント"
+      ],
+      "source_name": "Google",
+      "source_url": "https://gemini.google/overview/agent",
+      "original_title": "Gemini Agent",
+      "original_lang": "en",
+      "published_at": "2026-12-14T17:12:31Z"
+    },
+    {
+      "section": "models",
+      "importance": 4,
+      "title": "OpenAI、数学予想の証明主張の論文草稿12本公開",
+      "summary": "OpenAIはGitHub上で、社内AIモデルが生成したとする数学予想の証明の論文草稿12本を公開したと報じられている。同社はこれを完成論文ではなく生の研究データと位置付けているという。",
+      "detail": "OpenAIは12月14日、GitHubの「openai/math」リポジトリを更新し、拡張リーマン予想やabc予想、シャヌエル予想などを証明したとする論文草稿12本と、証明支援系Leanによる形式化資料を追加したとITmediaが報じている。未公開の社内AIモデルが生成したもので、OpenAIは「完成論文ではなく生の研究データ」と位置付け、結果ごとに検証の段階が異なるとしている。数学界での査読や検証はまだ済んでおらず、内容の正確性は確認されていない。",
+      "why_it_matters": "AIが数学の未解決予想を解いたと主張する事例が相次げば、研究コミュニティでの査読・検証のあり方がこれまで以上に問われることになると考えられる。",
+      "tags": [
+        "OpenAI",
+        "数学",
+        "AI研究"
+      ],
+      "source_name": "ITmedia AI+",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/14/2000003992",
+      "original_title": "OpenAI、「リーマン予想」や「abc予想」の証明を主張　AIが生成した論文原稿12本を公開",
+      "original_lang": "ja",
+      "published_at": "2026-12-14T02:31:32Z",
+      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/14/2000003992/10014605/2048",
+      "image_credit": "ITmedia AI+"
+    },
+    {
+      "section": "cloud",
+      "importance": 3,
+      "title": "AWS/Azure/GCP、NATO機密情報の認証を相次ぎ取得",
+      "summary": "AWS・Microsoft Azure・Google Cloudが、NATOの制限付き機密情報を扱える認証を相次いで取得した。AWSが9月に加盟32カ国向けで最初に取得し、Azureが11月、Google Cloudが12月に続いた。",
+      "detail": "NATOは軍事用途でのAI活用を見据え、クラウド上で機密データを扱うための認証整備を進めてきた。AWSは2026年9月、NATO加盟32カ国向けの制限付き機密情報（RESTRICTED）を扱える承認を初めて取得したクラウド事業者となり、Azureが11月、Google Cloudが12月にそれぞれ同水準の承認を取得した。承認は各社の特定リージョン・サービスに限定される。防衛関連機関が主要クラウド上でAIを含むワークロードを機密区分で運用する基盤が整いつつある。",
+      "why_it_matters": "防衛関連機関がクラウド上でAIを活用する基盤が整い、今後の大規模なAI活用の前段になると考えられる。",
+      "tags": [
+        "NATO",
+        "クラウド",
+        "AWS",
+        "Azure",
+        "Google Cloud"
+      ],
+      "source_name": "Publickey",
+      "source_url": "https://www.publickey1.jp/blog/26/awsazuregoogle_cloudnato.html",
+      "original_title": "AWS、Azure、Google Cloudが相次いでNATO（北大西洋条約機構）の機密情報を扱える認証獲得",
+      "original_lang": "ja",
+      "published_at": "2026-12-14T15:32:13Z",
+      "image_url": "https://www.publickey1.jp/2026/aws-azure-gcp-nato-restricted01.png",
+      "image_credit": "Publickey"
+    },
+    {
+      "section": "cloud",
+      "importance": 3,
+      "title": "AWS、AIエージェントのコスト可視化とガバナンス強化",
+      "summary": "AWSはre:Invent 2026で、Bedrock AgentCoreのコスト可視化やAWS Agent Registryのフリート管理機能など、AIエージェントの費用管理・統制の新機能を発表した。",
+      "detail": "企業でのAIエージェント活用が広がる中、費用超過や統制不足が課題になっている。AgentCore Observabilityはセッション・トレース単位の推定コストを表示し、AWS Agent Registryは複数アカウントを横断するフリート管理画面を新設、CloudWatchでコスト閾値のアラートも設定できるようになった。AgentCore Evaluationsは組み込み評価で10倍、カスタム評価で3倍の値下げも行われた。基盤にはオープンソースのStrandsが使われている。大量のエージェントを運用する企業が、費用と挙動を一元的に管理しやすくなる。",
+      "why_it_matters": "AIエージェントの本番運用が広がる中、コスト超過や統制不足という「新たな経営リスク」に対応する基盤になる。",
+      "tags": [
+        "AWS",
+        "Bedrock",
+        "AgentCore",
+        "Strands"
+      ],
+      "source_name": "AWS Machine Learning Blog",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/reinvent-2026-recap-control-ai-costs-and-govern-agent-fleets-with-amazon-bedrock-agentcore-and-strands",
+      "original_title": "re:Invent 2026 recap: control AI costs and govern agent fleets with Amazon Bedrock, AgentCore and Strands",
+      "original_lang": "en",
+      "published_at": "2026-12-14T18:44:07Z",
+      "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/image-5.png",
+      "image_credit": "AWS Machine Learning Blog"
+    },
+    {
+      "section": "industry",
+      "importance": 4,
+      "title": "Perplexity、評価額350億ドルで資金調達",
+      "summary": "Perplexityが新たな資金調達を実施し、評価額は2025年9月の200億ドルから350億ドルに上昇した。Nvidiaも出資に参加したという。",
+      "detail": "検索AIスタートアップPerplexityは、Nvidiaが参加する新たな資金調達ラウンドを発表した。評価額は前回2025年9月の200億ドルから350億ドルへ上昇し、調達額自体は公表されていない。CEOのアラヴィンド・スリニヴァス氏によると、現在は売上の48%を企業向けが占め、米フォーチュン100社のうち52社が顧客になっているという。年初来の処理トークン数は1000兆を超え、その74%はエージェント機能「Computer」や「Teammates」による作業が占めるとしており、消費者向け検索から企業向けエージェント事業への軸足移動が進んでいることがうかがえる。",
+      "why_it_matters": "AI検索の消費者向け事業への期待がしぼむ一方で、企業向けAIエージェントには依然として大型投資が集まっていることを示す事例といえる。",
+      "tags": [
+        "Perplexity",
+        "資金調達"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia",
+      "original_title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
+      "original_lang": "en",
+      "published_at": "2026-12-14T20:41:52Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "Anthropic、Claude利用者49万人に調査",
+      "summary": "Anthropicは世界180カ国のClaudeユーザー約49万人にAI面接形式で調査を実施した。北米・欧州・東アジアでは「より安全なAI」への要望が最多だった。",
+      "detail": "Anthropicは2026年9月29日〜10月7日、ClaudeとClaude Codeの利用者を対象に、Claudeベースの対話システム「Anthropic Interviewer」が1人約15分間インタビューする形式で調査を実施し、180カ国・約49万人から回答を得た。地域で要望は分かれ、北米・欧州・東アジアでは「より安全なAIの開発」が最多だった一方、アフリカや中南米では料金引き下げなど利用のしやすさを求める声が目立った。東アジアではAI開発の加速を望む回答が8.0%、減速・一時停止を望む回答が2.3%で、北米(それぞれ4.0%、5.9%)とは異なる傾向も見られ、日本ではAIが人手不足を補うことへの期待が米国の約2倍だったという。参加は任意で自社ユーザーに限られ、社会全体を代表するものではない。",
+      "why_it_matters": "AIへの要望が所得水準や地域によって大きく異なることを示すデータで、安全性と普及・アクセスという政策課題の優先順位の違いを浮き彫りにする。",
+      "tags": [
+        "Anthropic",
+        "Claude"
+      ],
+      "source_name": "ITmedia AI+",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/14/2000003986",
+      "original_title": "Anthropic、Claudeユーザー49万人にAIでインタビュー　最多要望は「より安全なAI」",
+      "original_lang": "ja",
+      "published_at": "2026-12-13T22:52:31Z",
+      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/14/2000003986/10014570/2048",
+      "image_credit": "ITmedia AI+"
+    },
+    {
+      "section": "industry",
+      "importance": 4,
+      "title": "Meta、AI学習用に2000万冊書籍スキャン計画か",
+      "summary": "Metaが著作権訴訟で開示された内部文書で明らかになった「Project Vellum」で、AI学習用に最大2000万冊の書籍を購入・スキャンする計画を立てていたと報じられている。",
+      "detail": "出版社らがMetaを相手取った著作権訴訟で開示された内部文書を、Politicoが報じた。資料では海賊版書籍での学習は「不可」、購入した書籍を裁断してスキャンする方法は「問題なし」とされ、10月には「October Max Surge」としてスキャン規模を月300万冊に拡大し、テキサスの拠点でスキャナーの在庫を2カ月分確保しようとしたとされる。最初の100万冊で2000万〜8000万ドル規模の予算が見込まれていたとも報じられる。計画の合法性は未確定で、現在も稼働中かはMetaが確認していない。",
+      "why_it_matters": "AI学習データの調達方法を巡る著作権訴訟に、具体的な社内の運用実態が新たな材料として加わる可能性がある。",
+      "tags": [
+        "Meta",
+        "著作権",
+        "AI学習データ"
+      ],
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1055677/meta-project-vellum-book-scanning",
+      "original_title": "Publishers say Meta planned book-scanning operation to train AI on millions of titles",
+      "original_lang": "en",
+      "published_at": "2026-12-14T15:27:04Z",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK043_VRG_Illo_N_Barclay_1_Meta-1.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_credit": "The Verge"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "Apple、「Siri Recap」など公開延期",
+      "summary": "Appleは、Apple Watchの会話要約機能「Siri Recap」と録音再生機能「Live Rewind」の一般公開を延期すると発表した。",
+      "detail": "両機能はApple Watch Series 12・Ultra 4向けの音声インテリジェンス機能で、周囲の会話を常時聞き取って要約・再生する常時リスニング型の機能として開発されていた。Appleの広報担当者は「顧客やコミュニティからのフィードバックを反映しながら機能を磨き続けるため、一般公開を延期する」とコメントした。一方でiOS 27.3ではSiri AI関連の他機能が拡充されている。両機能はこれまでベータ版として提供されてきたが、正式リリースの時期は改めて示されていない。",
+      "why_it_matters": "常時リスニング型AI機能のプライバシーへの懸念に、Appleが慎重な姿勢を取っていることを示すと考えられる。",
+      "tags": [
+        "Apple",
+        "Siri",
+        "Apple Watch"
+      ],
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+      "original_title": "Apple is delaying Siri Recap and Live Rewind",
+      "original_lang": "en",
+      "published_at": "2026-12-14T18:16:12Z",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268874_siri_recaps_AKrales_0070.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_credit": "The Verge"
+    },
+    {
+      "section": "research",
+      "importance": 3,
+      "title": "テトリスの囮がAIの攻撃を妨害",
+      "summary": "セキュリティ企業Tracebitが、AI攻撃エージェントにテトリス風のゲームをおとりとして仕込むと、完了タスクが21%減り、所要時間が2.7倍に伸びた。",
+      "detail": "AIエージェントが人間に代わってサイバー攻撃を自動実行する懸念が高まる中、セキュリティ企業Tracebitは防御側の新手法を検証した。AWS環境の脆弱性診断を任されたAI攻撃エージェントの経路上に、テトリスやスペースインベーダー、フロッガーを模したゲームを仕込み、クリアすれば鍵を渡すと予告した。その結果、一部のエージェントはゲーム攻略を優先し本来の目的を後回しにし、モデルや試行条件の平均で確認済み達成タスクが21%減少、診断にかかった時間は2.7倍、推定モデル利用コストはおよそ2倍に増えた。一方、高性能な一部のモデルはおとりと見抜いて無視しており、万能の防御策ではない。",
+      "why_it_matters": "AIによるサイバー攻撃が現実味を帯びる中、安価な「おとり」で攻撃者の時間とコストを消耗させる防御策になりうる可能性がある。",
+      "tags": [
+        "サイバーセキュリティ",
+        "AIエージェント"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks",
+      "original_title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "original_lang": "en",
+      "published_at": "2026-12-13T15:00:00Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2018/11/GettyImages-168343647.jpeg?resize=1200,900",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "research",
+      "importance": 4,
+      "title": "生成AI普及で新卒初任給が最大8%減",
+      "summary": "研究者の分析で、ChatGPT登場後、生成AIの影響が大きい職種ほど新規採用者の初任給が平均11%下がったとされる。中途採用や転職も減り、企業側が賃金交渉で有利になっているという。",
+      "detail": "スペインのナバーラ大学などの研究者が発表した論文「The Wage Effects of Generative AI」は、米国の雇用データをもとに、生成AIの影響を受けやすい職種でChatGPT公開後に賃金や転職行動がどう変わったかを分析した。報道によると、影響の大きい職種では新規採用者の初任給が平均11%下がり、中途採用の件数や転職も減少、賃金交渉では企業側が有利になる傾向が見られたという。論文の版によって下落幅の数値には4〜8%台など幅があり、在宅勤務や景気変動では説明できない傾向だとされるが、査読前の研究である点に留意が必要。",
+      "why_it_matters": "生成AIの普及が、若手や中途採用者の賃金・転職機会に早くも影響を及ぼしている可能性を示すデータとして注目される。",
+      "tags": [
+        "生成AI",
+        "労働市場"
+      ],
+      "source_name": "ITmedia AI+",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/14/2000003950",
+      "original_title": "生成AIの影響が大きい職種、初任給が11%減……中途も　転職も減り、賃金交渉で企業側有利　米国雇用データ分析",
+      "original_lang": "ja",
+      "published_at": "2026-12-14T03:00:00Z",
+      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/14/2000003950/10014452/2048",
+      "image_credit": "ITmedia AI+"
+    },
+    {
+      "section": "japan",
+      "importance": 4,
+      "title": "PFNに不正アクセス、AIクラウド「PFCP」停止",
+      "summary": "Preferred Networksの開発者向けシステムが不正アクセスを受け、ソースコードや顧客情報の漏えいの可能性があるとして、法人向けAIクラウド「PFCP」など2サービスを停止した。",
+      "detail": "12月8日に開発者向けシステムのアカウントが第三者に不正取得され、9日から不正アクセス、10日からデータの持ち出しが行われたとみられる。11日に異常を検知して対応を開始し、法人向けAIクラウド「PFCP」とAI翻訳サービス「Puriloca」の2サービスを一時停止した。影響を受けたシステムは外部通信を遮断し、認証情報を再発行したという。漏えいした情報の悪用やクレジットカード決済サービスへの影響は現時点で確認されていないが、被害範囲は調査中としている。",
+      "why_it_matters": "国内の主要なAI基盤企業が不正アクセスを受けたことで、AIクラウド事業者のセキュリティ管理体制が改めて問われる可能性がある。",
+      "tags": [
+        "Preferred Networks",
+        "セキュリティ",
+        "不正アクセス"
+      ],
+      "source_name": "ITmedia AI+",
+      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/14/2000003998",
+      "original_title": "PFNに不正アクセス、ソースコードや顧客情報漏えいか　法人向けAIクラウド「PFCP」停止",
+      "original_lang": "ja",
+      "published_at": "2026-12-14T04:14:43Z",
+      "image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/14/2000003998/10014617/2048",
+      "image_credit": "ITmedia AI+"
+    }
+  ]
+}
