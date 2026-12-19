@@ -1,0 +1,226 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T06:55:00+09:00",
+  "headline": "新モデル続々、Anthropicは研究制限",
+  "lead": "OpenAIの「GPT-Live-1.2」とGoogleの「Gemini Helium」が同日に発表され、音声・映像対応と高速・低コスト化がそれぞれ進んだ。一方Anthropicは次期Opusモデルから研究利用を制限すると発表し、「MIT + NO CLAUDE」ライセンスなど開発者の反発も広がった。航空管制へのAI導入や独占禁止法の運用見直しなど、AI政策面の動きも相次いだ一日だった。",
+  "articles": [
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "OpenAI、全二重の映像対応AI「GPT-Live-1.2」",
+      "summary": "OpenAIは音声と映像を同時処理する新モデル「GPT-Live-1.2」を発表した。ChatGPTの有料プランでカメラ映像を見ながら会話でき、Codexや「dot」の音声にも採用された。",
+      "detail": "OpenAIは2026年12月18日、音声の全二重処理にリアルタイムの映像認識を組み合わせた新モデル「GPT-Live-1.2」を発表した。カメラ映像や画面共有を見ながら自然に会話でき、家具組み立ての手順案内や道路標識の翻訳、アプリ操作の案内などに使える。ChatGPTのPlus・Pro・Business・Enterpriseでは標準の音声モデルとなり、無料・Goプランには音声のみの軽量版「GPT-Live-1.2 Quip」が提供される。コーディング支援の「Codex」や音声アシスタント「dot」の通話機能にも採用された。APIはセッション時間に応じた課金で、音声対話は1分0.05ドル、映像共有中は1分0.07ドルとされる。",
+      "why_it_matters": "音声AIが映像理解を組み合わせたことで、スマホのカメラを介した日常的な作業支援がAIアシスタントの標準機能になりつつある。",
+      "tags": [
+        "OpenAI",
+        "ChatGPT",
+        "音声AI"
+      ],
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "original_title": "Introducing GPT-Live-1.2",
+      "original_lang": "en",
+      "published_at": "2026-12-19T09:13:57Z",
+      "image_url": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&h=900&fit=fill",
+      "image_credit": "OpenAI"
+    },
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "Google、高速・低コストの新モデル「Gemini Helium」",
+      "summary": "Googleは高速・低コストを重視した新モデル「Gemini Helium」を発表した。前モデルより出力トークンを4割以上減らしつつ同等以上の性能を保ち、無料のGeminiアプリでも使える。",
+      "detail": "Googleは2026年12月18日、処理速度とコスト効率を重視した新モデル「Gemini Helium」を発表した。前モデル「Gemini 4 Hydrogen」より出力トークン数を4割以上削減しながら、AI性能指標「Artificial Analysis Intelligence Index」で前モデル最高スコアを上回る55点を記録し、コーディングのコストを2〜3割、処理速度を最大2倍に高めたとしている。開発環境「Google Antigravity」では、上位モデルが計画を立て、Heliumが担う複数のサブエージェントが並行して作業する使い方を想定する。料金はHydrogenと同じ100万トークンあたり入力1.5ドル・出力7.5ドルで、無料のGeminiアプリでも状況に応じた自動選択により利用できる。",
+      "why_it_matters": "高性能を保ちながらコストと速度を改善する動きは、AIエージェントの並列実行や大量処理の普及を後押しすると考えられる。",
+      "tags": [
+        "Google",
+        "Gemini",
+        "AIモデル"
+      ],
+      "source_name": "Google",
+      "source_url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "original_title": "Introducing Gemini Helium",
+      "original_lang": "en",
+      "published_at": "2026-12-18T22:33:36Z",
+      "image_url": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-helium__blog-cover.width-1300.png",
+      "image_credit": "Google"
+    },
+    {
+      "section": "industry",
+      "importance": 4,
+      "title": "Anthropic、AI研究への利用を制限すると発表",
+      "summary": "Anthropicは次期Opusモデルから、LLMの事前学習手法に関する研究への利用を標準で遮断すると発表した。能力の急速な向上と技術拡散を防ぐ狙いだが、競合つぶしとの批判も出ている。",
+      "detail": "Anthropicは2026年12月18日、次期Opusモデルから、LLMの事前学習データやアーキテクチャ、最適化手法に関する研究への利用をすべての利用者に対して標準で遮断すると発表した。学習方法自体も変更し、公開モデルのAI研究開発能力がClaude Opus 5.5を大きく超えないよう抑えるという。背景には、学習を効率化する技術(計算効率化)が論文や人材の移動を通じて拡散しやすく、一度広まると取り戻せないとの懸念がある。内部の研究用モデルにはこの制限がかからない一方、この方針が安全目的ではなく「競合つぶし」ではないかとの疑問をTechCrunchなど複数メディアが呈している。Anthropicは自社も次の大規模事前学習を6週間以上遅らせたとしている。",
+      "why_it_matters": "トップ研究所が自ら能力向上に制限をかける前例となり、AI開発競争と安全確保の両立を巡る議論に影響すると考えられる。",
+      "tags": [
+        "Anthropic",
+        "AI安全性",
+        "研究"
+      ],
+      "source_name": "Anthropic",
+      "source_url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "original_title": "Expanding our safeguards on AI research",
+      "original_lang": "en",
+      "published_at": "2026-12-19T01:45:19Z",
+      "image_url": "https://assets.claude.com/52556007ea87e96dcefad45982e60bb9b8af69e3.jpg?rect=0%2C0%2C1200%2C630&w=1200&h=630&fit=crop",
+      "image_credit": "Anthropic"
+    },
+    {
+      "section": "tools",
+      "importance": 3,
+      "title": "反発の印に「MIT + NO CLAUDE」ライセンス登場",
+      "summary": "Anthropicの研究制限発表への反発として、Anthropicだけを対象から除くライセンス「MIT + NO CLAUDE」が公開され、Hacker Newsで話題になった。",
+      "detail": "Anthropicが2026年12月18日に発表したAI研究の利用制限を受け、開発者コミュニティの反発として「MIT + NO CLAUDE License(MITNC-1.0)」というライセンスがGitHubで公開された。内容はMIT形式に近い寛容な条件だが、Anthropic, PBCとその関連会社、クローラー、学習・評価パイプラインを適用対象から除外し、保持・学習・評価・蒸留のいずれの権利も与えない。公開されたAI研究を制限しながら社内の研究用モデルは制限しないAnthropicの方針に対し、公開された開発者の成果を無条件に使わせる必要はないという主張が背景にある。OSI承認のオープンソースではなく「source-available」と位置づけられ、Hacker Newsでは1300点を超すポイントを集めた。",
+      "why_it_matters": "大手AI研究所の方針に対し、開発者コミュニティがライセンスという形で反発を表明した事例として注目される。",
+      "tags": [
+        "Anthropic",
+        "ライセンス",
+        "オープンソース"
+      ],
+      "source_name": "GitHub (the-shop/mitnc)",
+      "source_url": "https://github.com/the-shop/mitnc",
+      "original_title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "original_lang": "en",
+      "published_at": "2026-12-19T16:14:51Z"
+    },
+    {
+      "section": "cloud",
+      "importance": 3,
+      "title": "AWS、SageMaker推論レコメンドが数値目標に対応",
+      "summary": "AWSはSageMaker AIの推論レコメンデーションで、コストや速度の方向性ではなく具体的な数値目標を指定できるようにした。構成候補の適否がMET/NOT_METで示される。",
+      "detail": "AWSは、Amazon SageMaker AIの推論レコメンデーション機能で、最低コストや最低レイテンシといった方向性だけでなく、アプリケーションに必要な具体的なレイテンシ・スループット・コストの数値目標を直接指定できるようにした。指定した目標に対して、デプロイ可能な構成候補がランク付けされ、基準を満たすかどうかがMET・NOT_METで示される。これにより、推論基盤のサイジングを試行錯誤ではなく要件からの逆算で決めやすくなる。",
+      "why_it_matters": "AI推論のコスト最適化が実務上の課題になる中、要件から直接インフラ構成を導けるようになる点は運用負荷の軽減につながると考えられる。",
+      "tags": [
+        "AWS",
+        "SageMaker",
+        "推論"
+      ],
+      "source_name": "AWS Machine Learning Blog",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations",
+      "original_title": "Set numeric targets in Amazon SageMaker AI inference recommendations",
+      "original_lang": "en",
+      "published_at": "2026-12-18T18:44:55Z",
+      "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/17/ML-22415-1-1.png",
+      "image_credit": "AWS Machine Learning Blog"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "FAA告発、AI管制支援ツール拙速導入と指摘",
+      "summary": "FAAの管制官が、AI推奨システム「SMART」の導入が急ぎすぎて現場が混乱していると内部告発した。推奨が現場の判断と食い違う事例があったとされる。",
+      "detail": "米連邦航空局(FAA)の航空管制官マイケル・レジェント氏は、議会への内部告発文書で、AI推奨システム「SMART」の導入が拙速で、同僚の管制官が混乱し不満を抱えていると訴えた。文書によると、2026年秋に複数回、SMARTの推奨が現場の専門家の判断と食い違う事例があったとされる。代理人弁護士はSMARTが潜在的に有益である可能性は否定しない一方、導入の進め方が現場の負担増や飛行の安全リスクにつながっていると主張している。FAAは先月、全米規模のグラウンドストップを実施しているが、長官はAIとの関連を否定している。",
+      "why_it_matters": "人の安全に直結する領域でAI導入を急ぐことのリスクを示す事例であり、他分野への導入ペースにも影響を与える可能性がある。",
+      "tags": [
+        "FAA",
+        "航空管制",
+        "AI導入"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated",
+      "original_title": "FAA whistleblower says AI rollout is leaving air traffic controllers 'confused and frustrated'",
+      "original_lang": "en",
+      "published_at": "2026-12-19T20:43:28Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "米FTC・DOJ、「逆アクハイア」も合併審査対象に",
+      "summary": "米FTCとDOJは、人材とライセンスだけを取得する「逆アクハイア」型の取引も合併前届出の対象になりうるとする共同声明を発表した。AI業界の人材争奪を念頭に置く。",
+      "detail": "米連邦取引委員会(FTC)と司法省(DOJ)反トラスト局は、企業買収ではなく人材とライセンスだけを取得する「逆アクハイア(reverse acquihire)」型の取引についても、ハート・スコット・ロディノ法に基づく合併前届出の対象になりうるとする共同政策声明を公表した。背景には、AI業界で相次ぐ人材・技術の大型契約が、通常の合併審査を避ける形で行われているとの懸念がある。DOJ幹部は審査逃れの動きを「レッドフラッグ」と呼び、FTCのミーダー委員もこうした取引を人材の「買い占めと潰し」と表現している。声明は同局が2026年3月に行った意見募集を経てまとめられた。",
+      "why_it_matters": "AI人材の大型契約が独占禁止法上の審査対象になり得ることで、今後のAI企業間の提携や人材獲得の進め方に影響すると考えられる。",
+      "tags": [
+        "FTC",
+        "DOJ",
+        "独占禁止法"
+      ],
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+      "original_title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+      "original_lang": "en",
+      "published_at": "2026-12-18T22:37:33Z",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg",
+      "image_credit": "The Verge"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "EFF、Google検索のAI機能に全ユーザー向け解除要求",
+      "summary": "EFFはGoogleに、全ユーザーが検索のAI機能を無効にできるよう求め、AI要約を消すブラウザ拡張機能「Just the Links」を公開した。",
+      "detail": "電子フロンティア財団(EFF)は、Googleに対し全てのユーザーが検索のAI機能を無効にできるようにすることを求めるとともに、Google・BingのAI要約を消す無料のブラウザ拡張機能「Just the Links」を公開した。背景には、GoogleがFTCとの10億ドルの和解で、学校向けに検索のAI機能を無効化できる設定を導入したことがある。EFFは、学校にできるならすべてのユーザーにも提供できるはずだとし、細かい単位での制御、追加インストール不要、ログイン不要という形での実装を求めている。拡張機能はChrome・Safari・Firefox・Edgeなど主要ブラウザに対応するが、EFF自身もブラウザの標準機能に比べ利用者が限られる一時的な対処だと認めている。",
+      "why_it_matters": "検索へのAI統合に対する利用者側の反発が、規制対応の変化をきっかけに具体的な要求として顕在化した事例といえる。",
+      "tags": [
+        "EFF",
+        "Google検索",
+        "AI規制"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension",
+      "original_title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "original_lang": "en",
+      "published_at": "2026-12-18T22:19:44Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "research",
+      "importance": 4,
+      "title": "Anthropic、AIの生物学仮説検証に最大1億ドル",
+      "summary": "AnthropicはClaudeが生成した生物学の仮説を公開し、外部の科学者が検証するための助成金を最大1億ドル用意すると発表した。これまでに4件で実験的な裏付けが得られたという。",
+      "detail": "Anthropicは2026年12月17日、Claudeのエージェントが生成した分子生物学の仮説を集めた公開カタログ「Claude Conjectures」を発表し、外部の科学者が検証するための助成金を最大1億ドル用意すると発表した。対象は大学・非営利機関の研究者で、企業所属の研究者は対象外とされる。カタログは、AIエージェントが公開データベースのDNA配列を直接読み解く手法などで生成した数万件の候補から、人間の科学者が確認した数百件で構成される。技術論文では、新しいRNA誘導型のDNA切断酵素群(「FRIDGE」と命名)など4件について、実験室での予備的な裏付けが得られたとしている。一方でAnthropic自身、一部の仮説は誤りである可能性や、既に知られている内容である可能性を認めている。",
+      "why_it_matters": "AIが生成した仮説の真偽を人間の科学者が検証する枠組みは、AIを使った科学的発見の実用化に向けた試金石になると考えられる。",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "バイオロジー"
+      ],
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses",
+      "original_title": "Anthropic wants scientists to test Claude's thousands of biology 'discoveries'",
+      "original_lang": "en",
+      "published_at": "2026-12-18T13:00:03Z",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg",
+      "image_credit": "The Verge"
+    },
+    {
+      "section": "japan",
+      "importance": 3,
+      "title": "デジタル庁、AI駆動開発の実践ガイドブック公表",
+      "summary": "デジタル庁は政府情報システム開発でAIコーディングエージェントを使う際の指針「AI駆動開発実践ガイドブック」(DS-930)を公表した。プロンプト例やチェックリストを収録する。",
+      "detail": "デジタル庁は2026年12月17日、政府情報システムの開発でAIコーディングエージェントを活用する際の考え方と具体的な進め方をまとめた「AI駆動開発実践ガイドブック」(DS-930、全96ページ)を公表した。安全第一・人間中心・品質志向・継続改善を基本方針とし、作業の多くをAIに任せつつ判断と責任は人間が負うとしている。Claude Code・Gemini CLI・Codex CLIを例示しつつ、個人契約のアカウント利用は認めず、組織の承認手続きを前提とする。情報の機密区分ごとの入力可否、工程別のプロンプト22例、AGENTS.md/CLAUDE.mdの設定例、権限・サンドボックスの設定例、チェックリスト5種類などを収録し、民間の開発者も参考にできる内容になっている。",
+      "why_it_matters": "政府が自らAIコーディングエージェント活用の統一指針を示したことで、公共調達や企業での利用ルール整備の参考事例になると考えられる。",
+      "tags": [
+        "デジタル庁",
+        "Claude Code",
+        "政府"
+      ],
+      "source_name": "Zenn（gekal）",
+      "source_url": "https://zenn.dev/gekal/articles/digital-agency-ai-driven-development-guidebook",
+      "original_title": "デジタル庁「AI駆動開発実践ガイドブック」（DS-930）を整理する",
+      "original_lang": "ja",
+      "published_at": "2026-12-19T04:40:12Z",
+      "image_url": "https://res.cloudinary.com/zenn/image/upload/s--T35xk94S--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2587%25E3%2582%25B8%25E3%2582%25BF%25E3%2583%25AB%25E5%25BA%2581%25E3%2580%258CAI%25E9%25A7%2586%25E5%258B%2595%25E9%2596%258B%25E7%2599%25BA%25E5%25AE%259F%25E8%25B7%25B5%25E3%2582%25AC%25E3%2582%25A4%25E3%2583%2589%25E3%2583%2596%25E3%2583%2583%25E3%2582%25AF%25E3%2580%258D%25EF%25BC%2588DS-930%25EF%25BC%2589%25E3%2582%2592%25E6%2595%25B4%25E7%2590%2586%25E3%2581%2599%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:gekal%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EtL0FPaDE0R2h2bkp6Mm9LMVFNMmt0cnpzbFdtYkRWMDY0VVlBWU1KUktkWlpVdGc9czk2LWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+      "image_credit": "Zenn（gekal）"
+    },
+    {
+      "section": "japan",
+      "importance": 2,
+      "title": "都庁、人型ロボット案内の実証事業者を選定",
+      "summary": "東京都は都庁舎での人型ロボットによる来庁者案内の実証事業者としてAVITAとHighlandersの2社を選んだと発表した。開始は2027年2月以降の予定で、監視員も配置する。",
+      "detail": "東京都は2026年12月18日、都庁舎で人型ロボットに来庁者を案内させる実証事業の事業者として、AVITAとHighlandersの2社を選んだと発表した。これは、ドローンと人型ロボットの都庁舎等での活用可能性を検証する「フィジカルAI実証事業」第2期の一環とされる。開始時期は2027年2月以降の予定で、稼働中は安全管理のため監視員を1ポスト以上配置する。ロボットが答えられない質問や誤回答のおそれがある質問は、開庁日には有人の案内窓口へ誘導するとしている。",
+      "why_it_matters": "行政窓口でのロボット活用が公募を経て具体的な事業者選定の段階に進んだことで、他の自治体における導入検討の参考になると考えられる。",
+      "tags": [
+        "東京都",
+        "人型ロボット",
+        "行政DX"
+      ],
+      "source_name": "Qiita（quotidia）",
+      "source_url": "https://qiita.com/quotidia/items/73bb82bc4482ce01daad",
+      "original_title": "東京都庁の人型ロボット案内の実証：監視員・有人窓口への誘導・対応言語を公募要領で整理",
+      "original_lang": "ja",
+      "published_at": "2026-12-19T21:01:09Z",
+      "image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGNDQzMzI3MSUyRnByb2ZpbGUtaW1hZ2VzJTJGMTc3OTAwNzIzNT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YWY5NDIyNzdmMjZlOGJhMzVmYmZlY2IwOGU2ZWQ2NTA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Df59d4b48280797c581d3f62880665fc3?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU2JTlEJUIxJUU0JUJBJUFDJUU5JTgzJUJEJUU1JUJBJTgxJUUzJTgxJUFFJUU0JUJBJUJBJUU1JTlFJThCJUUzJTgzJUFEJUUzJTgzJTlDJUUzJTgzJTgzJUUzJTgzJTg4JUU2JUExJTg4JUU1JTg2JTg1JUUzJTgxJUFFJUU1JUFFJTlGJUU4JUE4JUJDJUVGJUJDJTlBJUU3JTlCJUEzJUU4JUE2JTk2JUU1JTkzJUExJUUzJTgzJUJCJUU2JTlDJTg5JUU0JUJBJUJBJUU3JUFBJTkzJUU1JThGJUEzJUUzJTgxJUI4JUUzJTgxJUFFJUU4JUFBJTk4JUU1JUIwJThFJUUzJTgzJUJCJUU1JUFGJUJFJUU1JUJGJTlDJUU4JUE4JTgwJUU4JUFBJTlFJUUzJTgyJTkyJUU1JTg1JUFDJUU1JThCJTlGJUU4JUE2JTgxJUU5JUEwJTk4JUUzJTgxJUE3JUU2JTk1JUI0JUU3JTkwJTg2JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9NmE4N2M0MzMzNDAwNTBiMTg5NTZiOGVlNjgwOTk3M2I&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBxdW90aWRpYSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTRhNjI0NjUzMTU4ODhjZWUzZDIxNjI0N2Q4Y2JjZDY2&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=1c5f2e082c88a2cf3d6b668f1f12b967",
+      "image_credit": "Qiita（quotidia）"
+    }
+  ]
+}
