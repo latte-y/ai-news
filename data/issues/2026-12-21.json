@@ -1,0 +1,162 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T09:30:00+09:00",
+  "headline": "DeepMind研究者、AI減速を警告",
+  "lead": "Google DeepMindで解釈可能性研究を率いたニール・ナンダ氏が、AI安全性の遅れを警告して退社した。OpenAIは未解決の数学問題「Beal予想」の証明を主張する論文を公開し、米上院は先端AIチップの輸出規制法案を可決するなど、AIの実力と統制を巡る動きが相次いだ一日だった。Metaの新オープンウェイトモデルや、生成コードの正しさを証明するAnthropicの新言語も公開された。",
+  "articles": [
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "DeepMindの解釈可能性研究者が退社、AI減速求める",
+      "summary": "Google DeepMindで解釈可能性研究を率いたニール・ナンダ氏が退社し、AI安全性研究の遅れを「AI版チェルノブイリ」と警告、開発減速を訴えた。今後はAIリスク評価のMETRに参加する。",
+      "detail": "Google DeepMindで機械論的解釈可能性の研究チームを約3年率いたニール・ナンダ氏が、2026年12月18日付で退社したとXで明らかにした。AIの推論過程を人間が監視できる有効な期間は残り3〜12カ月程度とし、安全性研究が能力向上に追いついていないと指摘。重大事故が世論や規制当局の強い反発を招く「AI版チェルノブイリ」のリスクを警告し、無期限停止ではなく安全性研究の時間を確保するための減速を求めた。退社後はAIのリスクを評価する非営利組織METRに加わる。",
+      "why_it_matters": "トップ研究機関の中核研究者による退社と警告は、AI安全性と開発競争の両立を巡る議論に一石を投じると考えられる。",
+      "tags": [
+        "Google DeepMind",
+        "AI安全性",
+        "解釈可能性"
+      ],
+      "source_name": "ITmedia AI+",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/20/2000004210",
+      "original_title": "Google DeepMindのAI安全性研究責任者が退社　「AI版チェルノブイリ」を警告、開発の減速訴え",
+      "original_lang": "ja",
+      "published_at": "2026-12-19T23:17:45Z",
+      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/20/2000004210/10015358/2048",
+      "image_credit": "ITmedia AI+"
+    },
+    {
+      "section": "research",
+      "importance": 4,
+      "title": "OpenAI、数学の未解決問題「Beal予想」に証明主張",
+      "summary": "OpenAIは社内の未公開AIモデルが、1993年から未解決だった数学の「Beal予想」の証明を導いたとGitHubで公表した。査読や独立検証は終えていない。",
+      "detail": "OpenAIは2026年12月15日、社内の未公開モデルが生成した数学の原稿を集めた公開リポジトリ「openai/math」に、整数論の未解決問題「Beal予想」の証明を主張する論文を追加した。Beal予想はフェルマーの最終定理を一般化したもので、米国数学会が賞金100万ドルを用意しているが、クレイ数学研究所のミレニアム懸賞問題とは別の問題である。付随する証明の一部は検証系Leanで機械的にチェックされたとされるが、論文自体は査読を経ておらず、外部の数学者による確認も完了していない。OpenAIはリポジトリ内で、形式化されていない結果には誤りが残り得ると明記している。",
+      "why_it_matters": "AIによる数学研究が未解決問題の証明に迫りつつある一方、査読前の主張をそのまま成果と扱うことへの慎重さが必要になっていると考えられる。",
+      "tags": [
+        "OpenAI",
+        "数学",
+        "AI for Science"
+      ],
+      "source_name": "OpenAI",
+      "source_url": "https://github.com/openai/math",
+      "original_title": "Beal's conjecture and primes of order three",
+      "original_lang": "en",
+      "published_at": "2026-12-15T07:37:00Z"
+    },
+    {
+      "section": "industry",
+      "importance": 4,
+      "title": "米上院、AIチップ輸出規制の法案を可決",
+      "summary": "米上院は2026年12月20日、先端AIチップの中国・イラン向け輸出阻止などを盛り込んだ複数の法案を全会一致で可決した。法案は下院に送られ、22日にも審議される見通し。",
+      "detail": "米上院は2026年12月20日、半導体輸出管理を強化する「AI Overwatch Act」「Chip Security Act」「Match Act」の条文を含む法案を全会一致で可決した。いずれも、成立しなかった国防予算関連法案に以前盛り込まれていた内容で、中国やイランなど懸念国への先端AIチップの輸出阻止、半導体製造装置の販売禁止、企業による先端チップの所在追跡・管理の義務化を柱とする。民主党のエリザベス・ウォーレン上院議員はこれを「重要な一歩」と評価した。法案は下院に送られ、Reutersによれば12月22日にも審議される可能性があるという。",
+      "why_it_matters": "先端AIチップの流出防止策が議会レベルで進むことで、米中のAI開発競争や半導体サプライチェーンに影響すると考えられる。",
+      "tags": [
+        "米上院",
+        "半導体輸出規制",
+        "AI政策"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+      "original_title": "US Senate passes new chip export controls",
+      "original_lang": "en",
+      "published_at": "2026-12-20T21:05:06Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2264644532.jpg?resize=1200,800",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "models",
+      "importance": 3,
+      "title": "Meta、オープンウェイト新モデル「Muse Glimmer 1.5」",
+      "summary": "Metaは2026年12月18日、30Bパラメータの密なオープンウェイトモデル「Muse Glimmer 1.5」をApache 2.0で公開した。1枚のGPUでも動くコーディング・エージェント向けモデルという。",
+      "detail": "Metaは2026年12月18日、Meta Superintelligence Labsが開発した30Bパラメータの密なモデル「Muse Glimmer 1.5」をApache 2.0ライセンスで公開した。前版のMuse Glimmerから性能を高め、AI性能指標「Artificial Analysis Intelligence Index」で30B級の中では高いスコアを記録したとされる。推論エンジン「muse-inference」を通じて配布され、フル精度に加えINT4・NVFP4の量子化版、NVIDIA・AMD・Apple Siliconに対応した実行環境が用意され、コーディングエージェント連携やローカルチャット、HTTP APIなど複数の利用形態に対応する。APIキー不要でローカル実行できる点を特徴としている。",
+      "why_it_matters": "大手が高性能なオープンウェイトモデルを単一GPUで動く形で公開する動きが続いており、ローカル環境でのAIエージェント活用を後押しすると考えられる。",
+      "tags": [
+        "Meta",
+        "オープンウェイト",
+        "ローカルLLM"
+      ],
+      "source_name": "Meta",
+      "source_url": "https://github.com/meta-models/muse-inference",
+      "original_title": "muse-inference",
+      "original_lang": "en",
+      "published_at": "2026-12-18T00:00:00Z"
+    },
+    {
+      "section": "tools",
+      "importance": 3,
+      "title": "Anthropic、機械証明付き言語「Rattle」を公開",
+      "summary": "Anthropicは実行ファイルのバイト列まで正しさを証明できる新言語「Rattle」を研究プレビューとして公開した。本番利用は想定していないとしている。",
+      "detail": "Anthropicは2026年12月17日、Rustに似た構文を持つ依存型言語「Rattle」をGitHubで公開した。関数に付けた契約(requires/ensures)を、同梱の証明支援系「AnTT」で検証し、ソースコードから生成した実行ファイルのバイト列がx86 Linux上で仕様通りに動くことまで証明できるとする。検証済みのzlib実装は非検証の最速ライブラリの約1.5倍の速度を示したとする一方、コンパイラの性能面の主張の多くは「目標」であり予備的な数値にとどまる。AnTT・Rattleともに既知の穴があり、README内で本番環境や未信頼コードの検証には使わないよう明記している。",
+      "why_it_matters": "AIがコードの大半を書く時代において、生成コードの正しさを機械的に保証する手法の研究が進んでいることを示す事例と言える。",
+      "tags": [
+        "Anthropic",
+        "形式検証",
+        "プログラミング言語"
+      ],
+      "source_name": "Anthropic",
+      "source_url": "https://github.com/anthropics/rattle",
+      "original_title": "rattle",
+      "original_lang": "en",
+      "published_at": "2026-12-17T00:00:00Z"
+    },
+    {
+      "section": "tools",
+      "importance": 2,
+      "title": "「State of JS 2026」回答者が前年の5分の1に",
+      "summary": "世界的なJS開発者調査「State of JavaScript 2026」の回答者は約2627人と、前年の約1万2000人から大きく減少した。主催者はAIコーディング時代の関心の変化を一因に挙げる。",
+      "detail": "開発者向け調査サイトが毎年実施する「State of JavaScript 2026」の結果が公表され、回答者数は約2627人と、前年の約1万2000人から大幅に減少した。主催者のサシャ・グレイフ氏は、AIがコーディングを担う時代にフレームワーク選択の重要性が薄れてきた可能性を背景として挙げている。一方、公表された利用率ではReact87%、Next.js60%など主要ツールはおおむね横ばいか増加しており、回答数の減少以外にこの見方を直接裏付ける数値は記事中には示されていない。",
+      "why_it_matters": "AIコーディングの普及が開発者コミュニティの関心や行動をどう変えつつあるかを考える材料になる(ただし因果関係は未検証)。",
+      "tags": [
+        "JavaScript",
+        "開発者調査",
+        "AIコーディング"
+      ],
+      "source_name": "Publickey",
+      "source_url": "https://www.publickey1.jp/blog/26/state_of_java_script_2026ai.html",
+      "original_title": "「State of Java Script 2026」発表。AIがコーディングする時代にフレームワークを選択する意味が薄れてきたのか？",
+      "original_lang": "ja",
+      "published_at": "2026-12-20T15:34:00Z",
+      "image_url": "https://www.publickey1.jp/2026/stateofjavascript2026-01.png",
+      "image_credit": "Publickey"
+    },
+    {
+      "section": "research",
+      "importance": 3,
+      "title": "LLMの推論強度、固定設定は最大77%無駄に",
+      "summary": "複数ベンチマークを横断した分析によると、LLMの推論強度(reasoning effort)を固定運用すると、作業内容に応じて最大77%ものコストが無駄になり得るという。強度を上げるほど精度が下がる例も確認された。",
+      "detail": "Folkbench Researchが2026年12月17日に公表した分析では、米UT Austinのチームによる220回の統制実験と、SWE-bench Proなど6つの公開ベンチマークを横断して、LLMの推論強度(reasoning effort)設定とコスト・精度の関係を調べた。ログ解析や調査QAなど定型的な作業に一律で最高強度を使うと、最適な設定と比べコストが平均4.37倍、約77%が無駄になったという。Claude Opus 5.5ではSlopCodeBenchで強度を中から最高に上げるとコストが約4.2倍に増えた一方、厳密な正答率はむしろ1.53ポイント低下した例も報告されている。作業内容に応じて強度を自動で振り分ける方式では、11タスクで正答率を保ったままコストを37.8%削減できたとしている。",
+      "why_it_matters": "LLM活用のコスト最適化において、一律の設定ではなく作業内容に応じた強度の使い分けが有効である可能性を示す分析と言える。",
+      "tags": [
+        "LLM",
+        "推論コスト",
+        "ベンチマーク"
+      ],
+      "source_name": "Folkbench Research",
+      "source_url": "https://qiita.com/folkbench/items/17d2c3d321ba41a59fa3",
+      "original_title": "万能な推論エフォートは存在しない：6大公開ベンチマーク横断の Reasoning Effort 経済学",
+      "original_lang": "ja",
+      "published_at": "2026-12-20T19:24:41Z",
+      "image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnNlY3VyZS5ncmF2YXRhci5jb20lMkZhdmF0YXIlMkY3M2M0YmQ2YjZiYzEzZjJhYmJkNWU4YzVlZDNjOWFmMz9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YjVmZWZkM2E4NDZkYjI2MGVhNDViNzBjZWJiYWE3MjM%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D9492534e0004479a9811cf2cd15242fd?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU0JUI4JTg3JUU4JTgzJUJEJUUzJTgxJUFBJUU2JThFJUE4JUU4JUFCJTk2JUUzJTgyJUE4JUUzJTgzJTk1JUUzJTgyJUE5JUUzJTgzJUJDJUUzJTgzJTg4JUUzJTgxJUFGJUU1JUFEJTk4JUU1JTlDJUE4JUUzJTgxJTk3JUUzJTgxJUFBJUUzJTgxJTg0JUVGJUJDJTlBNiVFNSVBNCVBNyVFNSU4NSVBQyVFOSU5NiU4QiVFMyU4MyU5OSVFMyU4MyVCMyVFMyU4MyU4MSVFMyU4MyU5RSVFMyU4MyVCQyVFMyU4MiVBRiVFNiVBOCVBQSVFNiU5NiVBRCVFMyU4MSVBRSUyMFJlYXNvbmluZyUyMEVmZm9ydCUyMCVFNyVCNSU4QyVFNiVCOCU4OCVFNSVBRCVBNiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWQ4YjBmMGQ0NTc3MmE3NGYwZmQ2MWE4NDJlMTZmMmZl&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBmb2xrYmVuY2gmdHh0LWNvbG9yPSUyMzFFMjEyMSZ0eHQtZm9udD1IaXJhZ2lubyUyMFNhbnMlMjBXNiZ0eHQtc2l6ZT0zNiZ0eHQtcGFkPTAmcz05NDJhZjM1M2E1ZDY0MzE0MThiMzY0ODU2YmM1ZjlkNQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=98d419d2da21f6149575569c4f3777cf",
+      "image_credit": "Folkbench Research"
+    },
+    {
+      "section": "japan",
+      "importance": 2,
+      "title": "観光案内AI「島のばっば」のハルシネーション対策",
+      "summary": "島根県・海士町の観光ガイドが置く多言語AIチャットボット「島のばっば」は、営業時間やバス便などの正確性が必要な情報をプログラムで決め、AIには島の歴史を語らせることだけを任せてハルシネーションを防いでいる。",
+      "detail": "島根県隠岐・海士町を旅する人向けの非公式観光ガイド「VISIT AMA」には、島のおばあさんの口調で英語・繁体字・日本語に答える多言語AIチャットボット「島のばっば」が置かれている。開発したAA WAVE合同会社の渥美洋行氏は、営業時間や今日開いている店、バスの便、対応言語といった誤ると旅行者が困る情報はAIに判断させず、曜日や季節から開いている店の一覧などをあらかじめプログラムで用意して渡す方式にした。AIには、用意された候補から選ぶことと島の歴史を語ることだけを任せ、不確かな歴史の話は「話があれば添える」程度の役割にとどめている。応答にはさくらインターネットの「さくらのAI Engine」を主に使い、対応できない場合はCloudflare Workers AIのモデルに切り替えるという。",
+      "why_it_matters": "誤りが許されない実務情報はルールベースで固定し、AIには得意な自然な会話生成だけを任せるという、個人開発でも実践できるハルシネーション対策の具体例と言える。",
+      "tags": [
+        "観光AI",
+        "ハルシネーション対策",
+        "個人開発"
+      ],
+      "source_name": "Zenn（sky621）",
+      "source_url": "https://zenn.dev/sky621/articles/7065e130d6d590",
+      "original_title": "隠岐の観光案内AIチャットボットのハルシネーション対策。営業時間はプログラムで決め、島の歴史はAIに話させる",
+      "original_lang": "ja",
+      "published_at": "2026-12-20T11:12:43Z",
+      "image_url": "https://res.cloudinary.com/zenn/image/upload/s--jEDAmgOH--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E9%259A%25A0%25E5%25B2%2590%25E3%2581%25AE%25E8%25A6%25B3%25E5%2585%2589%25E6%25A1%2588%25E5%2586%2585AI%25E3%2583%2581%25E3%2583%25A3%25E3%2583%2583%25E3%2583%2588%25E3%2583%259C%25E3%2583%2583%25E3%2583%2588%25E3%2581%25AE%25E3%2583%258F%25E3%2583%25AB%25E3%2582%25B7%25E3%2583%258D%25E3%2583%25BC%25E3%2582%25B7%25E3%2583%25A7%25E3%2583%25B3%25E5%25AF%25BE%25E7%25AD%2596%25E3%2580%2582%25E5%2596%25B6%25E6%25A5%25AD%25E6%2599%2582%25E9%2596%2593%25E3%2581%25AF%25E3%2583%2597%25E3%2583%25AD%25E3%2582%25B0%25E3%2583%25A9%25E3%2583%25A0%25E3%2581%25A7%25E6%25B1%25BA%25E3%2582%2581%25E3%2580%2581%25E5%25B3%25B6%25E3%2581%25AE%25E6%25AD%25B4%25E5%258F%25B2%25E3%2581%25AFAI%25E3%2581%25AB%25E8%25A9%25B1%25E3%2581%2595%25E3%2581%259B%25E3%2582%258B%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E6%25B8%25A5%25E7%25BE%258E%25E6%25B4%258B%25E8%25A1%258C%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2ExN2Y5YTk4YzMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+      "image_credit": "Zenn（sky621）"
+    }
+  ]
+}
