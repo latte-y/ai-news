@@ -40,7 +40,9 @@
       "source_url": "https://github.com/openai/math",
       "original_title": "Beal's conjecture and primes of order three",
       "original_lang": "en",
-      "published_at": "2026-12-15T07:37:00Z"
+      "published_at": "2026-12-15T07:37:00Z",
+      "image_url": "https://opengraph.githubassets.com/a6ed77a9c545c345c7424129e45ca8b303e1398e17a84f0b69da8ecbe95dfc05/openai/math",
+      "image_credit": "OpenAI"
     },
     {
       "section": "industry",
@@ -78,7 +80,9 @@
       "source_url": "https://github.com/meta-models/muse-inference",
       "original_title": "muse-inference",
       "original_lang": "en",
-      "published_at": "2026-12-18T00:00:00Z"
+      "published_at": "2026-12-18T00:00:00Z",
+      "image_url": "https://opengraph.githubassets.com/92faeca547fc63c571a411f882f3d27a9839299534e013cfb06c0f102de11899/meta-models/muse-inference",
+      "image_credit": "Meta"
     },
     {
       "section": "tools",
@@ -96,7 +100,9 @@
       "source_url": "https://github.com/anthropics/rattle",
       "original_title": "rattle",
       "original_lang": "en",
-      "published_at": "2026-12-17T00:00:00Z"
+      "published_at": "2026-12-17T00:00:00Z",
+      "image_url": "https://opengraph.githubassets.com/0cefaf22f9e0e75dc6771608918bb97635f82d0f997b45984b9b556d993d58b5/anthropics/rattle",
+      "image_credit": "Anthropic"
     },
     {
       "section": "tools",
