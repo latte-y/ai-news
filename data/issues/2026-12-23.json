@@ -1,0 +1,246 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T07:30:00+09:00",
+  "headline": "AIエージェント、連携と防御が進展",
+  "lead": "MetaがAIエージェント同士を連携させる「Muse Network」を公開し、Google DeepMindはエージェントの行動をリアルタイムで監視する防御層を発表した。Nvidiaを巡る疑惑を受けて米議会では対中半導体輸出規制の強化が進むなど、AIエージェントの普及とそれに伴う安全・規制面の課題が同時に浮き彫りになった一日だった。",
+  "articles": [
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "Meta、AIエージェント同士が連携する新網「Muse Network」",
+      "summary": "Metaが、利用者のAIエージェント「Muse」同士を接続し、予定調整や共同作業を代行させる「Muse Network」を公開した。信頼する相手のMuseと暗号化した経路でつながり、カレンダー照合や買い物リスト作成などを任せられる。",
+      "detail": "MetaのMuseはこれまで持ち主本人のためだけに動くパーソナルAIエージェントだったが、今回新たに他人のMuse同士が連携できる仕組みを設けた。Museアプリのメニューから、パートナーや友人、同僚などのMuseに接続の招待を送れる。接続後はカレンダーを照らし合わせて会う日時を決めたり、質問に答え合ったり、共通の興味に基づいて予定を立てたりできる。通信は暗号化されたチャネルで行われ、どこまで情報を相手のMuseに渡すかは関係性に応じてMuseが判断するという。自然言語で作れる共有ミニアプリ「Spaces」も用意され、買い物リストや旅行プランナーなどをMuse Network経由で共有できる。",
+      "why_it_matters": "パーソナルAIエージェントが利用者個人の枠を超えて互いに連携し始める動きで、各社が競うエージェント経済圏の次の焦点になると考えられる。",
+      "tags": [
+        "Meta",
+        "Muse",
+        "AIエージェント"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar",
+      "original_title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+      "original_lang": "en",
+      "published_at": "2026-12-22T15:45:15Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "Google DeepMind、AIエージェントにリアルタイム監視層",
+      "summary": "Google DeepMindが、AIエージェントの行動を実行前に検査して危険な操作を止める「セキュリティ監視エージェント」を発表した。プロンプトインジェクション攻撃の成功率を大幅に減らせるとしている。",
+      "detail": "自律型AIエージェントはコマンド実行やファイル操作など実際の行動を伴うため、Webページや文書に隠された悪意ある指示に従わされる「プロンプトインジェクション」のリスクがある。今回発表された防御層は、エージェントが行動を実行する前にその内容を検査する点が特徴で、大半の判定を決定論的なルールとコードが行い、必要な場面でのみAIに判定させるハイブリッド方式を採る。既知の悪性コードのブロックや、複数ステップにわたる攻撃の追跡も行う。外部評価では、直接攻撃の成功率が従来のAI単独の監視と比べ約4分の1に、プロンプトインジェクションの成功率が約3分の1に減ったとされる。まずGoogle社内の開発や、開発ツール「Antigravity」のAutoモード、Geminiアプリのコード実行から段階的に導入する。",
+      "why_it_matters": "自律型AIエージェントの普及に伴うセキュリティリスクへの対策が本格的に製品化された事例で、他社の対応にも影響しうると考えられる。",
+      "tags": [
+        "Google DeepMind",
+        "AIエージェント",
+        "セキュリティ"
+      ],
+      "source_name": "Google DeepMind",
+      "source_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "original_title": "Bringing real-time security oversight to AI agents",
+      "original_lang": "en",
+      "published_at": "2026-12-22T14:02:46Z",
+      "image_url": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
+      "image_credit": "Google DeepMind"
+    },
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "米議会、Nvidia巡る疑惑受けチップ輸出規制を強化へ",
+      "summary": "Nvidiaを巡る疑惑を受け、米議会で対中AI半導体の輸出規制を強化する動きが強まっている。上院の法案可決に続き下院でも審議が進み、議会に輸出承認の拒否権を持たせる案も浮上している。",
+      "detail": "Nvidiaの顧客審査体制や、輸出後もチップの用途を追跡できるかどうかを巡る議論が続く中、Nvidiaに関する新たな疑惑が重なり、議会の関心が一段と高まったとされる。上院は対中輸出規制を強化する法案を既に可決しており、下院でも複数の関連法案が審議されている。議会に輸出の承認・拒否権を持たせる「AI OVERWATCH法案」や、Nvidiaの先端GPU「Blackwell」の対中輸出を2年以上禁じる案も出ている。共和党の複数の委員長はNvidia幹部や商務省の輸出管理担当者に議会証言を求めた。これらの法案は2027会計年度の国防権限法案への組み込みも検討されているという。",
+      "why_it_matters": "成立すれば、これまで政権の裁量だった輸出管理に議会が直接関与する道を開くことになり、AI半導体産業と対中関係に大きな影響を与えると考えられる。",
+      "tags": [
+        "Nvidia",
+        "輸出規制",
+        "米議会"
+      ],
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+      "original_title": "Nvidia scandal propels Congress to crack down on chip exports",
+      "original_lang": "en",
+      "published_at": "2026-12-21T23:05:26Z",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_credit": "The Verge"
+    },
+    {
+      "section": "models",
+      "importance": 4,
+      "title": "Claude Opus 5.6、データ保持が標準で必須に",
+      "summary": "Anthropicは21日公開の「Claude Opus 5.6」で、データ保持を標準で必須とした。ゼロデータ保持(ZDR)契約で対象外になった利用者は、保持を有効にするまでAPIがエラーを返す。",
+      "detail": "21日に公開された新フラッグシップ「Claude Opus 5.6」は、無料・有料プランやAPI、主要クラウド経由で利用できる。Anthropicの変更履歴によれば、Opus 5.6はAnthropicからの直接提供でもクラウド経由でも、データ保持が標準で必須になった。対になるSonnet 5.6にはこの要件はない。ゼロデータ保持(ZDR)契約のまま使えるのは一部の認められた組織に限られ、対象外の利用者がOpus 5.6をZDRのまま呼び出すと、保持を有効にするまでAPIリクエストがエラーになるという。Anthropicはこの変更を避ける方法を示しておらず、Hacker Newsなど開発者コミュニティではデータ管理やプライバシーへの懸念から反応が広がっているとされる。",
+      "why_it_matters": "企業利用者にとってはデータ取り扱い方針の見直しを迫られる変更であり、Anthropicへの信頼に関わる論点になりうると考えられる。",
+      "tags": [
+        "Claude",
+        "Anthropic",
+        "データ保持"
+      ],
+      "source_name": "Anthropic",
+      "source_url": "https://claude.com/changelog/claude-opus-5-6-data-retention",
+      "original_title": "Claude Opus 5.6 requires data retention by default",
+      "original_lang": "en",
+      "published_at": "2026-12-21T00:00:00Z",
+      "image_url": "https://assets.claude.com/26405c035709d52fa89dc05b741a4bf2a229fac9.png?rect=0%2C72%2C3840%2C2016&w=2400&h=1260&fit=crop",
+      "image_credit": "Anthropic"
+    },
+    {
+      "section": "models",
+      "importance": 3,
+      "title": "OpenAI、防御側向けにサイバーAIの制限を緩和",
+      "summary": "OpenAIは、サイバーセキュリティ専門家が「GPT-6.2 Cyber」を使う際の一部制限を緩和すると発表した。更新版モデルの提供に加え、暗号研究者向けの新たな試験枠も始める。",
+      "detail": "GPT-6.2 Cyberは、通常モデルが拒否しがちな攻撃模擬(レッドチーミング)を支援する特化モデルで、審査済みの防御側向けプログラム「Daybreak」を通じて提供されている。OpenAIは今回、防御のためにモデルを使う専門家の制限を一部緩め、下位プログラム「Daybreak Blue」の参加組織を増やすほか、暗号研究者向けの新たなパイロット枠「Daybreak for Cryptography」を始めるとした。背景には、無制限のオープンウェイトモデルを使う攻撃者に対抗できないという現場の不満や、暗号研究への制限に対する批判があったとされる。更新版のGPT-6.2 Cyberは、脆弱性を実際に動く攻撃に変換する評価で、同社の通常モデルや他社モデルを上回ったという。価格や、9月に拠出を約束した10億ドルの支援策の利用実績は明らかにされていない。",
+      "why_it_matters": "AIを使った攻撃側の能力向上に対し、防御側への提供をどこまで広げるかという業界共通の課題に関わる動きだと考えられる。",
+      "tags": [
+        "OpenAI",
+        "サイバーセキュリティ",
+        "GPT-6.2 Cyber"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros",
+      "original_title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+      "original_lang": "en",
+      "published_at": "2026-12-21T21:35:40Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Wschod_slonca_nad_Kanalem_Laczanskim_w_Brzeznicy_20211009_0711_3152.jpg?resize=1200,801",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "tools",
+      "importance": 3,
+      "title": "Google、開発ツール「Antigravity」にスマホ版",
+      "summary": "Googleは開発ツール「Antigravity」のiOS/Android版を公開した。PCを起動していなくても、クラウド上でAIエージェントにタスクを実行させたり、手元のPCを遠隔操作したりできる。",
+      "detail": "Antigravityはこれまでデスクトップアプリとして提供されてきた開発ツールで、今回新たにスマホアプリが加わった。アプリでは、Googleが管理する隔離環境でAIエージェントにタスクを任せる「リモートエージェント」と、PC上のデスクトップアプリやCLIと暗号化接続して手元のマシンを操作する「リモートコントロール」の両方が使える。エージェントがユーザーの判断を待って止まったときや、タスクが完了したときにはプッシュ通知が届き、進捗確認や追加指示、操作の承認をスマホから行える。Android 14以降、iOS/iPadOS 26以降に対応し、個人アカウントのほかGemini TeamやWorkspace従量課金アカウントでも使える。欧州経済領域、英国、スイスを除くAntigravity提供国・地域(日本含む)で公開された。",
+      "why_it_matters": "開発作業をPCの前を離れても進められるようになり、エージェント型開発ツールの利用場面を広げる動きだと考えられる。",
+      "tags": [
+        "Google",
+        "Antigravity",
+        "開発ツール"
+      ],
+      "source_name": "ITmedia AI+",
+      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004270",
+      "original_title": "Googleの「Antigravity」にスマホ版登場　クラウドでエージェント実行、ローカルマシンの遠隔操作も",
+      "original_lang": "ja",
+      "published_at": "2026-12-22T00:05:35Z",
+      "image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/22/2000004270/10015544/2048",
+      "image_credit": "ITmedia AI+"
+    },
+    {
+      "section": "tools",
+      "importance": 3,
+      "title": "Cognition、AIコーディング「Devin」をiPhone対応",
+      "summary": "Cognitionは、AIコーディングエージェント「Devin」のiPhone/iPadアプリをApp Storeで正式公開した。外出先からタスクを依頼でき、判断が必要な場面は通知で知らせてもらえる。",
+      "detail": "DevinのiOS版は2025年9月末から招待制のベータ版として提供されており、今回App Storeでの正式公開に至った。アプリではスマホからコーディングセッションを開始でき、Devinが判断や入力を必要とするとプッシュ通知が届く。判断が必要な項目はプルリクエストと一緒に一覧表示され、内容を確認してその場でマージすることもできる。処理はクラウド上で行われるため、アプリを閉じても作業は続く。歩行中など手を使えない場面向けに、音声で対話できるハンズフリー機能もある。アプリ本体は無料で、月額25.99ドルの「Pro」、259.99ドルの「Max」はアプリ内課金で購入する仕組みで、価格はDevin公式サイトでの直接購入よりやや高めに設定されている。Android版も同時期に公開試験中という。",
+      "why_it_matters": "AIコーディングエージェントの利用場面がPCからスマホに広がりつつあることを示す事例だと考えられる。",
+      "tags": [
+        "Cognition",
+        "Devin",
+        "コーディング"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad",
+      "original_title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
+      "original_lang": "en",
+      "published_at": "2026-12-22T16:41:50Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "cloud",
+      "importance": 3,
+      "title": "AWSとSAP、企業向けコードAIをABAP対応に",
+      "summary": "AWSとSAPは、企業向けAIモデル「Amazon Nova」に追加学習を行い、SAP独自言語ABAPや社内コードに対応させた。公開データが少ない言語でもAIコーディング支援の精度を高める狙いがある。",
+      "detail": "一般的なコード生成AIは、公開データが豊富なプログラミング言語では高精度だが、ABAPのような企業固有言語では精度が落ちがちだとされる。AWSとSAPは、企業向けAI構築基盤「Amazon Nova Forge」を使い、Amazon Nova 2 Liteに対して継続事前学習と教師ありファインチューニングの2段階でABAPとSAP Aribaのコードベースを学習させた。精度評価は、実際に稼働するSAPシステム上でコードを実行した結果に基づいて行われたという。これにより、企業固有の技術資産を持つ組織が、自社のコードベースに合わせてAIモデルを調整しやすくなる事例として位置づけられている。",
+      "why_it_matters": "汎用AIモデルが苦手とする業務特化言語への対応が進むことで、企業システムの保守・開発でのAI活用が広がると考えられる。",
+      "tags": [
+        "AWS",
+        "SAP",
+        "Amazon Nova"
+      ],
+      "source_name": "AWS Machine Learning Blog",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge",
+      "original_title": "How SAP post-trained Amazon Nova for ABAP and proprietary enterprise code with Amazon Nova Forge",
+      "original_lang": "en",
+      "published_at": "2026-12-22T19:42:53Z",
+      "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/14/ML-22304-1.png",
+      "image_credit": "AWS Machine Learning Blog"
+    },
+    {
+      "section": "research",
+      "importance": 3,
+      "title": "数学者ら、OpenAIの予想証明主張に検証求める",
+      "summary": "OpenAIが未公開モデルで「ビールの予想」を証明したと主張した件を巡り、数学者らが検証可能な形での公開を求めている。提出論文は査読前で、形式検証との食い違いも指摘されている。",
+      "detail": "OpenAIは12月中旬、未公開の内部モデルが懸賞付き未解決問題「ビールの予想」を証明したとして、複数の論文原稿を自社のGitHubに公開した。この論文は査読を経ておらず、賞金の規定では査読済み論文が受理されてから2年間の検証期間が必要とされる。形式検証言語Leanでの証明と、公開された論文原稿の記述が一致しないとOpenAI自身が注記しており、数学者からは両者が一致するかどうかは別の問題だとの指摘が出ている。数学者の間では、AI企業が未解決問題の解決をブログやSNSで発表し、学術論文の手続きを経ないやり方への批判が強まっているとされ、9月には数学者25人が同様の懸念を示す公開書簡を出していた。",
+      "why_it_matters": "AIによる数学的発見の真正性をどう検証するかという、AI企業と学術コミュニティ双方に関わる課題を浮き彫りにしていると考えられる。",
+      "tags": [
+        "OpenAI",
+        "数学",
+        "検証"
+      ],
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "original_title": "Mathematicians challenge OpenAI to show its receipts",
+      "original_lang": "en",
+      "published_at": "2026-12-22T19:43:10Z",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_credit": "The Verge"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "Google、AI検索でサイト流入減少認めた記事を削除",
+      "summary": "Googleはクラウドブログの記事を削除し「編集上の手落ち」だったと説明した。記事はAI検索の普及で元サイトへのクリックが大幅に減ったと認める内容だった。",
+      "detail": "Googleはこれまで、AI検索機能がサイトへのトラフィックに与える影響は大きくないとの立場を取ってきた。削除された記事はGoogle Cloudの開発チームが書いたマーケティング記事で、AIクローラー向けに簡略化したテキスト版ページを配信する手法を提案し、その前提としてAI検索の普及で元サイトへのクリックが大幅に減ったと説明していた。Googleは、Search部門の公式見解と整合しない「広すぎる表現」だったとして記事を削除したとしている。Search担当者はこれまで、検索結果からのクリック数は前年比でおおむね安定していると説明しており、社内の部門間で説明が食い違っていると指摘されている。",
+      "why_it_matters": "検索広告収益の伸び鈍化が決算で明らかになる中、AI検索のサイト運営者への影響を巡る論争が改めて浮き彫りになったと考えられる。",
+      "tags": [
+        "Google",
+        "AI検索",
+        "トラフィック"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines",
+      "original_title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
+      "original_lang": "en",
+      "published_at": "2026-12-21T20:14:47Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2024/05/Sundar-AI-Overviews-IO-2024.png?resize=1200,698",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "japan",
+      "importance": 3,
+      "title": "全国12自治体、Claude活用の行政業務実証公表",
+      "summary": "アンドドットは、全国12自治体が参加したClaude活用実証事業の成果を公表した。議会記録の全件取得や議事録アプリの試作など、9つの業務での活用事例が報告された。",
+      "detail": "生成AIを自治体の行政業務に活用する取り組みが各地で進む中、アンドドットは複数自治体を横断する実証事業の結果をまとめ、12月8日に公表した。全国12の自治体が参加し、Claudeを使った9つの業務での活用事例が報告されている。例として、議会記録の全件取得や、議事録を作成するアプリの試作が挙げられている。具体的な削減時間や個別自治体名などの詳細は、入手できた情報からは確認できていない。",
+      "why_it_matters": "複数自治体による横断的な実証の形で、行政現場での生成AI活用の知見を蓄積しようとする動きだと考えられる。",
+      "tags": [
+        "Claude",
+        "自治体",
+        "行政DX"
+      ],
+      "source_name": "ITmedia AI+",
+      "source_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/22/news040.html",
+      "original_title": "行政業務を「Claude」でどこまでこなせるか？　全国12自治体が試した9つの業務",
+      "original_lang": "ja",
+      "published_at": "2026-12-21T23:30:00Z"
+    },
+    {
+      "section": "japan",
+      "importance": 3,
+      "title": "大塚商会、「AI社員」にAIエージェント組み込み",
+      "summary": "大塚商会は、デジタルワーカー「AI社員」にAIエージェントを組み込む取り組みを進めている。問い合わせ対応では1アカウントで1日100件超を処理する事例もあるという。",
+      "detail": "大塚商会は、RPAなどで社員IDを割り当てて業務を担わせる「AI社員」を運用しており、今回はその第4フェーズとしてAIエージェントの開発・組み込みを進めている。事業支援センターの業務をAIエージェントとRPAで再設計し、2026年度は問い合わせ対応、VoiceBot、通話内容の分析など5テーマでAIエージェントの開発を進めているという。開発では外部のFDE(Forward Deployed Engineer)サービスを活用し、既存システムとの連携や人の判断を組み込む設計に取り組んでいるとされる。現場からは業務での利用を求める声が上がっており、2027年度は作業時間の短縮や属人化解消を目指すという。",
+      "why_it_matters": "大手企業内でAIエージェントを使った業務の自動化が段階的に広がっている実例として参考になると考えられる。",
+      "tags": [
+        "AIエージェント",
+        "業務自動化",
+        "大塚商会"
+      ],
+      "source_name": "ITmedia AI+",
+      "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/22/news031.html",
+      "original_title": "大塚商会が「AI社員」にAIエージェントを組み込み　メール処理1日100件超、通話分析も自動化",
+      "original_lang": "ja",
+      "published_at": "2026-12-22T02:25:00Z",
+      "image_url": "https://image.itmedia.co.jp/enterprise/articles/2612/22/cover_news031.jpg",
+      "image_credit": "ITmedia AI+"
+    }
+  ]
+}
