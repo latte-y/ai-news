@@ -240,7 +240,9 @@
       "source_url": "https://github.com/erfanzar/inferrex",
       "original_title": "Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
       "original_lang": "en",
-      "published_at": "2026-12-23T13:43:24Z"
+      "published_at": "2026-12-23T13:43:24Z",
+      "image_url": "https://opengraph.githubassets.com/0190572bed86d7066244de5aa864944bb4bfd4759be8a71daff4e25dc17d01b2/erfanzar/inferrax",
+      "image_credit": "GitHub (erfanzar/inferrex)"
     }
   ]
 }
