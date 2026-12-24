@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T07:40:00+09:00",
+  "headline": "加速するAIの力と強まる安全網",
+  "lead": "OpenAIは最先端モデルを限られた組織に提供する新プログラム「Voyager」を始動し、チップ設計など幅広い実力を示した。一方Anthropicは新モデルに事前学習研究への関与を制限する安全策を加え、サム・アルトマン氏はAIの能力に上限を設ける新たな連邦機関の創設を提案するなど、能力の伸長と並行して各社・各国が安全網の整備を急いでいる。国内ではMetaの「Muse」が連携企業を広げる一方、AIエージェントの本番運用企業はまだ一部にとどまっている。",
+  "articles": [
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "OpenAI、新プログラム「Voyager」始動",
+      "summary": "OpenAIは企業・研究機関向け限定プログラム「Voyager」を発表し、第1弾モデル「GPT-Ada」をチップ設計などで公開した。",
+      "detail": "OpenAIは12月21日、選ばれた企業や研究機関に最先端モデルへの早期アクセスを提供する新プログラム「Voyager」を発表し、第1弾モデル「GPT-Ada」を公開した。GPT-Adaはチップ設計で基準を満たした設計の推定スループットを参照比5.0倍に高め、GPU推論カーネルの最適化ではGPT-6.3 Astraのスループットを30%以上改善したという。ロボティクスや物理エンジニアリングでも高い性能を示し、Mazdaとの協業ではCX-5の空力設計の抵抗を9.3%削減した。参加組織はAMDやShopify、Epic Gamesなど招待制に限られ、CodexやAPI、パートナープラットフォーム経由で提供される。OpenAIのPreparedness Frameworkではサイバーセキュリティ分野が最高水準の「Critical」と判定されており、一般提供の時期は明らかにされていない。",
+      "why_it_matters": "一般公開前の最先端モデルの実力が明らかになり、今後の性能競争や安全性審査の基準を占う材料になる。",
+      "tags": [
+        "OpenAI",
+        "GPT-Ada",
+        "Voyager"
+      ],
+      "source_name": "OpenAI",
+      "source_url": "https://openai.com/index/voyager/",
+      "original_title": "Voyager",
+      "original_lang": "en",
+      "published_at": "2026-12-21T18:00:00Z",
+      "image_url": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+      "image_credit": "OpenAI"
+    },
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "Anthropic新モデル、安全策を強化",
+      "summary": "Anthropicは新型「Claude Opus 5.6」「Sonnet 5.6」に、AI事前学習研究への関与を制限する分類器など安全策を追加した。",
+      "detail": "Anthropicは12月21日、新モデル「Claude Opus 5.6」「Sonnet 5.6」を発表した。Opus 5.6には、事前学習データやトークナイザ、アーキテクチャなどAIの事前学習研究に関する依頼を検出する分類器が新たに加わり、該当する場合は旧モデルのOpus 5.5に振り替えられる。暗号理論や数論など、暗号を弱める・破るのに使われうる分野の依頼も、大半が制限の対象になった。Anthropicは、誤って有用な作業を妨げる可能性を認めつつ、当面は厳格な運用にすると説明している。生物分野やサイバーセキュリティでは、研究者向けの検証プログラムへの申請も用意された。",
+      "why_it_matters": "トップモデルの能力向上と並行して、AI開発企業自らが研究用途を制限する動きが広がりつつあることを示す。",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "AI安全性"
+      ],
+      "source_name": "Anthropic",
+      "source_url": "https://www.anthropic.com/news/claude-opus-5-6",
+      "original_title": "Claude Opus 5.6",
+      "original_lang": "en",
+      "published_at": "2026-12-21T18:00:00Z",
+      "image_url": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg",
+      "image_credit": "Anthropic"
+    },
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "アルトマン氏、AI監督の新機関提案",
+      "summary": "OpenAIのサム・アルトマンCEOは、最先端AIの能力に上限を設ける新たな米連邦機関の創設をXで提案した。",
+      "detail": "OpenAIのサム・アルトマンCEOは12月23日、X上で、AIによる被害を防ぎつつ恩恵を広げるための新たな連邦機関の創設を提案した。対象は壊滅的な被害を引き起こしうる最先端のAIラボに限り、共通の能力上限を設け、それを超えて開発を進めるには安全性ケースの提出を義務付けるとした。アルトマン氏は「AIはいくつかの重要な点で人間より賢くなった」と述べ、将来的には人間とAIの能力差そのものにも上限が必要になり得るとした。Anthropicのダリオ・アモデイ氏らも開発速度を国際的に協調して抑える必要性を訴えており、足並みがそろいつつある。",
+      "why_it_matters": "業界トップ自らが自主規制の限界を認め、政府規制の是非という論点が改めて表面化した。",
+      "tags": [
+        "OpenAI",
+        "AI政策",
+        "規制"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+      "original_title": "Sam Altman proposes a new federal agency, says AI safety 'requires the attention of the federal government'",
+      "original_lang": "en",
+      "published_at": "2026-12-23T22:19:38Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2305723022.jpg?w=594",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "cloud",
+      "importance": 3,
+      "title": "AWS、AgentCoreに外部ガードレール追加",
+      "summary": "AWSはAmazon Bedrock AgentCoreで、外部企業のガードレールをエージェントの安全policyに組み込めるようにした。",
+      "detail": "AWSは、AIエージェント管理基盤「Amazon Bedrock AgentCore」のpolicy機能で、自社のBedrock Guardrails以外に外部企業のガードレールを組み込めるようにしたと発表した。対応プロバイダーにはCheck Point Lakera Guard、Netskope AI Guardrails、Rubrik Agent Cloud、SentinelOne Prompt Security、Zscaler AI Guardなどが挙がり、CrowdStrikeも対応予定とされる。外部プロバイダーが検知結果を返し、最終的な許可・拒否の判断はAgentCore policy側の設定に従って下される仕組みで、利用者は既存契約のプロバイダーをそのまま使い続けられる。",
+      "why_it_matters": "企業が使い慣れたセキュリティ製品をそのままAIエージェントの監視に流用でき、導入の壁を下げる。",
+      "tags": [
+        "AWS",
+        "Bedrock",
+        "AIエージェント"
+      ],
+      "source_name": "AWS Machine Learning Blog",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore",
+      "original_title": "Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore",
+      "original_lang": "en",
+      "published_at": "2026-12-24T01:38:04Z",
+      "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/21/ML-22430-1.png",
+      "image_credit": "AWS Machine Learning Blog"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "Palo Alto、イスラエルのAI企業を買収",
+      "summary": "Palo Alto Networksは、AIを使った攻撃シミュレーションを手がけるTerra Securityの買収を発表した。",
+      "detail": "Palo Alto Networksは、イスラエルのセキュリティスタートアップTerra Securityを買収すると発表した。買収額は非公開だが、イスラエルメディアのCalcalistは5億5000万ドルと報じている。Terra Securityは、AIエージェントと人間のアナリストを組み合わせて企業のネットワークやWebアプリへの攻撃を模擬し、脆弱性を洗い出すサービスを提供してきた。Palo AltoのCEOニケシュ・アローラ氏は、攻撃側がAIを武器化する前に脆弱性を見つけて修正できるようにすることが狙いだと述べている。",
+      "why_it_matters": "攻撃側のAI活用が進む中、防御側の企業もAIを使った侵入テストの取り込みを急いでいることを示す。",
+      "tags": [
+        "Palo Alto Networks",
+        "M&A",
+        "サイバーセキュリティ"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
+      "original_title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "original_lang": "en",
+      "published_at": "2026-12-23T18:12:10Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/07/GettyImages-2215666246.jpg?resize=1200,800",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "Cloudflare、攻撃傾向を検知する新WAF発表",
+      "summary": "Cloudflareは、過去の通信傾向と比較して攻撃の兆候を検知する新機能「Autonomous WAF」のクローズドβ版を発表した。",
+      "detail": "Cloudflareは、AIを使ったサイバー攻撃の急増を受けて、WAF（Webアプリケーションファイアウォール）の新機能「Autonomous WAF」を発表した。従来のように1件ずつの通信を見るのではなく、約10分おきに対象サイトの直近7日間の傾向全体と比較し、攻撃の兆候をAIが検知して遮断ルールを提案する仕組みになっている。背景として、同社のインシデント対応チームへの依頼件数が12月以降急増しているとし、連番のURLを推測して大量のファイルを取得した事例や、読み取り専用のトークン1つから短時間で28GB超のデータが持ち出された事例などを紹介した。Autonomous WAFはエンタープライズ顧客向けのクローズドβ版として提供され、β期間中は検知結果をもとに遮断ルールを適用するかどうかを人間が判断する運用になっている。",
+      "why_it_matters": "AIを使った攻撃の速度と規模が人間の対応を上回りつつあり、防御側の自動化が急務になっている。",
+      "tags": [
+        "Cloudflare",
+        "サイバーセキュリティ",
+        "WAF"
+      ],
+      "source_name": "ITmedia AI+",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/24/2000004362",
+      "original_title": "Cloudflare、AIサイバー攻撃の急増を報告　インシデント対応の依頼は12月に入り3000％増",
+      "original_lang": "ja",
+      "published_at": "2026-12-24T00:23:21Z",
+      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/24/2000004362/10015846/2048",
+      "image_credit": "ITmedia AI+"
+    },
+    {
+      "section": "tools",
+      "importance": 2,
+      "title": "ToDoアプリThings、AIアシスタント対応",
+      "summary": "人気ToDoアプリ「Things」がMCP経由でChatGPTとClaudeに対応し、タスク作成や管理を頼めるようになった。",
+      "detail": "人気のToDo管理アプリ「Things」が、ChatGPTとClaudeから直接操作できるMCP（Model Context Protocol）サーバーを公開した。ローカル版はMac上で動作しThingsのデータに全面的にアクセスできる一方、クラウド版はモバイルのChatGPTやClaudeからも使えるがデータの書き込みのみで読み取りはできない。利用者はAIに頼んでToDoやチェックリストの作成、プロジェクトの整理、1日・1週間の計画、リマインダー設定などを任せられる。12月にパブリックベータとして公開され、利用にはThings 3.26へのアップデートが必要となる。",
+      "why_it_matters": "普段使いの生産性アプリがAIチャットから直接操作できるようになり、AIアシスタント連携が日常ツールに広がりつつある。",
+      "tags": [
+        "Things",
+        "ChatGPT",
+        "Claude",
+        "MCP"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude",
+      "original_title": "Popular to-do app Things now works with ChatGPT and Claude",
+      "original_lang": "en",
+      "published_at": "2026-12-24T15:00:00Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "japan",
+      "importance": 3,
+      "title": "Meta「Muse」、国内7社と新たに連携",
+      "summary": "MetaのパーソナルAI「Muse」が国内7社と新たに連携し、確定申告準備や旅行手配などを任せられるようになる。",
+      "detail": "Metaのパーソナル AIエージェント「Muse」は、日本で新たにfreeeやHIS、一休.comなど7社との連携を発表した。freee会計との連携では、レシート写真を渡すだけで取引の登録や仕訳など確定申告の準備を進められるという。Museは2026年10月23日に北米以外で初めて日本向けに提供が始まり、以降2カ月間、1日を除いてApp Storeの無料アプリランキング首位を維持しているとされる。Facebook Japanの味澤将宏代表は、利用者数はMetaの過去のどのサービスよりも速いペースで増えていると説明し、事業者向け連携を今後も広げる考えを示した。",
+      "why_it_matters": "海外発のパーソナルAIエージェントが日本の生活サービスと急速に連携を深めている動きを示す。",
+      "tags": [
+        "Meta",
+        "Muse",
+        "パーソナルAI"
+      ],
+      "source_name": "ITmedia AI+",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/24/2000004346",
+      "original_title": "確定申告の準備や旅行も「Muse」におまかせ？　新たに7社と連携するMeta、日本市場に攻勢",
+      "original_lang": "ja",
+      "published_at": "2026-12-24T11:25:45Z",
+      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/24/2000004346/10015794/2048",
+      "image_credit": "ITmedia AI+"
+    },
+    {
+      "section": "japan",
+      "importance": 3,
+      "title": "日経225社調査、AIエージェント本番は18社",
+      "summary": "日経平均225社の公開資料を調べた調査で、AIエージェントを本番運用する企業はまだ18社にとどまった。",
+      "detail": "民間の調査会社が日経平均株価を構成する225社の公開資料1493本を1社ずつ読み、AIの取り組み1288件を記録した調査によると、生成AIを業務で本番運用している企業は149社にのぼる一方、AIエージェントを本番運用しているのは18社にとどまった。試験導入や計画段階まで含めても50社にとどまるとされ、多くの企業では生成AIの活用が検索や文書作成の補助にとどまり、業務プロセス全体の自動化までは進んでいない実態が浮かぶ。調査はアンケートやインタビューではなく、各社が開示した資料の記述に基づいている。",
+      "why_it_matters": "生成AI活用の広がりに比べ、自律的に業務を進める「AIエージェント」の本番導入はまだ少数にとどまる実態を示す。",
+      "tags": [
+        "AIエージェント",
+        "日経225",
+        "企業導入"
+      ],
+      "source_name": "ITmedia AI+",
+      "source_url": "https://kn.itmedia.co.jp/kn/article/2612/24/2000004347",
+      "original_title": "日経225で「AIエージェント」本番運用はわずか18社　「AIチャット」止まりの実態が浮き彫りに",
+      "original_lang": "ja",
+      "published_at": "2026-12-23T22:00:00Z"
+    }
+  ]
+}
