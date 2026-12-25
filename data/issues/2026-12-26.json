@@ -80,7 +80,9 @@
       "source_url": "https://github.com/anthropics/rattle",
       "original_title": "anthropics/rattle",
       "original_lang": "en",
-      "published_at": "2026-12-17T00:00:00Z"
+      "published_at": "2026-12-17T00:00:00Z",
+      "image_url": "https://opengraph.githubassets.com/6c59a76d34143f4442cf6005b652cc04cb4c536675f5facb361e454fc1821475/anthropics/rattle",
+      "image_credit": "Anthropic"
     },
     {
       "section": "tools",
@@ -98,7 +100,9 @@
       "source_url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.337",
       "original_title": "Claude Code v2.1.337",
       "original_lang": "en",
-      "published_at": "2026-12-04T00:00:00Z"
+      "published_at": "2026-12-04T00:00:00Z",
+      "image_url": "https://opengraph.githubassets.com/87cd073b77aa139aeeecd3fe6e183b208f05bd5e5960ba125470011076e9f9bb/anthropics/claude-code/releases/tag/v2.1.337",
+      "image_credit": "Anthropic"
     },
     {
       "section": "industry",
@@ -136,7 +140,9 @@
       "source_url": "https://www.imec-int.com/en/press/imec-sets-rd-activities-hokkaido-strengthen-japans-next-generation-semiconductor-and",
       "original_title": "imec sets R&D activities in Hokkaido to strengthen Japan's next-generation semiconductor and photonics ecosystem",
       "original_lang": "en",
-      "published_at": "2026-11-16T00:00:00Z"
+      "published_at": "2026-11-16T00:00:00Z",
+      "image_url": "https://www.imec-int.com/sites/default/files/2026-11/14388519.jpg",
+      "image_credit": "imec"
     },
     {
       "section": "japan",
@@ -154,7 +160,9 @@
       "source_url": "https://www.digital.go.jp/press/f6c7d91a-85ac-48ce-b5d8-c6dbb2495c79",
       "original_title": "AIを活用した政府情報システム開発の実践的な指針「AI駆動開発実践ガイドブック」を公表します",
       "original_lang": "ja",
-      "published_at": "2026-12-17T00:00:00Z"
+      "published_at": "2026-12-17T00:00:00Z",
+      "image_url": "https://www.digital.go.jp/themes/custom/gov_theme_da_2023/assets/images/ogp.png",
+      "image_credit": "デジタル庁"
     }
   ]
 }
