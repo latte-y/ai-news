@@ -21,7 +21,9 @@
       "source_url": "https://scmp.com/news/world/europe/article/3379285/dutch-court-orders-meta-halt-smart-glasses-sales-over-privacy-fears",
       "original_title": "Dutch court orders Meta halt smart glasses sales over privacy fears",
       "original_lang": "en",
-      "published_at": "2026-12-24T00:00:00Z"
+      "published_at": "2026-12-24T00:00:00Z",
+      "image_url": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/24/fa9cc996-30ff-4adf-8ffc-05cb3845ee47_73867e46.jpg?itok=dnaS2Rpl&v=1798116549",
+      "image_credit": "SCMP"
     },
     {
       "section": "top",
@@ -82,7 +84,9 @@
       "source_url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
       "original_title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
       "original_lang": "en",
-      "published_at": "2026-12-26T16:19:19Z"
+      "published_at": "2026-12-26T16:19:19Z",
+      "image_url": "https://epoch.ai/assets/images/data-insights/laptop-open-models-eci-gap/t-laptop-open-models-eci-gap.png",
+      "image_credit": "Epoch AI"
     },
     {
       "section": "industry",
@@ -143,7 +147,9 @@
       "source_url": "https://www.techno-edge.net/article/2026/12/14/6003.html",
       "original_title": "AIエージェント約200体をどう管理するか、全員にIDを付与しAIが監視して人が止める　NECが運用センターを新設",
       "original_lang": "ja",
-      "published_at": "2026-12-14T00:00:00Z"
+      "published_at": "2026-12-14T00:00:00Z",
+      "image_url": "https://www.techno-edge.net/imgs/ogp_f/36779.png",
+      "image_credit": "techno-edge"
     },
     {
       "section": "models",
