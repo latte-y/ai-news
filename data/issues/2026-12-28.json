@@ -1,0 +1,186 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-28T06:37:11+09:00",
+  "headline": "Google、Geminiの暗号解読利用を制限",
+  "lead": "GoogleがGeminiに暗号解読を防ぐ安全対策を導入し、AI企業が自社モデルの能力を安全目的で制限する動きが続いている。アジア太平洋では年末にかけてAI関与が疑われるサイバー攻撃が相次ぎ、日本でもマイナポータル関連の情報漏えいが発覚した。",
+  "articles": [
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "Google、Geminiに暗号解読防止の安全対策導入",
+      "summary": "Google DeepMindは最新モデル「Carbon」「Neon」に、暗号方式を破る目的の利用を防ぐ安全対策を導入し、利用規約でも明確に禁止した。",
+      "detail": "AIによる暗号解析のリスクが高まっているとして、NSAなど米政府機関が耐量子暗号への移行を促す勧告を出し、Amazon・Anthropic・Google・Microsoft・OpenAIなど9社が移行支援で足並みをそろえた。背景には、AnthropicとOpenAIの研究で広く使われる暗号方式に弱点が見つかったとの報告があり、一時は暗号資産相場にも影響した。Googleは今回、最新モデルに対し暗号方式を破る・安全性の前提を弱める用途を防ぐ対策を導入し、利用規約でも明確に禁止した。耐量子暗号への移行や暗号学の教育・研究、数学的証明の検証などは引き続き利用でき、影響は限定的なリクエストにとどまる見込みという。一方で正当な利用を誤って拒否する可能性も認めており、今後精度を改善するとしている。",
+      "why_it_matters": "AI企業が自社モデルの能力を安全目的で制限する動きが広がりつつあり、AIと暗号・サイバーセキュリティの関係が今後の規制議論の焦点になる可能性がある。",
+      "tags": [
+        "Gemini",
+        "Google DeepMind",
+        "暗号",
+        "AI安全性"
+      ],
+      "source_name": "Google DeepMind",
+      "source_url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "original_title": "Dedicated cryptanalysis safeguards for Gemini",
+      "original_lang": "en",
+      "published_at": "2026-12-27T14:50:31Z",
+      "image_url": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
+      "image_credit": "Google DeepMind"
+    },
+    {
+      "section": "industry",
+      "importance": 4,
+      "title": "アジア太平洋、AI関与疑いの攻撃が年末に相次ぐ",
+      "summary": "中国の決済企業50社超が攻撃を受けたほか、韓国・シンガポールなどでも大規模なデータ流出が発覚し、AIの関与が疑われる事案が相次いだ。",
+      "detail": "クリスマス週に中国の第三者決済会社50社以上がAIを使ったとみられる攻撃を受け、少なくとも1社が数十万ドル規模の損失を被ったと現地メディアCaixinが報じた。攻撃者は企業の業務システムに侵入し、銀行との接続を悪用して不正送金を行ったとみられるが、使われたAIツールや脆弱性の詳細は未確認という。韓国では関税当局から約86万人分の個人情報が、シンガポールの医療機関からは約110万人分のデータが流出した可能性があると発表され、いずれもAIの関与が取り沙汰されているが確定はしていない。オーストラリアでも郵便公社から盗まれた顧客情報がネット上で売買されていることが判明した。",
+      "why_it_matters": "AIを使った攻撃かどうか確定していない事案が多いが、金融・行政システムを狙う攻撃がアジア各国で同時多発しており、生成AIの悪用対策が急務になっていることを示している。",
+      "tags": [
+        "サイバーセキュリティ",
+        "AI悪用",
+        "アジア太平洋"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+      "original_title": "Asia-Pacific ends 2026 on high cyber alert",
+      "original_lang": "en",
+      "published_at": "2026-12-27T17:00:00Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "japan",
+      "importance": 4,
+      "title": "マイナポータルに不正アクセス、30万人分漏えいか",
+      "summary": "デジタル庁は、マイナポータルの電子申請システムへの不正アクセスにより、氏名や住所など最大約30万人分の情報が漏えいした可能性があると発表した。",
+      "detail": "12月19日、マイナポータルから利用できる電子申請システムと法人設立ワンストップサービスで複数のエラーを検知し、調査の結果、外部からの不正アクセスが判明した。同日中に両サービスは停止された。漏えいの可能性がある情報は氏名・住所など基本情報が約30万人分、マイナンバーが約9000人分、口座番号が約1.1万人分とされる。口座番号は申請書に本人が記載したもので、預金残高などの情報は含まれないという。マイナポータル本体への不正アクセスはなく、マイナンバーカードや公的個人認証の仕組みは影響を受けていないとしている。デジタル庁は対象者を特定し次第、順次通知する方針。",
+      "why_it_matters": "マイナポータル関連の情報漏えいは9月・11月に続き今回で3度目となり、行政のデジタル基盤に対する信頼とセキュリティ体制が改めて問われている。",
+      "tags": [
+        "マイナポータル",
+        "情報漏えい",
+        "行政DX"
+      ],
+      "source_name": "ITmedia NEWS",
+      "source_url": "https://www.itmedia.co.jp/mobile/articles/2612/25/news087.html",
+      "original_title": "マイナポータルの「電子申請システム」に不正アクセス 現時点で約30万人の情報漏えいの疑い",
+      "original_lang": "ja",
+      "published_at": "2026-12-25T15:45:00+09:00",
+      "image_url": "https://image.itmedia.co.jp/mobile/articles/2612/25/cover_news087.jpg",
+      "image_credit": "ITmedia NEWS"
+    },
+    {
+      "section": "research",
+      "importance": 4,
+      "title": "履歴書の1%に「AI専用」隠し文字、米研究",
+      "summary": "米大学の研究チームがUSENIX Security 2026で発表した論文で、採用AI審査だけを狙った隠し文字入り履歴書が実例の約1%に上ることが判明した。",
+      "detail": "ノースカロライナ大学チャペルヒル校やデューク大学、UCバークレーなどの研究者が、採用支援プラットフォーム提供の履歴書約19万6682件を分析し、AI審査を狙ったプロンプトインジェクションの実態を調べた。文字色を背景と同化させたり極小フォントを使ったりして人の目には見えないが、AIの審査システムだけが読み取れるテキストが、分析対象の約1%にあたる2030件で見つかった。内訳はスキルキーワードの羅列が最多で、虚偽の職歴・実績の記載、求人票の丸写しも確認された。論文は「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」としてUSENIX Security Symposium 2026で発表された。",
+      "why_it_matters": "採用現場でAI審査が広がる中、見えない指示でAIをだます手口が実際に一定の割合で使われている実態が定量的に示された点で、AI審査の信頼性に警鐘を鳴らす研究といえる。",
+      "tags": [
+        "プロンプトインジェクション",
+        "採用AI",
+        "セキュリティ研究"
+      ],
+      "source_name": "ITmedia NEWS",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423",
+      "original_title": "履歴書100通に1通「AIだけが読める文字」　20万件調査でわかった“就活ハック”の手口　米研究",
+      "original_lang": "ja",
+      "published_at": "2026-12-27T03:00:00Z",
+      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/27/2000004423/10008744/2048",
+      "image_credit": "ITmedia NEWS"
+    },
+    {
+      "section": "japan",
+      "importance": 4,
+      "title": "デジタル庁、AIエージェント調達指針を改定へ",
+      "summary": "デジタル庁の有識者会議で、生成AIエージェントの実行権限を限定しシステム側で強制するなど、政府機関向け調達指針の改定方針案が示されたと報じられている。",
+      "detail": "デジタル庁の「先進的AI利活用アドバイザリーボード」第7回会合で、全25府省庁で計305件の生成AIシステムが稼働し、21府省庁で組織全体での利用が始まっているとの報告があったと報じられている。さらに約18万人の政府職員が使う基盤で、2026年10月開始のAIエージェントチャットの利用回数が従来の対話型チャットを初めて上回ったという。これを踏まえ、2026年9月施行の調達・利活用ガイドラインをさらに発展させる改定方針案として、実行権限をID・API単位で物理的に制限すること、外部文書経由の間接プロンプトインジェクション対策として通信先をホワイトリスト化すること、操作ログを改ざん不可能な形で記録すること、異常時に人が即座に停止できる体制を組み込むことの4点が挙がったとされる。数値や方針の詳細は会議資料での確認が望ましい。",
+      "why_it_matters": "AIエージェントが行政の決済や外部送信など重要な操作まで担うようになるにつれ、暴走や誤作動を防ぐ仕組みづくりが調達基準の軸になりつつあり、民間企業の調達基準にも波及する可能性がある。",
+      "tags": [
+        "デジタル庁",
+        "AIエージェント",
+        "政府調達"
+      ],
+      "source_name": "Zenn（syoshida07）",
+      "source_url": "https://zenn.dev/syoshida07/articles/f711b71c52a428",
+      "original_title": "デジタル庁のAIエージェント新方針をSIerは侮っていけない、民間RFPの事実上の標準がここにあるよ",
+      "original_lang": "ja",
+      "published_at": "2026-12-27T12:28:19Z",
+      "image_url": "https://res.cloudinary.com/zenn/image/upload/s--_ZDHXo_Q--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E3%2583%2587%25E3%2582%25B8%25E3%2582%25BF%25E3%2583%25AB%25E5%25BA%2581%25E3%2581%25AEAI%25E3%2582%25A8%25E3%2583%25BC%25E3%2582%25B8%25E3%2582%25A7%25E3%2583%25B3%25E3%2583%2588%25E6%2596%25B0%25E6%2596%25B9%25E9%2587%259D%25E3%2582%2592SIer%25E3%2581%25AF%25E4%25BE%25AE%25E3%2581%25A3%25E3%2581%25A6%25E3%2581%2584%25E3%2581%2591%25E3%2581%25AA%25E3%2581%2584%25E3%2580%2581%25E6%25B0%2591%25E9%2596%2593RFP%25E3%2581%25AE%25E4%25BA%258B%25E5%25AE%259F%25E4%25B8%258A%25E3%2581%25AE%25E6%25A8%2599%25E6%25BA%2596%25E3%2581%258C%25E3%2581%2593%25E3%2581%2593%25E3%2581%25AB%25E3%2581%2582%25E3%2582%258B%25E3%2582%2588%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:satoshi%2520yoshida%2520-%2520...%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSlp2aXh2cTdVMmFMYUhDSHJTcTBiSGJWWWcwZjVqTEZLajRCMVVmOXpyV2ZPSTJOOD1zMjUwLWM=%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+      "image_credit": "Zenn（syoshida07）"
+    },
+    {
+      "section": "japan",
+      "importance": 3,
+      "title": "電通、社内AI相談窓口をTeamsに統合",
+      "summary": "電通グループ約2.2万人を対象に、月間約3000件のIT問い合わせ窓口をMicrosoft Teamsに一本化し、AIが一次対応する仕組みを導入した。",
+      "detail": "電通グループ傘下の国内各社、約2万2600人を対象に、IT・経理・法務・総務などの社内問い合わせ窓口をMicrosoft Teamsに一本化した。AI対応には2026年10月から「PKSHA AIヘルプデスク」を導入し、まず登録済みのFAQから回答し、該当がなければ社内ドキュメントを参照して回答を生成する。質問が曖昧な場合はAIが聞き返して意図を確認し、解決しない場合は有人担当者に引き継ぐ。引き継ぎ時はMicrosoft Entra IDでユーザーを識別し、会社ごとに回答を出し分ける仕組みも検討中という。2026年12月からは人事分野にも対象を拡大する予定で、有人対応の削減が期待されるとしている。",
+      "why_it_matters": "大企業が全社規模の社内問い合わせをチャットツールとAIに一本化する事例であり、生成AIによる社内ヘルプデスクの省力化が大規模組織にも広がっていることを示す。",
+      "tags": [
+        "電通",
+        "社内AI",
+        "Microsoft Teams"
+      ],
+      "source_name": "ITmedia エンタープライズ",
+      "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+      "original_title": "電通が社内問い合わせをTeamsに一本化　約2.2万人の窓口をAI前提でどう再構築した？",
+      "original_lang": "ja",
+      "published_at": "2026-12-26T23:00:00Z",
+      "image_url": "https://image.itmedia.co.jp/enterprise/articles/2612/25/cover_news035.jpg",
+      "image_credit": "ITmedia エンタープライズ"
+    },
+    {
+      "section": "industry",
+      "importance": 4,
+      "title": "NVIDIAのAIチップ、EUV能力の6〜9%を消費",
+      "summary": "調査機関Epoch AIの分析によると、NVIDIAのAIチップが使う世界のEUV露光装置生産能力は2023年の1%未満から2026年には6〜9%程度まで急増した。",
+      "detail": "Epoch AIの分析では、NVIDIAのAIチップが使う世界のEUV（極端紫外線）露光装置の生産能力シェアは、2023年の0.6〜1.2%から2025年には4.1〜6.6%、2026年には5.8〜8.9%まで上昇したと推計されている。2027年前半にはさらに6.3〜11.0%に達すると予測する。この数値はTSMC・SK hynix・Samsungなど実際にNVIDIA向け製造を行う工場に限れば、シェアはさらに高くなるとみられる。増加の一因は高帯域幅メモリ（HBM）の製造工程がEUV容量を多く使うためで、世界のEUV生産能力が2023年から2026年にかけて倍増する一方、NVIDIAの需要はそれを上回るペースで伸びているという。",
+      "why_it_matters": "AI半導体の生産が最先端露光装置の供給能力に占める比重を急速に高めており、今後の半導体サプライチェーンの逼迫やAIインフラ投資の制約要因になり得ることを示すデータといえる。",
+      "tags": [
+        "NVIDIA",
+        "半導体",
+        "EUV",
+        "AIインフラ"
+      ],
+      "source_name": "Epoch AI",
+      "source_url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+      "original_title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+      "original_lang": "en",
+      "published_at": "2026-12-27T13:29:24Z"
+    },
+    {
+      "section": "models",
+      "importance": 3,
+      "title": "Tencent、コスト重視の新モデルHy4.1 flash公開",
+      "summary": "Tencentがオープンウェイトモデル「Hy4.1 flash」を公開した。独自の投機的デコーディング機構を標準搭載し、推論の高速化を図るという。",
+      "detail": "Hy4.1 flashは総パラメータ220B（うちEngram参照テーブルが64B）、トークンあたり実働パラメータ約12BのMoEモデルで、テキストと画像を入力でき最大100万トークンの文脈に対応する。専用の投機的デコーディング機構「DFly2.1」を標準搭載し、SGLangでの計測では単一ストリームのBF16推論で約1.49倍の高速化を確認したとされる。エージェント向けタスクのベンチマークOSWorld 2.1では成功率74.9%で、前モデルのHy4 flashより6.8ポイント高いという。価格はTencent Cloudで入力100万トークンあたり0.07ドルとHy4 flashと同額。ライセンスは独自の「Tencent Hy License 1.0」で、年間売上5000万ドル超のMaaS事業者などには別途許諾が必要になる条項が含まれる。",
+      "why_it_matters": "推論コストの低減を狙った投機的デコーディング機構を標準搭載したオープンウェイトモデルが増えており、セルフホスト型AIエージェントの運用コストに直接影響する技術トレンドといえる。",
+      "tags": [
+        "Tencent",
+        "オープンウェイトモデル",
+        "投機的デコーディング"
+      ],
+      "source_name": "Hugging Face（tencent/Hy4.1-flash）",
+      "source_url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "original_title": "tencent/Hy4.1-flash",
+      "original_lang": "en",
+      "published_at": "2026-12-24T00:00:00Z",
+      "image_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/tencent/Hy4.1-flash.png",
+      "image_credit": "Hugging Face（tencent/Hy4.1-flash）"
+    },
+    {
+      "section": "japan",
+      "importance": 2,
+      "title": "2026年の新語大賞は「ギュラレル」",
+      "summary": "三省堂の2026年新語大賞に、AIに仕事を奪われることを指す新語「ギュラレル」が選ばれ、AIによる雇用不安を反映した。",
+      "detail": "辞書出版社の三省堂は12月1日、2026年の「今年の新語」大賞に「ギュラレル」を選んだと発表した。「シンギュラリティ」の「ギュ」と受け身を表す「〜られる」を組み合わせた造語とされ、AIに出し抜かれる・取って代わられることを意味する動詞として、2025年初めごろからSNSで使われ始め、今年急速に広まったという。一般公募では2527語中18位にとどまったが、編集部はホワイトカラーの仕事がAIに代替される不安を的確に捉えているとして選出したと説明している。同社は、AIに取って代わられるつもりはないという抵抗の意味も込めたとしている。",
+      "why_it_matters": "辞書出版社が選ぶ新語に「AIに仕事を奪われる不安」を表す言葉が選ばれたこと自体が、AIによる雇用への不安が社会に広く浸透していることを象徴している。",
+      "tags": [
+        "新語",
+        "AIと雇用",
+        "日本語"
+      ],
+      "source_name": "nippon.com",
+      "source_url": "https://www.nippon.com/en/articles/-/58275",
+      "original_title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "original_lang": "en",
+      "published_at": "2026-12-27T09:16:39Z"
+    }
+  ]
+}
