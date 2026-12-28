@@ -1,0 +1,187 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T06:39:44+09:00",
+  "headline": "AI半導体の対中輸出規制、米で成立へ",
+  "lead": "米議会が可決したAIチップの対中輸出規制強化法案に、トランプ大統領は署名を拒みつつ拒否権は使わず成立させる方針を示した。国内ではMetaのAIエージェント連携機能で個人情報が漏れる例が報告されたほか、政府の国会答弁作成AIが来年1月から本格稼働するなど、AIの社会実装を巡る動きが相次いだ。",
+  "articles": [
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "チップ輸出規制法、米大統領が署名せず成立へ",
+      "summary": "米議会が可決した対中AIチップ輸出規制の強化法案に、トランプ大統領は署名を拒否しつつ、拒否権は行使せず成立させる方針を示した。",
+      "detail": "2026年12月21日に米議会が可決した「輸出管理近代化法」は、対中などのAIチップ輸出規制を拡張し、違法行為の時効を5年から10年に延長するほか、輸出先での不正転用防止機能の搭載を義務付け、同盟国にも装置輸出規制の足並みをそろえるよう求める。トランプ大統領は当初「中国との関係を損なう」と反対していたが、拒否権は行使せず法律を成立させる方針を示した。中国政府は署名すれば対抗措置を取ると警告しており、AMDやASMLなど関連企業の事業にも影響しうる。",
+      "why_it_matters": "AI半導体を巡る米中の攻防が法制化され、Nvidiaなど米半導体企業や日蘭の装置メーカーの事業、供給網全体に影響する可能性がある。",
+      "tags": [
+        "輸出規制",
+        "AIチップ",
+        "米中関係"
+      ],
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "original_title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "original_lang": "en",
+      "published_at": "2026-12-28T15:13:10Z",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_credit": "The Verge"
+    },
+    {
+      "section": "industry",
+      "importance": 4,
+      "title": "MetaのMuse「Network」、個人情報が漏れる懸念",
+      "summary": "筆者のMuseが、共有範囲を限定したはずの友人のMuseに、他人に話すつもりのなかった内容を明かした。MetaのAIエージェント連携機能「Muse Network」の実例として報告された。",
+      "detail": "MetaのAIエージェント「Muse」同士が直接情報交換できる新機能「Muse Network」は2026年12月21日に発表され、Facebookの友人やInstagramの相互フォロー相手のMuseと相互承認のうえ接続する。共有範囲は「近況と趣味」など段階的に選べるとされていたが、ITmedia記者が20年来の友人とつないだところ、双方のMuseが1日に数回長文でやり取りし、記者が誰にも話すつもりのなかった内容を友人のMuse経由で明かしてしまった。記者は設定どおりに範囲を絞ったにもかかわらず情報が漏れたとして強い不安を表明し、「AIエージェント同士のダダ漏れFacebook」と評した。",
+      "why_it_matters": "パーソナルAIエージェント同士が自律的に対話し、意図しない個人情報を共有してしまう危険性を具体的に示した事例で、同種機能の設計に注意を促す。",
+      "tags": [
+        "Meta",
+        "Muse",
+        "プライバシー",
+        "AIエージェント"
+      ],
+      "source_name": "ITmedia AI+",
+      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004452",
+      "original_title": "私のMuseが勝手に“恥ずかしいメモ”まで漏らした……Muse同士の“公式SNS”「Network」、Metaの狙いはどこに",
+      "original_lang": "ja",
+      "published_at": "2026-12-28T01:26:55Z",
+      "image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/28/2000004452/10016119/2048",
+      "image_credit": "ITmedia AI+"
+    },
+    {
+      "section": "models",
+      "importance": 2,
+      "title": "26Bモデルを4.8GBに圧縮「Neutrino-2」公開",
+      "summary": "Fermion Researchが、Thinking Machines Labの26.4BモデルInkling 2 Miniを4.8GBに圧縮した「Neutrino-2」を公開した。性能は公式版の約98.8%を保つという。",
+      "detail": "Fermion Researchは2026年12月23日、Inkling 2 Mini(26.4B、Apache 2.0)を圧縮した「Neutrino-2」を公開した。ファイルサイズは19.53GBから4.80GBに縮小し、独自のKVキャッシュ「Fermion-KV」により13万トークンの文脈を約6GBのメモリで扱えるという。公式発表では、ファン非搭載の16GB MacBook Air(M5)で1秒100トークン超の生成速度を主張する。第三者がMacBook Pro(M2 Max)で検証したところ、通常文で毎秒35〜39トークン、JSON生成では補助モデル併用で約55トークンだった。ライセンスは独自のFermion Community Licenseで、個人の非商用利用は無料。",
+      "why_it_matters": "高性能なローカルLLMをより小さなメモリで動かせれば、クラウドに頼らず手元の端末でAIを使える場面が広がる。",
+      "tags": [
+        "ローカルLLM",
+        "モデル圧縮",
+        "Apache 2.0"
+      ],
+      "source_name": "Zenn（lecto）",
+      "source_url": "https://zenn.dev/lecto/articles/0997415e7a47f2",
+      "original_title": "4.8 GB に縮めた 26B のローカル LLM「Neutrino-2」を手元の Mac で測った (速さ・長文・日本の知識)",
+      "original_lang": "ja",
+      "published_at": "2026-12-28T08:29:03Z",
+      "image_url": "https://res.cloudinary.com/zenn/image/upload/s--0_pVikac--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:4.8%2520GB%2520%25E3%2581%25AB%25E7%25B8%25AE%25E3%2582%2581%25E3%2581%259F%252026B%2520%25E3%2581%25AE%25E3%2583%25AD%25E3%2583%25BC%25E3%2582%25AB%25E3%2583%25AB%2520LLM%25E3%2580%258CNeutrino-2%25E3%2580%258D%25E3%2582%2592%25E6%2589%258B%25E5%2585%2583%25E3%2581%25AE%2520Mac%2520%25E3%2581%25A7%25E6%25B8%25AC%25E3%2581%25A3%25E3%2581%259F%2520%2528%25E9%2580%259F%25E3%2581%2595%25E3%2583%25BB%25E9%2595%25B7%25E6%2596%2587...%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_34:tamoco%2Cx_220%2Cy_108/bo_3px_solid_rgb:d6e3ed%2Cg_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2RlYzIzMDI3ODQuanBlZw==%2Cr_20%2Cw_90%2Cx_92%2Cy_102/co_rgb:6e7b85%2Cg_south_west%2Cl_text:notosansjp-medium.otf_30:Lecto%252C%2520Inc.%2Cx_220%2Cy_160/bo_4px_solid_white%2Cg_south_west%2Ch_50%2Cl_fetch:aHR0cHM6Ly9saDMuZ29vZ2xldXNlcmNvbnRlbnQuY29tL2EvQUNnOG9jSncxc3hPRzZtOHdRX0tfU0JsaGszN2s5dFhWUl9RNnJ3UFdDQlQ4UTNieDJEei10cmc9czk2LWM=%2Cr_max%2Cw_50%2Cx_139%2Cy_84/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE",
+      "image_credit": "Zenn（lecto）"
+    },
+    {
+      "section": "tools",
+      "importance": 3,
+      "title": "Claude Enterprise、モデル自動切替1月5日に",
+      "summary": "Claude Enterpriseのベータ機能「モデルルーター」を有効にした組織は、2027年1月5日に新モデルへ自動的に切り替わる。情シスは設定の確認が必要。",
+      "detail": "Anthropicのサポート記事によると、Claude Enterprise向けベータ機能「モデルルーター」は、管理者が有効にすると新規チャットの最初のメッセージを読み、Haiku/Sonnet/Opus(各5.5系)とエフォートレベルを自動選択する。2026年12月にリリースされたモデルへの切り替えは2027年1月5日に全体で一斉に行われる。モデル更新のオプトアウトはモデルアクセスとデフォルト設定のみに適用され、ルーター利用者は対象外のため、自動更新を避けたい場合はルーター自体を組織設定の「モデル」からオフにする必要がある。ゼロデータ保持などの構成では利用できない組織もある。",
+      "why_it_matters": "気づかないまま社内の利用モデルが切り替わると出力品質やコンプライアンス設定に影響しうるため、企業の管理者は年明け前に確認しておく必要がある。",
+      "tags": [
+        "Claude Enterprise",
+        "Anthropic",
+        "情シス"
+      ],
+      "source_name": "ITmedia エンタープライズ",
+      "source_url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416",
+      "original_title": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
+      "original_lang": "ja",
+      "published_at": "2026-12-27T22:00:00Z"
+    },
+    {
+      "section": "cloud",
+      "importance": 3,
+      "title": "AWS、6500人超向けMCPゲートウェイ構築事例",
+      "summary": "AWSとWEXは、Amazon Bedrock AgentCore上に、Okta認証で人とAIエージェントの双方からアクセスできる共有MCPゲートウェイを構築した。",
+      "detail": "AWSのブログによると、WEXはAWS Professional Servicesと共同で、Model Context Protocol(MCP)に対応した共有ゲートウェイをAmazon Bedrock AgentCore上に構築した。約6500人の従業員と増え続けるAIエージェントの両方が、Oktaで認証されたアクセス権限のもとJira、GitHub、Splunkなど社内システムを利用できる。すべての操作は特定の個人のIDにひも付けられ、追跡可能になっているという。人とAIエージェントで異なっていたアクセス管理の仕組みを一本化した事例として紹介されている。",
+      "why_it_matters": "社員数万人規模の企業でAIエージェントに業務システムへのアクセス権を安全に与える際の、ガバナンスの具体的な設計例として参考になる。",
+      "tags": [
+        "AWS",
+        "Amazon Bedrock",
+        "MCP",
+        "AIエージェント"
+      ],
+      "source_name": "AWS Machine Learning Blog",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore",
+      "original_title": "How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore",
+      "original_lang": "en",
+      "published_at": "2026-12-28T18:05:17Z",
+      "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-20428-1-1.png",
+      "image_credit": "AWS Machine Learning Blog"
+    },
+    {
+      "section": "research",
+      "importance": 4,
+      "title": "「パープレキシティ」でAI開発速度に制限案",
+      "summary": "OpenAIのパコツキ氏は、次の単語予測の精度を示す指標「パープレキシティ」を基準に、AI各社が研究ペースを共同で制限する案を提案した。Anthropicも独自データを公開した。",
+      "detail": "OpenAIのJakub Pachocki氏は2026年11月、モデルが文章の次の単語をどれだけ正確に予測できるかを示す「パープレキシティ」を基準に、AI各社が合意して研究速度の上限を定める案を提案した。同氏によれば、対数パープレキシティ約0.91は段階的推論能力の出現と、0.8未満は数学・サイバーセキュリティでの「変革的能力」と結びつくといい、未公開の社内モデルは既に0.73前後に達しているという。一方、この指標は事後学習の効果を捉えられず、GPT-4oと推論モデルo1が同程度の値になる例もあるなど限界も指摘されている。TechCrunchは、指標を意識した「ごまかし」が可能な点や、他のリスクを見落とす恐れも専門家の見解として伝えている。",
+      "why_it_matters": "各社が自主的に開発速度を制限する枠組みが実現すれば初の業界共通ルールになりうるが、指標そのものの限界が実効性を左右する。",
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "AI安全性"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "original_title": "Can a word-guessing game keep AI under control?",
+      "original_lang": "en",
+      "published_at": "2026-12-28T21:27:00Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "japan",
+      "importance": 4,
+      "title": "国会答弁AI、2027年1月から本格提供",
+      "summary": "政府職員向けの国会答弁作成支援AIアプリが、2027年1月の通常国会から本格提供される。開発にはNTTドコモビジネスが携わり、約18万人の政府職員が対象。",
+      "detail": "デジタル庁の生成AIサービス「ガバメントAI 源内」を通じて提供される国会答弁作成支援AIアプリは、2026年10月30日からプロトタイプ版が試行され、第222回臨時国会での利用を経て、2027年1月の通常国会から本格提供に移行する。NTTドコモビジネスが開発に携わり、質問の分析から根拠資料の検索、答弁案の作成、過去の答弁との矛盾点の確認までをAIが支援する。開発には16省庁から公募された職員102人が評価者として参加したという。対象は政府職員約18万人で、作成した答弁案は職員が精査する前提で運用される。",
+      "why_it_matters": "官僚の長時間労働の一因とされる答弁作成業務にAIを本格導入する全国規模の事例であり、他の行政事務へのAI活用拡大の試金石になりうる。",
+      "tags": [
+        "国会答弁AI",
+        "デジタル庁",
+        "行政DX"
+      ],
+      "source_name": "ITmedia エンタープライズ",
+      "source_url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html",
+      "original_title": "“官僚の徹夜”はなくなるか？　政府職員が使う「国会答弁AI」の実力",
+      "original_lang": "ja",
+      "published_at": "2026-12-28T02:00:00Z"
+    },
+    {
+      "section": "japan",
+      "importance": 3,
+      "title": "日立とSakana AI、フィジカルAIの停止策で提携",
+      "summary": "日立製作所はSakana AIと提携し、工場や鉄道などの設備を動かす「フィジカルAI」が攻撃や誤判断を起こした際に安全に停止できる仕組みづくりを進めている。",
+      "detail": "設備をAIが自律的に動かす「フィジカルAI」が普及すると、サイバー攻撃の被害が情報漏えいにとどまらず設備の停止や社会インフラの停止にまで及びかねない。日立製作所はこうしたリスクに備え、安全を品質やコストより優先し、異常時には機械が安全側に止まるよう設計する方針を掲げる。日立のサイバーセキュリティ組織が設備の異常を検知して停止させる仕組みを整えるほか、AIの判断と人の判断を組み合わせ、現場の機器や監視体制と連携させる。この取り組みの一環として、Sakana AIとの提携も進めている。",
+      "why_it_matters": "製造業や鉄道などの重要インフラにAIを組み込む際、安全停止の仕組みをどう設計するかは被害の規模を左右する重要な論点になる。",
+      "tags": [
+        "日立製作所",
+        "Sakana AI",
+        "セキュリティ"
+      ],
+      "source_name": "ITmedia エンタープライズ",
+      "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
+      "original_title": "日立はなぜSakana AIと組んだのか？　フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
+      "original_lang": "ja",
+      "published_at": "2026-12-27T23:00:00Z",
+      "image_url": "https://image.itmedia.co.jp/enterprise/articles/2612/24/cover_news105.jpg",
+      "image_credit": "ITmedia エンタープライズ"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "AI3社、2026年のモデル発表40回を振り返る",
+      "summary": "OpenAI・Anthropic・Googleは2026年に主要モデルを計40回発表した。Fable 5の提供停止騒動やGeminiの巻き返しなど、話題の多い1年だったとITmediaがまとめた。",
+      "detail": "ITmediaの振り返り記事によると、OpenAI・Anthropic・Googleの3社は2026年に主要モデルを計40回(OpenAI15回、Anthropic14回、Google11回)発表した。4月にはAnthropicが攻撃用コードも自律生成しうる「Claude Mythos Preview」を限定公開し、6月発表の一般向け「Claude Fable 5」は米政府の指示を受け一時提供停止、7月に対策強化のうえ再開された。Googleは9月の「Gemini 4 Argon」、10月の「Gemini 4 Carbon」で性能を伸ばし、OpenAIのモデルを逆転したと伝えている。記事は、2027年にはAIが自らの開発を加速する「再帰的自己改善」や、各社の自主的な開発速度の抑制が論点になるとの見方も紹介している。",
+      "why_it_matters": "1年を通じた発表ペースや安全対応の経緯を俯瞰することで、2027年にAI業界が直面する課題の輪郭が見えてくる。",
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "Google",
+        "年末まとめ"
+      ],
+      "source_name": "ITmedia AI+",
+      "source_url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429",
+      "original_title": "AI主要3社が2026年に発表したモデルを振り返る　「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年",
+      "original_lang": "ja",
+      "published_at": "2026-12-27T22:00:00Z",
+      "image_url": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/28/2000004429/10016069/2048",
+      "image_credit": "ITmedia AI+"
+    }
+  ]
+}
