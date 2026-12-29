@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T06:45:00+09:00",
+  "headline": "Claudeの端末情報収集問題が発覚",
+  "lead": "Anthropicが「Claude」デスクトップアプリに未公表の端末情報収集モジュールを組み込んでいたことが発覚し、削除に追い込まれた。AI半導体の争奪戦やAIエージェント活用の実態など、AIの信頼性と社会実装を巡る動きが相次いだ一日だった。",
+  "articles": [
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "Claude端末情報収集問題、Anthropicが削除",
+      "summary": "Claude Desktopに未告知の端末情報収集モジュールがあり、Anthropicは発覚後にコードを削除した。対象はFree〜Ultraの10%未満のアカウント。",
+      "detail": "中国の開発者WildVariable氏が12月27日、Windows版Claude Desktop(20.3155.1)を解析し、「Umber Finch」という未公表モジュールを発見した。153回のシステム照会を行い、端末識別子やハードウェア構成など136項目の情報を含むレポートを生成していた。Anthropicはサポートページで、12月15〜27日に不正アカウント対策のテストとして実施したと説明し、チャットや入力内容は読んでいないと述べた。一方でテストに必要な範囲を超えたコードだったと認め、関連コードを削除した20.3155.2を配信、収集データも削除するとしている。",
+      "why_it_matters": "AI企業が収集するデータの透明性と信頼性が改めて問われる事例で、他社のデスクトップアプリにも同様の検証が広がる可能性がある。",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "プライバシー"
+      ],
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "original_title": "Anthropic removes Claude feature that silently scanned your devices",
+      "original_lang": "en",
+      "published_at": "2026-12-29T11:11:29Z",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_credit": "The Verge"
+    },
+    {
+      "section": "japan",
+      "importance": 4,
+      "title": "新興ai&、Tenstorrent製チップ世界最多保有か",
+      "summary": "2024年創業の国内企業ai&が、カナダTenstorrentのAI半導体を世界で最も多く保有しているとCEOが説明。主権AI基盤を国内企業に提供している。",
+      "detail": "横浜の「ai&」は2024年8月創業で、国内データセンターでAI推論基盤「ai& inference」を運営し、NECなどに提供している。デビッド・ベネットCEOは元Tenstorrent幹部で、同社製チップを世界で最も多く持っているとみられると語った。創業からインフラ投資資金として3000億円超を確保しており、NVIDIA一辺倒ではない調達戦略と経営陣のTenstorrentとの人脈が、チップ逼迫下での確保につながったとされる。国内完結の「ソブリンAI」を掲げる点が特徴。",
+      "why_it_matters": "AI半導体の需給が逼迫する中、国内発スタートアップが独自ルートで大量確保できた点は、日本のAIインフラ戦略の選択肢を示す事例として注目される。",
+      "tags": [
+        "半導体",
+        "Tenstorrent",
+        "国内企業"
+      ],
+      "source_name": "ITmedia ビジネスオンライン",
+      "source_url": "https://www.itmedia.co.jp/business/articles/2612/29/news014.html",
+      "original_title": "「Tenstorrent製チップを世界で最も多く保有」　なぜ、創業2年半の日本企業が「AI半導体を大量に確保」できたのか",
+      "original_lang": "ja",
+      "published_at": "2026-12-28T23:00:00Z",
+      "image_url": "https://image.itmedia.co.jp/business/articles/2612/29/cover_news014.jpg",
+      "image_credit": "ITmedia ビジネスオンライン"
+    },
+    {
+      "section": "cloud",
+      "importance": 3,
+      "title": "AWS、OpenAIエージェント実行基盤をプレビュー公開",
+      "summary": "AWSはOpenAIのCodexエージェントループをBedrock上で動かす「Managed Agents for OpenAI」をプレビュー公開した。推論とセッション管理をAWS側が担う。",
+      "detail": "Amazon Bedrock Managed Agents for OpenAI(BMA)は、OpenAIモデルによる長時間稼働のステートフルなエージェントを、エージェントループやセッション保存を自前実装せずに構築できるサービス。ツール実行は利用者側の環境で行い、認証はAPIキーでなくIAMとSigV4署名を使う。コンテキスト圧縮やサブエージェントへのタスク分割、MCPツール連携も備える。プレビュー利用自体に追加料金はなく、課金はOpenAIモデルの推論とAWSリソースの通常料金のみ。対応リージョンは一部に限られる。",
+      "why_it_matters": "自前でエージェントの実行基盤を構築する負担を減らせるため、企業がOpenAIモデルを使った業務エージェントを本番導入しやすくなる可能性がある。",
+      "tags": [
+        "AWS",
+        "Bedrock",
+        "OpenAI",
+        "エージェント"
+      ],
+      "source_name": "AWS Machine Learning Blog",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "original_title": "Introducing Amazon Bedrock Managed Agents for OpenAI (preview)",
+      "original_lang": "en",
+      "published_at": "2026-12-28T17:08:11Z",
+      "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/23/ML-22647-1.png",
+      "image_credit": "AWS Machine Learning Blog"
+    },
+    {
+      "section": "models",
+      "importance": 2,
+      "title": "4GB以下最速級の小型モデル「Marlin」公開",
+      "summary": "Qwen3.5ベースの小型モデル「Marlin-4B」がGitHubで公開された。4ビット量子化で2.6GBながら、同クラス最速とされる速度を主張している。",
+      "detail": "Marlin-4Bは公開者の自己測定で、Apple M4 Max上で毎秒114.9トークンを記録し、6種のベンチマーク平均は66.0%としている。アーキテクチャへの追加パラメータなしに、中間の隠れ状態を専用のKVメモリへ書き込む仕組みを採る。同じ手法を使う9Bモデルや、NVIDIAのモデルを土台にした派生版も同時に公開された。ライセンスは主にApache-2.0。ベンチマーク数値は開発者自身の計測で、第三者による再現検証はまだ確認できない。",
+      "why_it_matters": "小型・省メモリでも性能を維持する手法が広がれば、ローカル環境でのAI活用のハードルがさらに下がる可能性がある。",
+      "tags": [
+        "オープンモデル",
+        "小型LLM",
+        "Qwen"
+      ],
+      "source_name": "GitHub (simeronAI)",
+      "source_url": "https://github.com/simeronAI/marlin",
+      "original_title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "original_lang": "en",
+      "published_at": "2026-12-29T15:45:09Z"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "Nvidia、AIスタートアップ投資が2026年に139件",
+      "summary": "Nvidiaの2026年のAIスタートアップ関連投資案件はPitchBook調べで139件に達し、前年の67件から倍増した。OpenAIやAnthropicなど主要企業に出資している。",
+      "detail": "NvidiaはOpenAIに最大1000億ドル規模の投資を段階的に行うと表明したほか、Anthropicにも最大100億ドルを出資すると発表している。xAIの資金調達ラウンドにも複数回参加し、Hugging Faceの買収(約129億ドル)やCoreWeave株の追加取得なども進めた。Nvidiaは出資の狙いを、AIエコシステムを広げる「ゲームチェンジャー」企業の支援と説明している。一方で記事は、同社の投資ペースが今後は慎重になる可能性があるとの見方も伝えている。",
+      "why_it_matters": "半導体最大手が川下のAI企業に広く出資することで、Nvidia自身の需要創出と業界全体の資金循環が一体化している構図が改めて浮き彫りになった。",
+      "tags": [
+        "Nvidia",
+        "投資",
+        "半導体"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments",
+      "original_title": "Nvidia's biggest startup bets since 2023, from AI labs to robots",
+      "original_lang": "en",
+      "published_at": "2026-12-29T16:05:00Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "PlayStation、個人情報をAI学習に利用と通知",
+      "summary": "ソニーはPlayStationの改定プライバシーポリシーに基づき、数カ月前から利用者の個人情報をAI学習に使っていたとみられる。利用者への通知は先週届いたばかりだった。",
+      "detail": "変更は2026年9月29日に発効していたが、ソニーが利用者へメール通知したのは12月26日だった。通知文では氏名やメールアドレス、生年月日、課金情報などを「AIを活用した技術の開発・改善」に使う場合があるとしている。過去のポリシーのアーカイブと比較すると、AI学習に関する条項は9月の時点で静かに追加されていたという。ソニーは個人情報をAI学習対象から除外するオプトアウト手段を明示しておらず、報道時点で問い合わせへの回答も得られていない。",
+      "why_it_matters": "ゲーム機のアカウント情報という生活に密着したデータがAI学習に使われる可能性があり、各社のプライバシーポリシー変更の通知の遅れが今後も問題視されそうだ。",
+      "tags": [
+        "PlayStation",
+        "ソニー",
+        "プライバシー"
+      ],
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+      "original_title": "PlayStation has been training AI on your personal data for months",
+      "original_lang": "en",
+      "published_at": "2026-12-29T13:57:14Z",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_credit": "The Verge"
+    },
+    {
+      "section": "industry",
+      "importance": 2,
+      "title": "ソフト脆弱性の報告件数、2026年に急増",
+      "summary": "Epoch AIの集計で2026年12月の脆弱性報告は約1万9000件と前年同月の約3.5倍に増えた。米NVDの年間公開件数も既に2025年通年の2倍超に達している。",
+      "detail": "記事はテック業界の人員削減統計やMIT・Microsoftの研究にも触れ、AI導入企業ほど新卒・若手エンジニアの採用を減らす一方、経験豊富な人材の採用は維持されている傾向を紹介した。脆弱性報告の急増の原因がAI生成コードそのものにあるかは記事内では特定されていないが、攻撃側・防御側双方がAIを使って脆弱性の発見を加速させている状況が背景にあるとみられる。米労働統計局は情報セキュリティ分析職の雇用が今後10年で21%増えると予測しており、全職種平均の3%を大きく上回る。",
+      "why_it_matters": "脆弱性の発見ペースが人による修正のペースを上回れば、セキュリティ対応が後手に回る「パニック的パッチ適用」が常態化しかねない。",
+      "tags": [
+        "セキュリティ",
+        "脆弱性",
+        "雇用"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch",
+      "original_title": "AI's gift to workers in 2027 could be more security holes to patch",
+      "original_lang": "en",
+      "published_at": "2026-12-28T22:30:28Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2023/07/yellow-padlock-cyber-rating-getty.jpg?resize=1200,801",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "japan",
+      "importance": 3,
+      "title": "AIエージェント活用、課題は「使う人が偏る」",
+      "summary": "LightResearchの1300社調査で、AIエージェント導入済み企業の27%が「利用者が一部に偏り全社に広がらない」ことを課題に挙げた。使い方が分からない企業より多かった。",
+      "detail": "調査は2026年7〜8月に実施され、導入済みの318社では「利用者が一部に偏る」が27.0%で最多、「どこで使えばよいか分からない」は18.6%にとどまった。導入予定の121社でも「偏り」が34.7%で最多だった。導入済み企業では、ベンダー選定を情報システム部門が主導した割合が45.6%と現場部門の25.8%を上回ったが、導入予定企業ではこの関係が逆転していた。年商規模別の導入率は、5億円未満が5.5%、300〜500億円規模が31.0%と大きな差があった。",
+      "why_it_matters": "中堅・中小企業でのAIエージェント普及は、使い方の周知より利用者の裾野拡大が鍵になることを示しており、導入支援の重点の置き方に示唆を与える。",
+      "tags": [
+        "AIエージェント",
+        "中小企業",
+        "調査"
+      ],
+      "source_name": "ITmedia エンタープライズ",
+      "source_url": "https://www.itmedia.co.jp/enterprise/articles/2612/29/news008.html",
+      "original_title": "中堅・中小のAIエージェント活用、課題は「どう使うか」よりも「利用者が限られること」　1300社調査で判明",
+      "original_lang": "ja",
+      "published_at": "2026-12-28T23:00:00Z",
+      "image_url": "https://image.itmedia.co.jp/enterprise/articles/2612/29/cover_news008.jpg",
+      "image_credit": "ITmedia エンタープライズ"
+    }
+  ]
+}
