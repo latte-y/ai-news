@@ -79,7 +79,9 @@
       "source_url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
       "original_title": "Kimi K3.2 Flash Quickstart",
       "original_lang": "en",
-      "published_at": "2026-12-28T00:00:00Z"
+      "published_at": "2026-12-28T00:00:00Z",
+      "image_url": "https://platform.kimi.ai/og.png?v=1",
+      "image_credit": "Moonshot AI"
     },
     {
       "section": "industry",
@@ -137,7 +139,9 @@
       "source_url": "https://github.com/openai/math",
       "original_title": "openai/math (GitHub repository)",
       "original_lang": "en",
-      "published_at": "2026-12-12T00:00:00Z"
+      "published_at": "2026-12-12T00:00:00Z",
+      "image_url": "https://opengraph.githubassets.com/d5f3a443bc2390f4ad57d7a0cf51db4a0bff9aecdc60c4034fdb6ff98d32f37c/openai/math",
+      "image_credit": "OpenAI"
     },
     {
       "section": "japan",
