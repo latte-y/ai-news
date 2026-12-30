@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T06:40:09+09:00",
+  "headline": "Gemini流出、AI業界に走る緊張",
+  "lead": "Googleの主力モデル「Gemini 4」のコードが流出し、SECへの報告に発展した。MetaのAI責任者の本音発言やSpaceXによるAnthropicモデルの無断利用も明るみに出て、AI企業間の緊張が目立つ一日となった。一方で2027年に向けては、利用コストの低下とインフラコストの上昇が同時に進むとの予測も出ている。",
+  "articles": [
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "Gemini 4のコード流出、Googleが攻撃公表",
+      "summary": "Googleは12月24〜25日の不正侵入でGemini 4の2モデルのコードが流出したと発表した。従業員認証情報を悪用されテスト環境に侵入されたといい、SECにも報告した。",
+      "why_it_matters": "最先端モデルのコードが盗まれた事例で、AI企業の内部管理体制の脆弱性が改めて浮き彫りになった。",
+      "detail": "Googleは2026年12月29日、主力AIモデル「Gemini 4 Hydrogen」と「Gemini 4 Carbon」のコードが外部に流出したと発表した。攻撃者は12月24〜25日、従業員の認証情報に関わる脆弱性を突いて、Geminiを稼働させる独立したクラウドテスト環境に侵入し、両モデルのコードを持ち出したという。親会社Alphabetは同日、米証券取引委員会（SEC）に重大なサイバーセキュリティインシデントとして報告した。Googleは侵入経路を遮断し法執行機関と協力して調査を進めており、モデルの改ざんや顧客データ・学習データへの不正アクセスの痕跡はなく、一般ユーザーへの直接的な影響は確認されていないとしている。モデルの重み（パラメータ）そのものが流出に含まれるかは明らかにされていない。",
+      "tags": [
+        "Google",
+        "Gemini",
+        "セキュリティ"
+      ],
+      "source_name": "ITmedia",
+      "source_url": "https://www.itmedia.co.jp/news/article/2612/30/2000004477",
+      "original_title": "Googleにサイバー攻撃　主力AIモデル「Gemini 4」2種のコードが流出",
+      "original_lang": "ja",
+      "published_at": "2026-12-29T22:29:31Z",
+      "image_url": "https://www.itmedia.co.jp/news/article/ogp/2612/30/2000004477/10016216/2048",
+      "image_credit": "ITmedia"
+    },
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "SpaceXがAnthropic AIを無断流用、Grok訓練",
+      "summary": "SpaceXの技術者らが1年以上、契約で禁じる「蒸留」によりAnthropicのモデルの出力でGrokを訓練していたと米紙が報じた。Anthropicの抗議で停止し、監査権も得たという。",
+      "why_it_matters": "競合AI企業の技術を無断で学習に使う行為は利用規約違反の疑いが強く、AI業界内の信頼関係や契約順守の在り方に一石を投じる。",
+      "detail": "ニューヨーク・タイムズは2026年12月30日、Elon Musk氏が率いるSpaceXの技術者が1年以上にわたり、Anthropicのモデルの出力を使って自社のAIモデル「Grok」を訓練する「蒸留」を行っていたと報じた。蒸留はAnthropicを含む多くのAI企業が利用規約で禁じる手法とされる。Anthropicの経営幹部からの抗議を受け、SpaceXはGrokの訓練に関わっていた数百人規模のプロジェクトを停止し、関係者のアクセスを恒久的に遮断したほか、Anthropicはモデルの利用状況を監査する権利を得たという。余波でTesla側の技術者も一時的にAnthropicのClaudeへのアクセスを失った。Musk氏はX上でこれを「汚染されたデータ」を巡る対立と説明している。",
+      "tags": [
+        "Anthropic",
+        "SpaceX",
+        "Grok",
+        "xAI"
+      ],
+      "source_name": "The New York Times",
+      "source_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "original_title": "SpaceX used Anthropic AI to train Grok",
+      "original_lang": "en",
+      "published_at": "2026-12-30T18:09:34Z"
+    },
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "MetaのAI責任者「人間は愚か」発言で謝罪",
+      "summary": "Meta AI責任者アレクサンダー・ワン氏が非公開の場で人間を「愚か」と呼び、AI主導の社会を語っていたと米紙が報道。本人はX上で謝罪した。",
+      "why_it_matters": "AI大手幹部の本音と公式メッセージの乖離が露呈し、技術楽観論の信頼性に疑問を投げかけている。",
+      "detail": "ニューヨーク・タイムズは2026年12月29日、Meta最高AI責任者アレクサンダー・ワン氏（29）が今夏、投資会社Greenoaks主催の非公開イベントでスタートアップ創業者らに語った内容を報じた。同紙が入手した録音によると、ワン氏はAIが人間よりビジネスを作る能力で優れるようになると述べ、「我々は愚かだ」などと発言し、AIが生む富は政府が再分配し世界は北欧のようになるかもしれないと語ったという。これはMark Zuckerberg CEOが公の場で繰り返す「AIは労働者を代替せず力を与える」という説明とは対照的だ。ワン氏はX上で「完全に愚かで間違っていた、自分の責任だ」と謝罪しつつ、報道の引用は文脈から切り取られたものだとも主張した。イベントを主催したGreenoaks側は、創業者らに批判的に考えさせる狙いだったと説明している。",
+      "tags": [
+        "Meta",
+        "AI倫理",
+        "経営者発言"
+      ],
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+      "original_title": "Meta's AI chief called humans 'stupid' and predicted a post-AI society where humans don't work",
+      "original_lang": "en",
+      "published_at": "2026-12-29T22:44:41Z",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_credit": "The Verge"
+    },
+    {
+      "section": "models",
+      "importance": 3,
+      "title": "Kimi K3.2 Flash API、正式提供開始",
+      "summary": "Moonshot AIは低価格・高速版モデル「Kimi K3.2 Flash」のAPIを12月28日に正式公開した。100万トークン入力0.3ドルとPro比で大幅に安い。",
+      "why_it_matters": "高性能モデルの低価格版が相次ぎ公開され、API利用コストの低下トレンドを裏付けている。",
+      "detail": "Moonshot AIは2026年12月22日にKimi K3.2 Flashを発表し、web・モバイル・Kimi Work・Kimi Codeでの提供を先行して始めた。当初は公開待ちとされていたAPIアクセスは12月28日に開放され、モデルID「kimi-k3.2-flash」としてOpenAI互換のチャットAPIから利用できるようになった。価格は入力100万トークンあたり0.30ドル、キャッシュ入力0.006ドル、出力1.20ドルで、上位モデルのKimi K3.1 Pro（入力2ドル・出力10ドル）より大幅に安い。コンテキスト長は約104万トークンで、テキストに加え画像・動画入力にも対応する。推論の強度を5段階で切り替えられるが、複雑なタスクではProに劣るとされる。",
+      "tags": [
+        "Kimi",
+        "Moonshot AI",
+        "LLM API"
+      ],
+      "source_name": "Moonshot AI",
+      "source_url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+      "original_title": "Kimi K3.2 Flash Quickstart",
+      "original_lang": "en",
+      "published_at": "2026-12-28T00:00:00Z"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "27年、AI利用は安く・構築は高くなる予測",
+      "summary": "投資家や創業者らは2027年、AIのトークン単価は下がる一方、GPUレンタル代やデータセンター建設費は上昇し、ネオクラウドの淘汰が進むと予測している。",
+      "why_it_matters": "利用コストの低下と供給網コストの上昇が同時進行すれば、クラウド業界の収益構造と企業のAI投資判断に影響する。",
+      "detail": "TechCrunchは2026年12月29日、複数の投資家・創業者の見解をもとに2027年のAI市場予測をまとめた。Rampのデータによるとトークン消費は夏以降89%増えた一方、支出はほぼ横ばいで、効率化による低価格化が進んでいるという。Flume FabricのCEOはオープンウェイトモデルへの移行でクローズドモデルへの支出が頭打ちになるとみる一方、Theory VenturesのTomasz Tunguz氏はフロンティア学習需要の増加でGPUレンタル価格が2027年に倍増し、米国の新規データセンター許可件数はゼロになると予測する。Premji InvestのVedant Agrawal氏は、債務や利益率の圧迫でネオクラウド業界の淘汰が2027年に起きるとみている。これらはいずれも業界関係者の見通しであり、確定した事実ではない。",
+      "tags": [
+        "AI市場",
+        "クラウド",
+        "投資予測"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027",
+      "original_title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "original_lang": "en",
+      "published_at": "2026-12-29T15:45:00Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-1366897838.jpg?resize=1200,800",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "cloud",
+      "importance": 3,
+      "title": "Nvidia出資のネオクラウド、資金繰りに陰り",
+      "summary": "NvidiaがCoreWeaveなど「ネオクラウド」各社に出資・融資を重ねてきた構図に、2027年は債務負担や採算面での淘汰が迫っていると指摘されている。",
+      "why_it_matters": "GPU需要を支えてきた資金循環が崩れれば、AIインフラ投資ブーム全体の持続可能性に疑問符がつく。",
+      "detail": "The Vergeは2026年12月30日、Nvidiaが出資してきたCoreWeave・Crusoe・Lambda・Nebius・Nscaleなど「ネオクラウド」各社が2027年に厳しい選別局面を迎えるとの見方を伝えた。CoreWeaveはNvidiaから2億ドル規模の出資を受けたほか、自社保有のNvidia製GPUを担保にした85億ドル規模の融資枠を組むなど、出資と負債を組み合わせて事業を急拡大してきた。一方、Nvidia出資先のNscaleは、Anthropicとの450億ドル規模の契約を背景にした米ウェストバージニア州のデータセンター計画を資金調達のめどが立たず一時凍結したと報じられている。Premji Investの関係者は、2026年の米利上げを背景に2027年はネオクラウド業界で淘汰が進み、自己資金力の乏しい事業者は売却や撤退を迫られると予測している。",
+      "tags": [
+        "Nvidia",
+        "データセンター",
+        "GPU"
+      ],
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "original_title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "original_lang": "en",
+      "published_at": "2026-12-30T13:00:00Z",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_credit": "The Verge"
+    },
+    {
+      "section": "research",
+      "importance": 3,
+      "title": "OpenAIが「ABC予想」証明主張、Leanで検証",
+      "summary": "OpenAIは社内の未公開AIモデルが作成したとする数学の難問「ABC予想」などの証明原稿を公開した。MITの数学者が形式検証ツールLeanで部分検証し、不備は見つからなかったという。",
+      "why_it_matters": "未解決の数学難問にAIが迫った可能性がある一方、査読を経ていない段階であり、数学界の最終評価が注目される。",
+      "detail": "OpenAIは2026年12月12日（米国時間）、GitHubのリポジトリ「openai/math」に、社内の未公開AIモデルが作成したとする12件の原稿を追加した。この中にはABC予想のほか、シャヌエル予想や拡張リーマン予想の証明を主張する内容が含まれる。MITの数学者アンドリュー・サザーランド氏は12月12日、リポジトリ内のABC予想関連部分について、定理証明支援系Leanによる形式検証を独自に行い、古典的ABCと明示的ABCの2つの検証項目はすべて通過したと述べた。ただし同氏は、検証したのは機械的な証明書であり、論文の記述内容と一致するかどうかは判断していないとも付け加えている。OpenAI自身も、形式化されていない部分の記述には誤りが含まれ得ると注記しており、数学者による査読は2026年12月時点でまだ行われていない。",
+      "tags": [
+        "OpenAI",
+        "数学",
+        "AI for Math"
+      ],
+      "source_name": "OpenAI",
+      "source_url": "https://github.com/openai/math",
+      "original_title": "openai/math (GitHub repository)",
+      "original_lang": "en",
+      "published_at": "2026-12-12T00:00:00Z"
+    },
+    {
+      "section": "japan",
+      "importance": 3,
+      "title": "富士通、工場外にも広がる「フィジカルAI」構想",
+      "summary": "富士通はロボットが周囲の状況を理解して動く「空間を理解するフィジカルAI」を掲げ、工場・物流に限らずオフィスや店舗への展開を目指すと説明した。",
+      "why_it_matters": "人が混在する現場でロボットを安全に使うための基盤技術という位置づけで、国内製造業のロボット活用の方向性を示す。",
+      "detail": "富士通は2025年12月の年次イベント「Fujitsu Technology Update 2025」で、NVIDIAの技術を組み合わせた「フィジカルAI」構想を説明した。従来の工場・倉庫向けロボットは配置や動線があらかじめ決まった環境を前提に動くが、人が行き交うオフィスや店舗などでは周囲の状況が予測しにくい。富士通はロボット単体のセンサー情報だけでなく、空間全体で何が起きているかを捉える「空間全体を把握する基盤モデル」の開発が必要だとしている。同社は2025年4月にロボティクス関連の専門組織を設立しており、時田隆仁社長は、ロボットが人に応じて振る舞う技術をあらゆる産業に展開する重要性を強調したという。具体的な製品化時期や価格は示されていない。",
+      "tags": [
+        "富士通",
+        "フィジカルAI",
+        "ロボット"
+      ],
+      "source_name": "ITmedia",
+      "source_url": "https://www.itmedia.co.jp/business/articles/2612/30/news007.html",
+      "original_title": "ロボットが“空気”を読む!?　富士通が描く「空間を理解するフィジカルAI」の正体",
+      "original_lang": "ja",
+      "published_at": "2026-12-29T23:00:00Z",
+      "image_url": "https://image.itmedia.co.jp/business/articles/2612/30/cover_news007.jpg",
+      "image_credit": "ITmedia"
+    }
+  ]
+}
