@@ -1,0 +1,162 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T07:30:00+09:00",
+  "headline": "AI大手に相次ぐ情報流出・漏えい疑惑",
+  "lead": "AnthropicがClaude Opus 5.6・Sonnet 5.6を公開した一方で、Google・OpenAI・Anthropic各社のAI製品を巡ってコードやチャット情報の流出・漏えい疑惑が相次いで報じられた。数学研究ではAIがリーマン予想の証明に挑み、カリフォルニア州では消費者がAIチャットボットから人間対応へ切り替えられる権利を定めた新法が元日に施行された。",
+  "articles": [
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "Anthropic、Claude Opus/Sonnet 5.6を公開",
+      "summary": "Anthropicが新モデルClaude Opus 5.6とSonnet 5.6を発表。価格は据え置きでコーディング性能が向上した。",
+      "detail": "2026年12月21日、Anthropicは最新モデルのClaude Opus 5.6とClaude Sonnet 5.6を一般提供した。両モデルは前世代のOpus 5.5・Sonnet 5.5からコーディングや業務処理の性能を高めたとされ、Opus 5.6は大規模コードベースの監査や障害の根本原因調査など、長時間にわたる複雑な作業をこなせるという。API価格は前世代と変わらず、Opus 5.6は100万トークンあたり入力4ドル・出力20ドル、Sonnet 5.6は入力2ドル・出力10ドル。両モデルはClaudeアプリやClaude Code、AWS・Google Cloud・Microsoft Foundry経由でも利用できる。",
+      "why_it_matters": "主要AI企業の最新モデル刷新はコーディング支援や業務自動化の性能基準を押し上げ、競合他社の開発競争にも影響する。",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "モデル"
+      ],
+      "source_name": "Anthropic",
+      "source_url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
+      "original_title": "Claude Opus 5.6 and Claude Sonnet 5.6",
+      "original_lang": "en",
+      "published_at": "2026-12-21T18:00:00Z",
+      "image_url": "https://assets.claude.com/a39e96880e09f416deea71dc0fb832b6be3aab3a.jpg?w=2400&h=1260&fit=crop",
+      "image_credit": "Anthropic"
+    },
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "GoogleのGemini関連コード流出、FBI捜査へ",
+      "summary": "Googleのテスト環境からGemini系2モデルのコードが窃取され、FBIが捜査に協力していると報じられた。",
+      "detail": "Googleは、12月24〜25日にかけて攻撃者がテスト環境に侵入し、従業員の認証情報を悪用してGemini 4 HydrogenとGemini 4 Carbonの2モデルのコードを窃取したと確認した。Financial Timesの報道によれば、FBIがこの侵害事案を捜査しており、Googleは法執行機関と協力して攻撃者の特定を進めているという。Googleはモデルの改ざんや内部関係者の関与、顧客データ・学習データへの不正アクセスの証拠は見つかっていないとしている。流出した「モデルのコード」が具体的に何を指すかは明らかにされておらず、専門家の間でも被害の深刻度の見方は分かれている。",
+      "why_it_matters": "大手AI企業から先端モデルのコードが盗まれた公になっている初の事例とされ、AI企業のセキュリティ管理体制への信頼が問われている。",
+      "tags": [
+        "Google",
+        "Gemini",
+        "セキュリティ"
+      ],
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+      "original_title": "Google's Gemini AI code breach is being investigated by the FBI",
+      "original_lang": "en",
+      "published_at": "2026-12-31T12:00:00Z",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_credit": "The Verge"
+    },
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "Codex Desktop、分析オフでも差分を送信か",
+      "summary": "OpenAIのCodex Desktopが分析機能オフでも未コミットの差分データを送信していると報告された。",
+      "detail": "GitHubのopenai/codexリポジトリに提出されたIssueによると、報告者はCodex Desktopでanalytics設定とChatGPTの学習利用設定を両方オフにした状態でも、「codex_turn_diff_event」という分析リクエストがchatgpt.comのエンドポイントに送られ、HTTP 200の応答があったと主張している。送信内容にはタスク開始前からの変更ファイルや、作業の合間に手動作成した未追跡ファイルの内容が含まれ、報告者が仕込んだテスト用の偽の認証情報文字列もそのまま含まれていたという。報告者は、実際の認証情報漏えいやデータの保持・学習利用は確認していないと断っている。本稿時点でOpenAIからの公式な回答はissue上に確認できない。",
+      "why_it_matters": "開発者向けAIツールがプライバシー設定を無視して機密性の高いコード断片を送信している疑いがあり、事実なら企業利用における信頼性に影響しかねない。",
+      "tags": [
+        "OpenAI",
+        "Codex",
+        "プライバシー"
+      ],
+      "source_name": "GitHub (openai/codex Issue #71902)",
+      "source_url": "https://github.com/openai/codex/issues/71902",
+      "original_title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled, including credential-shaped content",
+      "original_lang": "en",
+      "published_at": "2026-12-31T15:01:25Z"
+    },
+    {
+      "section": "tools",
+      "importance": 4,
+      "title": "Claude Desktop、Siftへ情報送信の疑い",
+      "summary": "Claude Desktopがなりすましドメイン経由で不正検知サービスSiftにチャットタイトル等を送信していたとの検証結果が公開された。",
+      "detail": "GitHub上で公開された検証リポジトリによると、macOS版Claude Desktopのキャッシュには、不正検知サービスSift Scienceへのビーコン送信の痕跡が含まれていた。送信されたとされる情報は、チャットタイトル（平文）、アカウントのUUID、チャットURL、約75項目のハードウェア・ブラウザのフィンガープリント用パラメータで、チャット本文自体は含まれていなかったという。報告者は、Anthropicのドメイン「s-cdn.anthropic.com」が実際にはSift側のドメインへCNAME解決される構成になっており、正規ドメインを装う形でSiftのスクリプトが読み込まれていたと主張している。Anthropicは自社のサブプロセッサー一覧でSiftを「不正・乱用検知」目的の委託先として開示しているが、今回の送信内容についての公式説明は確認できていない。",
+      "why_it_matters": "チャットの件名という個人的な内容が利用者の気づきにくい形で第三者に渡っていた可能性があり、事実なら主要AIチャットサービスのプライバシー設計への懸念材料となる。",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "プライバシー"
+      ],
+      "source_name": "GitHub (claude-sift-beacon-evidence)",
+      "source_url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "original_title": "Raw Claude Desktop Cache Evidence: Sift Science (s-cdn.anthropic.com)",
+      "original_lang": "en",
+      "published_at": "2026-12-31T16:22:24Z"
+    },
+    {
+      "section": "research",
+      "importance": 4,
+      "title": "AIが導いた証明、リーマン予想で先陣争い",
+      "summary": "OpenAIとAnthropicの研究者がそれぞれAIを使いリーマン予想の証明を発表、数学的な功績を巡り論争に。",
+      "detail": "New York Timesの報道によれば、OpenAIは今秋、AIエージェントを数学・計算機科学の課題探索に投入し、「テンソル幾何学」と呼ばれる手法を編み出して数学最大の未解決問題の一つとされるリーマン予想の証明に応用したという。この手法はもともとコンピュータチップの論理回路に関する研究から生まれたとされる。一方Anthropicの研究者も、同社のClaudeを使い異なるアプローチでリーマン予想の証明を約3週間前に発表しており、どちらに功績があるかを巡って両社の間で応酬が起きているという。同じ日にはスタンフォード大学の研究者もAIを使わない独自の証明を発表した。各証明が数学界で正式に検証されたかどうかは記事では明らかにされていない。",
+      "why_it_matters": "AIが人間の理解を超える数学的発想を生み出しつつあるとの見方が専門家の間で強まっており、研究のあり方そのものに影響し得る。",
+      "tags": [
+        "OpenAI",
+        "Anthropic",
+        "研究"
+      ],
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+      "original_title": "AI is coming up with math that even experts find strange",
+      "original_lang": "en",
+      "published_at": "2026-12-31T19:27:58Z",
+      "image_url": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
+      "image_credit": "TechCrunch"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "カリフォルニア州、AIチャット対応に新規制",
+      "summary": "カリフォルニア州でAB1609法が1月1日施行。大企業に顧客対応チャットボットの明示と有人対応への導線を義務付ける。",
+      "detail": "カリフォルニア州の新法AB1609が2027年1月1日に施行された。対象は全米での年間総売上高が5億ドルを超え、同州在住の顧客にサービスを提供する企業で、顧客対応にチャットボットを使う場合は人間だと偽ってはならず、誤解を招くおそれがあるときは表示が必要になる。顧客が有人対応を求めた場合、原則15分以内に人間の担当者につなぐか、翌営業日までに予約を設定することが求められる。電話以外の問い合わせ手段（メール・Webフォーム・留守番電話）は15分ルールの対象外とされ、違反には初回5000ドル、再犯1万ドルの民事制裁金が科され得るとされる。私人による提訴権は定められていない。",
+      "why_it_matters": "AIチャットボットの利用が広がる中、消費者が人間に相談できる権利を州法として明文化した早い事例で、他州や他分野の規制動向にも影響し得る。",
+      "tags": [
+        "AI規制",
+        "カリフォルニア州",
+        "チャットボット"
+      ],
+      "source_name": "Qiita (AI Quotidia)",
+      "source_url": "https://qiita.com/quotidia/items/dd381292b3786a335357",
+      "original_title": "米カリフォルニア州法AB 1609：顧客対応AIの表示、担当者につなぐ15分の目安、対象企業、制裁金、日本の指針",
+      "original_lang": "ja",
+      "published_at": "2026-12-31T21:01:05Z",
+      "image_url": "https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGNDQzMzI3MSUyRnByb2ZpbGUtaW1hZ2VzJTJGMTc3OTAwNzIzNT9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YWY5NDIyNzdmMjZlOGJhMzVmYmZlY2IwOGU2ZWQ2NTA%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3Df59d4b48280797c581d3f62880665fc3?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUU3JUIxJUIzJUUzJTgyJUFCJUUzJTgzJUFBJUUzJTgzJTk1JUUzJTgyJUE5JUUzJTgzJUFCJUUzJTgzJThCJUUzJTgyJUEyJUU1JUI3JTlFJUU2JUIzJTk1QUIlMjAxNjA5JUVGJUJDJTlBJUU5JUExJUE3JUU1JUFFJUEyJUU1JUFGJUJFJUU1JUJGJTlDQUklRTMlODElQUUlRTglQTElQTglRTclQTQlQkElRTMlODAlODElRTYlOEIlODUlRTUlQkQlOTMlRTglODAlODUlRTMlODElQUIlRTMlODElQTQlRTMlODElQUElRTMlODElOTAxNSVFNSU4OCU4NiVFMyU4MSVBRSVFNyU5QiVBRSVFNSVBRSU4OSVFMyU4MCU4MSVFNSVBRiVCRSVFOCVCMSVBMSVFNCVCQyU4MSVFNiVBNSVBRCVFMyU4MCU4MSVFNSU4OCVCNiVFOCVBMyU4MSVFOSU4NyU5MSVFMyU4MCU4MSVFNiU5NyVBNSVFNiU5QyVBQyVFMiU4MCVBNiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPWE3MDRjMTA0ODUxYzRmYzNjMTA5MjViN2RjMjZmMTY3&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBxdW90aWRpYSZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTM2JnR4dC1wYWQ9MCZzPTRhNjI0NjUzMTU4ODhjZWUzZDIxNjI0N2Q4Y2JjZDY2&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=f6263496792cc7bb26b1783653277d7f",
+      "image_credit": "Qiita (AI Quotidia)"
+    },
+    {
+      "section": "cloud",
+      "importance": 3,
+      "title": "AWS、HyperPodに推論設定の自動診断を拡大",
+      "summary": "AWSがSageMakerの生成AI推論レコメンド機能をHyperPodクラスターでも利用可能にしたと発表した。",
+      "detail": "AWSは2026年4月に発表した「SageMaker最適化生成AI推論レコメンデーション」機能を、SageMaker HyperPodクラスターでも使えるようにしたと発表した。この機能はS3やモデルレジストリに置かれたHugging Face形式のモデルを対象に、NVIDIA AIPerfを使って実機のGPU環境上で複数の候補構成をベンチマークし、初回トークンまでの時間・トークン間レイテンシ・スループット・コストなどを比較して提示する。HyperPod向けでは、ジョブが確保したクラスター容量を使ってベンチマークを行い、結果はAPIで順位付けして取得でき、構成ごとのKubernetesマニフェストも出力先に書き出される。追加費用はかからず、Python SDKやコンソール、Boto3から利用できる。",
+      "why_it_matters": "大規模言語モデルの推論基盤を自前のクラスターで運用する企業にとって、最適な構成選びの試行錯誤を減らせる可能性がある。",
+      "tags": [
+        "AWS",
+        "SageMaker",
+        "クラウド"
+      ],
+      "source_name": "AWS Machine Learning Blog",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters",
+      "original_title": "Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters",
+      "original_lang": "en",
+      "published_at": "2026-12-31T17:56:15Z",
+      "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/30/ML-22347-1.png",
+      "image_credit": "AWS Machine Learning Blog"
+    },
+    {
+      "section": "japan",
+      "importance": 2,
+      "title": "池田泉州銀行、営業記録をAIで自動化・標準化",
+      "summary": "池田泉州銀行がbellSalesAIとSalesforceを連携させ、営業記録のExcel頼みの管理から脱却した事例が公開された。",
+      "detail": "池田泉州銀行では、顧客情報が担当者の記憶やExcel、旧来のCRMに分散し、営業記録の質や量が担当者ごとにばらついていたという。商談の会話内容からAIが必要項目を抽出しSalesforceへの入力を自動化する「bellSalesAI」を導入し、対面商談はスマートフォンアプリ、Web商談はPCアプリで記録できるようにして、行員の手入力を前提としない仕組みに切り替えた。同行は2025年4月に地方銀行として初めてbellSalesAIを全面導入しており、今回はその後のCRM刷新を含む取り組みが事例として紹介されたもの。公開された効果の内容は運営企業側の発表によるもので、独立した検証は確認できていない。",
+      "why_it_matters": "地方銀行の営業現場でも記録作成の自動化によって業務負担の軽減とデータ活用の底上げを両立させようとする動きが広がっていることを示す。",
+      "tags": [
+        "銀行",
+        "Salesforce",
+        "国内"
+      ],
+      "source_name": "ITmedia エンタープライズ",
+      "source_url": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480",
+      "original_title": "池田泉州銀行が見直した営業データの残し方　「Excel転記」に頼らない仕組みとは",
+      "original_lang": "ja",
+      "published_at": "2026-12-31T00:23:52Z"
+    }
+  ]
+}
