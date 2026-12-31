@@ -60,7 +60,9 @@
       "source_url": "https://github.com/openai/codex/issues/71902",
       "original_title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled, including credential-shaped content",
       "original_lang": "en",
-      "published_at": "2026-12-31T15:01:25Z"
+      "published_at": "2026-12-31T15:01:25Z",
+      "image_url": "https://opengraph.githubassets.com/5cebb6b750a946e6f06aa7e61f940d83898d603d0e93791f7f529f8fa507811f/openai/codex/issues/71902",
+      "image_credit": "GitHub (openai/codex Issue #71902)"
     },
     {
       "section": "tools",
@@ -78,7 +80,9 @@
       "source_url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "original_title": "Raw Claude Desktop Cache Evidence: Sift Science (s-cdn.anthropic.com)",
       "original_lang": "en",
-      "published_at": "2026-12-31T16:22:24Z"
+      "published_at": "2026-12-31T16:22:24Z",
+      "image_url": "https://opengraph.githubassets.com/bda2247b1e4648bc2c8eee17a0ece3e1bc55197e2e3306de877f520ab9ef3a72/DavidBellamy/claude-sift-beacon-evidence",
+      "image_credit": "GitHub (claude-sift-beacon-evidence)"
     },
     {
       "section": "research",
@@ -156,7 +160,9 @@
       "source_url": "https://kn.itmedia.co.jp/kn/article/2612/31/2000004480",
       "original_title": "池田泉州銀行が見直した営業データの残し方　「Excel転記」に頼らない仕組みとは",
       "original_lang": "ja",
-      "published_at": "2026-12-31T00:23:52Z"
+      "published_at": "2026-12-31T00:23:52Z",
+      "image_url": "https://kn.itmedia.co.jp/kn/article/ogp/2612/31/2000004480/10016225/2048",
+      "image_credit": "ITmedia エンタープライズ"
     }
   ]
 }
