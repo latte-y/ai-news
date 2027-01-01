@@ -1,0 +1,128 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T06:37:33+09:00",
+  "headline": "Claude、チャット題名などSiftへ誤送信",
+  "lead": "Anthropicは、Claudeのチャット題名や位置情報を不正検知企業Siftへ2年以上誤って送信していたと公表した。大晦日にはxAI改めSpaceX Super Intelligenceの「Grok 5」と新興企業Riverの「River-1-Base」が相次いで公開されたほか、米国では年明けとともにAIやデータセンターを規制する新法が複数の州で施行された。AI録音機大手Plaudのデータ侵害も明らかになるなど、年始からAIサービスのデータ管理や信頼性を巡る話題が相次いだ。",
+  "articles": [
+    {
+      "section": "top",
+      "importance": 5,
+      "title": "Claude、Siftへ題名や位置情報を誤送信",
+      "summary": "Anthropicは、Claudeのチャット題名や一部の位置情報を不正検知企業Siftへ2年以上にわたり誤って送信していたと公表した。",
+      "detail": "Anthropicは、不正検知のため利用しているSiftに対し、Claudeのチャット・プロジェクト・アーティファクトの題名を意図せず送信していたと2027年1月1日までに公表した。影響はウェブ版とデスクトップ版のClaudeで2024年6月から2026年12月まで、Claude CodeやClaude Duetの一部機能でも2026年の一部期間に及ぶという。題名はAIが自動生成する要約が多いものの、ユーザーの入力内容をそのまま含むこともあるとしている。さらに2025年9月から2026年7月の間、モバイルアプリで位置情報へのアクセスを許可していた利用者の位置情報もSiftに渡っていた可能性があるという。Anthropicは問題を修正し、Siftにもデータ削除を依頼していると説明している。",
+      "why_it_matters": "大手AI企業が自社サービスの利用者データの外部共有範囲を十分に把握・管理できていなかったことを示す事例で、プライバシー管理体制への信頼に影響し得る。",
+      "tags": [
+        "Anthropic",
+        "Claude",
+        "プライバシー"
+      ],
+      "source_name": "Anthropic",
+      "source_url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "original_title": "Chat titles and location data erroneously shared with our fraud prevention provider",
+      "original_lang": "en",
+      "published_at": "2027-01-01T16:56:47Z",
+      "image_url": "https://downloads.intercomcdn.com/i/o/lupk8zyo/792494/717b10d3ebd874823db64841659b/76f3062d78ebbb04863fb1de3ef9cca0.png",
+      "image_credit": "Anthropic"
+    },
+    {
+      "section": "models",
+      "importance": 4,
+      "title": "大晦日に新モデル2つ、Grok 5とRiver公開",
+      "summary": "SpaceX Super IntelligenceがGrok 5を、新興企業RiverがオープンウェイトのRiver-1-Baseを、ともに12月31日に公開した。",
+      "detail": "2026年12月31日、2社が相次いで新しい大規模言語モデルを公開した。xAIから改称したSpaceX Super Intelligenceは「Grok 5」を発表し、ベンチマークサービスArtificial Analysisの評価ではGoogleのGemini 4 Neonと並ぶスコア60を記録、前モデルのGrok 4.7から25ポイント上昇したという。同社は1.8兆パラメータのモデルを22万基のGPUで11日間学習させたと説明している。一方、xAI共同創業者だったIgor Babuschkin氏が率いる新興企業Riverは、オープンウェイトモデル「River-1-Base」をHugging Faceで公開した。2.66兆パラメータ（有効52.8B）でコンテキスト長は100万トークン、わずか4人のチームが約60日間、推定750万ドルの計算コストで構築したとされる。",
+      "why_it_matters": "大手以外の新興企業や独立系ラボからも高性能モデルが相次いで出てくることで、開発競争の裾野が広がりつつあることを示している。",
+      "tags": [
+        "Grok 5",
+        "River-1-Base",
+        "モデル"
+      ],
+      "source_name": "Simon Willison",
+      "source_url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "original_title": "Grok 5 and River-1-Base",
+      "original_lang": "en",
+      "published_at": "2026-12-31T23:33:36Z",
+      "image_url": "https://static.simonwillison.net/static/2026/grok-5-pelican.webp",
+      "image_credit": "Simon Willison"
+    },
+    {
+      "section": "tools",
+      "importance": 3,
+      "title": "AI録音機Plaudでデータ侵害、録音流出か",
+      "summary": "AI録音機大手Plaudが、ハッカーに利用者の録音・文字起こし・AI要約の一部を閲覧されるデータ侵害を公表した。",
+      "detail": "AI搭載の録音デバイスやアプリを手がけるPlaudは、2026年12月15日にサイバーセキュリティインシデントを検知したと発表した。権限のない第三者が、一部の利用者の録音データ・文字起こし・AI要約にアクセスしたという。同社は全世界で300万人以上の利用者がいるとされるが、影響を受けた人数は明らかにしていない。対象となった利用者には個別に連絡し、該当ファイルを伝えるとしている。同社は不正アクセスへの対処と法執行機関への通報を済ませ、AWS上のクラウドストレージへの不正アクセスは是正済みとしているが、侵入の期間やデータの悪用有無は明らかにされていない。",
+      "why_it_matters": "録音対象となった本人は同意もオプトアウトもできない立場にあり、AIデバイスの普及がプライバシー上のリスクを広げている事例といえる。",
+      "tags": [
+        "Plaud",
+        "データ侵害",
+        "プライバシー"
+      ],
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "original_title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "original_lang": "en",
+      "published_at": "2027-01-01T21:08:31Z",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100",
+      "image_credit": "The Verge"
+    },
+    {
+      "section": "industry",
+      "importance": 4,
+      "title": "米各州で新AI規制法、1月1日施行",
+      "summary": "カリフォルニア州やニューヨーク州など米複数州で、AIの透明性義務やディープフェイク規制などの新法が2027年1月に施行された。",
+      "detail": "2027年1月1日、米国の複数州でAIや技術に関する新しい法律が一斉に施行された。カリフォルニア州ではAI Transparency Actの改正により、開示のないAI生成コンテンツの掲載自体を禁じる規定が加わったほか、データセンターのエネルギー・水使用の透明性向上や電力インフラ増強費用の負担を求める法律群も発効した。ニューヨーク州では、OpenAIやAnthropicなど最先端モデル開発企業に安全性の枠組み公表と重大インシデントの州司法長官への報告を義務付ける「RAISE法」が施行されたが、成立過程で制裁金が当初案より大幅に引き下げられている。10代のアルゴリズム配信を禁じるニューヨーク州の別の法律は、1月25日から施行される。",
+      "why_it_matters": "AI企業やデータセンターへの規制が州レベルで具体化し始めており、今後の連邦レベルの議論や他国の規制にも影響し得る。",
+      "tags": [
+        "AI規制",
+        "カリフォルニア州",
+        "ニューヨーク州"
+      ],
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "original_title": "Meet the new tech laws of 2027",
+      "original_lang": "en",
+      "published_at": "2027-01-01T13:00:00Z",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_credit": "The Verge"
+    },
+    {
+      "section": "industry",
+      "importance": 3,
+      "title": "AIデータセンター、2026年は電力争奪の年に",
+      "summary": "生成AI向けデータセンターの急拡大で電力需要が膨張し、2026年は米国各地で新たな発電所計画やインフラ負担を巡る議論が広がった。",
+      "detail": "The Vergeの年末まとめ記事によると、Meta社がルイジアナ州で進める27億ドル規模（その後50億ドル規模に拡大）のAIデータセンター計画では、地元電力会社エンタジーが当初3基としていた新設ガス火力発電所の計画を10基に拡大し、ニューオーリンズ市の電力需要の最大4倍に相当する電力を賄う想定になっているという。記事は、Meta・Google・Amazon・Microsoftなどの大手テック企業が再生可能エネルギーの最大級の買い手である一方、AIデータセンター向けに自家発電を行う「シャドーグリッド」が各地で広がりつつあると指摘している。具体的な影響を受けた人数や費用負担の最終的な行方は、今後の規制や交渉次第としている。",
+      "why_it_matters": "AIの計算需要が電力インフラの建設計画そのものを左右する規模になっており、電気料金や地域社会への影響が今後さらに注目される可能性がある。",
+      "tags": [
+        "データセンター",
+        "電力",
+        "インフラ"
+      ],
+      "source_name": "The Verge",
+      "source_url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "original_title": "2026's biggest power play",
+      "original_lang": "en",
+      "published_at": "2026-12-31T12:00:00Z",
+      "image_url": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&strip=all&crop=0,0,100,100",
+      "image_credit": "The Verge"
+    },
+    {
+      "section": "cloud",
+      "importance": 2,
+      "title": "AWS、使用量課金の新EBSボリューム提供",
+      "summary": "AWSは、確保容量でなく実際の使用データ量で課金するEBS新ボリューム「gp3a」「io2a」を発表し、オンプレミスからの移行コストを抑えられるとした。",
+      "detail": "AWSは、確保した容量ではなく実際に書き込んだデータ量に基づいて課金する新しいブロックストレージ「Amazon EBS Adaptive Volumes」（gp3a・io2a）を発表した。オンプレミス環境では将来の容量増加を見込んで大きめにボリュームを確保することが多く、AWS移行後もgp3やio2のような従来のボリュームでは未使用分まで課金されていたという。gp3aでは、例えば2,000GiB確保して800GiBしか使っていない場合、従来のgp3が月額約160ドルかかるのに対し、gp3aでは性能分と合わせて約78ドルで済む計算例が示されている。AIワークロードの移行を支援するツール「AWS Transform」は、移行評価の段階で各ワークロードに適したボリューム種別を自動的に推奨し、そのまま移行作業にも反映されるという。",
+      "why_it_matters": "大量のデータを扱うAIワークロードをクラウドへ移行する企業にとって、ストレージコストの見積もりや最適化の手間を減らせる可能性がある。",
+      "tags": [
+        "AWS",
+        "EBS",
+        "クラウド"
+      ],
+      "source_name": "AWS Machine Learning Blog",
+      "source_url": "https://aws.amazon.com/blogs/machine-learning/reduce-block-storage-costs-with-amazon-ebs-adaptive-volumes-and-aws-transform",
+      "original_title": "Reduce block storage costs with Amazon EBS Adaptive Volumes and AWS Transform",
+      "original_lang": "en",
+      "published_at": "2026-12-31T17:56:15Z",
+      "image_url": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2026/12/24/ML-22375-1.png",
+      "image_credit": "AWS Machine Learning Blog"
+    }
+  ]
+}
